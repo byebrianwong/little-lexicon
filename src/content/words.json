@@ -6533,7 +6533,7 @@
       "syllables": 3,
       "difficultyTier": 3,
       "frequencyRank": 481767,
-      "etymology": "Of unknown origin. One etymologist's best guess ties it to 16th-century Jesuit commentaries on Aristotle from Coimbra, whose arguments played on double meanings.",
+      "etymology": "Of unknown origin. It caught on as a joke word made to sound like scholars' Latin, as hocus-pocus did, and one scholar tentatively ties it to Jesuit teachers at Coimbra.",
       "roots": [],
       "watchOut": null,
       "pairings": [
@@ -6604,11 +6604,11 @@
         {
           "senseId": 1405,
           "definition": "A playful word puzzle that is solved by spotting a hidden double meaning.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "A joke question whose answer hangs on a word with two meanings.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1405.mp3?v=f29dabc8dd96",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1405.mp3?v=802d589ab603",
           "examples": [],
           "distractors": []
         }
@@ -8973,11 +8973,11 @@
         {
           "senseId": 1406,
           "definition": "Music, or a sound like it, that plods so mournfully it dampens everyone's mood.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Any slow, gloomy music or sound, especially one that drags on and lowers the mood.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1406.mp3?v=a38a361646aa",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1406.mp3?v=e89be3c19237",
           "examples": [],
           "distractors": []
         }
@@ -20848,11 +20848,11 @@
         {
           "senseId": 1407,
           "definition": "Belonging to earthly life and its practical affairs, as against matters of the soul.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Part of life on earth, as opposed to the spiritual world or what comes after death.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1407.mp3?v=848defe3e3e9",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1407.mp3?v=14e8c4f4b0ac",
           "examples": [],
           "distractors": []
         }
@@ -28556,11 +28556,11 @@
         {
           "senseId": 1410,
           "definition": "Send a club down to a lower league at the end of a bad season.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To make a sports team play in a lower league next season because it finished near the bottom.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1410.mp3?v=0c31835e21f0",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1410.mp3?v=e684aa7b4882",
           "examples": [],
           "distractors": []
         }
@@ -30920,11 +30920,11 @@
         {
           "senseId": 1408,
           "definition": "Boundless, of a state of mind such as self-belief or disdain that knows no limits.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Of a feeling such as confidence or indifference, so total that nothing seems to shake it.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1408.mp3?v=1b83f34b9ebd",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1408.mp3?v=bb2f7ec6f24a",
           "examples": [],
           "distractors": []
         }
@@ -42773,11 +42773,11 @@
         {
           "senseId": 1409,
           "definition": "Come to serve someone's interests, a use found mostly in legal documents.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "In legal writing, to end up as a gain or advantage for someone.",
           "senseOrder": 2,
-          "register": null,
+          "register": "technical",
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1409.mp3?v=e281fe4a2dae",
+          "audioUrl": "audio/definitions/1409.mp3?v=c268bf771d73",
           "examples": [],
           "distractors": []
         }

@@ -2,7 +2,7 @@
   "meta": {
     "note": "Pipeline record for Little Lexicon content. Word ids are permanent: saved progress refers to them. Edit content here, then run `npx tsx src/run.ts --only=export`.",
     "createdAt": "2026-09-27T21:49:57.900Z",
-    "updatedAt": "2026-11-30T03:41:02.167Z"
+    "updatedAt": "2026-11-30T03:43:23.754Z"
   },
   "counters": {
     "words": 638,
@@ -11,7 +11,7 @@
     "word_relations": 6806,
     "distractors": 7475,
     "mnemonics": 1080,
-    "reviews": 1636
+    "reviews": 1642
   },
   "words": [
     {
@@ -1049,7 +1049,7 @@
       "syllables": 3,
       "frequency_rank": 481767,
       "difficulty_tier": 3,
-      "etymology": "Of unknown origin. One etymologist's best guess ties it to 16th-century Jesuit commentaries on Aristotle from Coimbra, whose arguments played on double meanings.",
+      "etymology": "Of unknown origin. It caught on as a joke word made to sound like scholars' Latin, as hocus-pocus did, and one scholar tentatively ties it to Jesuit teachers at Coimbra.",
       "audio_url": null,
       "roots": [],
       "watch_out": null,
@@ -19068,49 +19068,55 @@
       "id": 1405,
       "word_id": 55,
       "definition": "A playful word puzzle that is solved by spotting a hidden double meaning.",
-      "plain_language_definition": null,
+      "plain_language_definition": "A joke question whose answer hangs on a word with two meanings.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1406,
       "word_id": 76,
       "definition": "Music, or a sound like it, that plods so mournfully it dampens everyone's mood.",
-      "plain_language_definition": null,
+      "plain_language_definition": "Any slow, gloomy music or sound, especially one that drags on and lowers the mood.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1407,
       "word_id": 181,
       "definition": "Belonging to earthly life and its practical affairs, as against matters of the soul.",
-      "plain_language_definition": null,
+      "plain_language_definition": "Part of life on earth, as opposed to the spiritual world or what comes after death.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1408,
       "word_id": 276,
       "definition": "Boundless, of a state of mind such as self-belief or disdain that knows no limits.",
-      "plain_language_definition": null,
+      "plain_language_definition": "Of a feeling such as confidence or indifference, so total that nothing seems to shake it.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1409,
       "word_id": 380,
       "definition": "Come to serve someone's interests, a use found mostly in legal documents.",
-      "plain_language_definition": null,
+      "plain_language_definition": "In legal writing, to end up as a gain or advantage for someone.",
       "sense_order": 2,
-      "register": null
+      "register": "technical",
+      "also_means": false
     },
     {
       "id": 1410,
       "word_id": 252,
       "definition": "Send a club down to a lower league at the end of a bad season.",
-      "plain_language_definition": null,
+      "plain_language_definition": "To make a sports team play in a lower league next season because it finished near the bottom.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     }
   ],
   "example_sentences": [
@@ -137024,43 +137030,43 @@
     },
     {
       "path": "definitions/1405.mp3",
-      "bytes": 19017,
-      "key": "9e685000ee0bb121",
+      "bytes": 16718,
+      "key": "44a2ce53a6fdc727",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
       "path": "definitions/1406.mp3",
-      "bytes": 21629,
-      "key": "87ea89568c4a2913",
+      "bytes": 23615,
+      "key": "132190b549c3b866",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
       "path": "definitions/1407.mp3",
-      "bytes": 22256,
-      "key": "39059d985ca3aeee",
+      "bytes": 21525,
+      "key": "5535852f46106201",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
       "path": "definitions/1410.mp3",
-      "bytes": 16509,
-      "key": "96c305fc095e4064",
+      "bytes": 22152,
+      "key": "dda289686d1f9573",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
       "path": "definitions/1408.mp3",
       "bytes": 23301,
-      "key": "499a3e0b4ee68ffa",
+      "key": "c56144d53ef8d36b",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
       "path": "definitions/1409.mp3",
-      "bytes": 20062,
-      "key": "507272e7de558ec3",
+      "bytes": 18181,
+      "key": "1485225f847ed397",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     }
@@ -191723,6 +191729,181 @@
         "alsoMeans": 5
       },
       "checker_notes": "Weakest point: pairings. 'supplant existing' (5.7) and 'supplant traditional' (3.9) come from the tool's lists and show what gets replaced; 'largely supplanted' (25.3) is common but a generic adverb. Origin and hook match Wiktionary (Old French supplanter, Latin supplantare 'trip up', sub + planta 'sole') and are in the writer's own words. Null tone is right: Longman does not mark it formal."
+    },
+    {
+      "id": 1637,
+      "word_id": 55,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "otherSenses"
+      ],
+      "notes": "New other sense (riddle on a double meaning) shown, register null: Oxford, Cambridge and Longman all list it as a current sense with no label, and AHD and Dictionary.com agree. alsoMeans 4 because the riddle sense is far rarer than the problem sense today (every Datamuse collocation is the problem sense), though it is distinct (told for fun, answer is a pun) and learners meet it in puzzle books and older writing. Plain definition written from a different angle than Oxford's and Longman's 'trick question asked for fun'. Origin rechecked against tools/etymology.py: Wiktionary calls it of unknown origin and credits the Coimbra (Conimbricenses) theory to Anatoly Liberman as the best theory if it is more than a nonce coinage; the origin keeps 'Of unknown origin' and words the theory as a guess. Round 2: rewrote the origin, which had shortened Wiktionary's Liberman sentence in the same order and dropped its condition. It now leads with the unknown-origin hedge and the better-supported fact that the word spread as a mock imitation of scholastic Latin (Wiktionary compares hocus-pocus), and cuts the Coimbra theory to a short guess credited to one scholar and marked tentative. Origin 4: the Coimbra clause still rests on a single scholar's conditional theory. Hook is a sound-alike with no origin claim. Tone null for the first sense (no label in the three learner's dictionaries). No watch-out. Pairings unchanged: philosophical and moral conundrum lead the Datamuse lists, posed leads the words after it.",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 4
+      },
+      "checker_notes": "Round 2. Origin now matches Wiktionary: unknown origin kept, popular as a burlesque of scholastic Latin like hocus-pocus, and Liberman's Coimbra theory hedged ('tentatively'); worded in its own words. Weakest point: the Coimbra clause gives no reason for the link (the Conimbricenses were Jesuit commentaries on Aristotle full of arguments on double meanings), and 'teachers' simplifies that; acceptable as a hedged aside. The riddle sense under Also means is real (Oxford, Cambridge) but met less often than the main sense."
+    },
+    {
+      "id": 1638,
+      "word_id": 76,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses"
+      ],
+      "notes": "New other sense (plodding, mournful music or sound) shown: Oxford and Longman list it, Dictionary.com adds 'a mournful sound resembling a dirge', and 'dirge' is a common put-down for slow music. Register null: only Oxford labels it (informal, disapproving); Longman gives it unlabelled ('too slow and boring') and Cambridge does not split it off, so no label two of them agree on. The plain definition carries the negative tone instead ('drags on and lowers the mood'), written apart from Oxford's 'too slow and sad'. Origin and hook rechecked against tools/etymology.py (Middle English dirige, from Latin dirige, 'steer, direct', the opening word of the first antiphon of matins for the dead); both true, unchanged. First-sense tone null. Pairings: funeral, solemn and mournful dirge lead Datamuse; funeral dirge 21 per billion in Ngram.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "All checked against Wiktionary (Latin dirige, steer/direct, opening word of the first antiphon of matins for the dead). Weakest point: roots is empty although dirigere shows up in direct and dirigible; optional. Tone null on the Also means sense is right under the two-of-three rule (only Oxford marks it informal, disapproving; Longman defines it as too slow and boring without a label)."
+    },
+    {
+      "id": 1639,
+      "word_id": 181,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses"
+      ],
+      "notes": "New other sense (earthly rather than spiritual) shown: it is behind the top Datamuse partners (mundane world, matters, affairs, existence; mundane world 84 per billion in Ngram), and Longman, AHD, Dictionary.com and WordUp list it. Register null: only Longman marks it literary; Oxford and Cambridge do not give the sense. Round 2: the plain definition now sets this world against the spiritual world and life after death, where it had named faith, which is not the contrast the sense draws. It avoids Longman's 'ordinary daily life rather than religious matters' and the 'of this world' wording of AHD and Dictionary.com. Origin and hook rechecked against tools/etymology.py (Old French mondain, Late Latin mundanus, Latin mundus 'world'); true, and the origin now also explains the new sense. No root (mundus shows in no other common English word). First-sense tone null (only Oxford says often disapproving).",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Round 2. The Also means plain definition now contrasts earthly life with the spiritual world and the afterlife, matching the sense (Longman: ordinary daily life rather than religious matters). Weakest point: Longman labels that sense literary, but only Longman, so null is right."
+    },
+    {
+      "id": 1640,
+      "word_id": 276,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses"
+      ],
+      "notes": "New other sense (boundless state of mind, sublime self-belief) shown: Oxford, Cambridge ('sublime self-confidence') and Longman all give it, Datamuse lists confidence among the nouns sublime describes, and sublime confidence and sublime indifference run 3.8 and 5.0 per billion. Register null: Oxford marks it formal, often disapproving, but Cambridge and Longman give no label, so neither formal (needs all three) nor disapproving (needs two) applies. Plain definition avoids Oxford's and Longman's 'not aware' framing. Origin rechecked against tools/etymology.py (Middle French sublime and Latin sublimis, 'elevated, raised; exalted'); Wiktionary hedges the Latin word's further source, and the origin stops at sublimis. Root sublimis also shows in sublimate. Hook claim (sublimis, raised high) true. Pairings unchanged (sublime beauty, spectacle, scenery in the Datamuse noun list).",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 4
+      },
+      "checker_notes": "Origin and hook match Wiktionary (Latin sublimis, elevated, raised; partly via Middle French); leaving out the hedged limen part is correct. Weakest points: the root sublimis only shows up in English in sublimate and sublimation, its own family, so it links nothing in the list (acceptable but thin). The Also means plain definition misses the nuance Oxford and Longman stress, that the person seems unaware of or unconcerned by what is happening (sublime indifference, sublime self-confidence), and 'Of a feeling such as' reads like dictionary phrasing."
+    },
+    {
+      "id": 1641,
+      "word_id": 380,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses"
+      ],
+      "notes": "Round 2: the legal sense ('inure to the benefit of') is now hidden, since Oxford, Cambridge and Longman all leave it out and it is specialist legal language; its plain definition and technical label stay in case it is shown later. It is labelled technical: Wiktionary marks it chiefly legal, WordUp 'especially in a legal or formal context' and Dictionary.com 'esp of a law'. Oxford, Cambridge and Longman do not list the sense at all, so the label rests on those three and the specialist field. Hiding it is a close call, because readers do meet it in contracts, tax and charity rules: it dominates Datamuse (earnings inures, benefit inuring) and 'inure to the benefit' runs 27.5 per billion in Ngram, as common as 'become inured' (26.3). alsoMeans 4: a learner who meets the phrase gets no help here, but the learner's dictionaries agree it is not general vocabulary. Plain definition written apart from WordUp's 'benefit or profit passes to a particular person'. Origin and hook rechecked against tools/etymology.py (Middle English inuren, in- + ure 'practise, exercise') and Wiktionary ure (only in 'in ure', use); true, unchanged. First-sense tone null: Oxford and Cambridge mark it formal, Longman does not, and formal needs all three.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Round 2. The legal sense is no longer shown, which is right: learner's dictionaries leave it out and general readers rarely meet it; its technical label stays correct for the record. Origin and hook match Wiktionary's ure page (use or practice, only in 'in ure' and 'out of ure'). Weakest point: the pairing 'become inured' is common but generic."
+    },
+    {
+      "id": 1642,
+      "word_id": 252,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses"
+      ],
+      "notes": "New other sense (a sports team moved down a division) shown: Oxford, Cambridge and Longman all give it, marked British English (no matching label in our list, so register null; sport is everyday, not a specialist field). This fills the gap the earlier review scored 4. Plain definition avoids the dictionaries' 'moved down to a lower division' wording. Origin rechecked against tools/etymology.py (Latin relegatus, participle of relego 'to dispatch, banish') and the earlier check of Latin relego (re- + lego 'send'; figuratively 'put aside'); true. Root legare also in delegate and legate. Hook claim (relegare, to send away) true. First-sense tone null (only Longman marks it formal). Pairings unchanged (relegated to the background, margins, a footnote from Ngram).",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Origin checked against Wiktionary's Latin relego (Etymology 2: re- back, again + lego send, dispatch; figurative sense 'put aside, reject'; delego is related), so every claim holds; root legare is the infinitive. Sports sense is in Oxford and Longman (British English), plain definition correct. Weakest point: no watch-out for relegate versus delegate, which some writers mix up, but it is not a classic misreading, so null is fine."
     }
   ]
 }
