@@ -5092,23 +5092,54 @@ workflow and its project are unchanged.
   finish, because they set the baselines.
 - Visual changes do not fail the job. A story that fails to render does.
 
-### Not checked yet
+### First runs
 
-- No run has happened. The workflow passed actionlint 1.7.12 and shellcheck,
-  and every action input was checked by hand against that tag's `action.yml`
-  (actionlint has no input data for the v6, v7 and v8 actions).
-- Whether the mobile project has React Native turned on. The public API does
-  not show it. If it is off, the upload fails because the CLI treats the
-  project as a web Storybook and looks for `iframe.html`. Chromatic's guide says
-  to contact support if the React Native option is missing.
-- The builds have run only on this Mac, not on GitHub's runners.
-- Play functions do not run on a device, so the 66 stories that have one are
-  captured in their starting state. About a quarter of the native snapshots
-  repeat another story exactly (see the spike notes above).
+Chromatic build 1 of the mobile project passed on 2026-11-30: 205 stories on
+iOS 26.5 and Android 36, none broken. Being the first build, Chromatic accepted
+every snapshot as a baseline. The Home story was looked at on both platforms:
+Newsreader, the paper background and the layout are right. So the project does
+have React Native turned on.
+
+Two problems came up on the way, both fixed in this PR:
+
+- **The Android build ran out of Gradle memory and then stalled.** The Expo
+  template gives Gradle's daemon 2 GB of heap and 512 MB of metaspace. During
+  the release lint check (`lintVitalAnalyzeRelease`), Gradle logged "running
+  out of JVM Metaspace", three lint tasks failed, and the build then made no
+  progress. The first run sat for 68 minutes before it was cancelled. The
+  workflow now writes an init script to `~/.gradle/init.d` that turns off the
+  `lintVital*` tasks, and sets `org.gradle.jvmargs=-Xmx6g
+  -XX:MaxMetaspaceSize=1g` in `~/.gradle/gradle.properties`. Both live on the
+  runner only. The app's Android project is not changed. Lint has no effect on
+  what a story looks like.
+- **The build was recorded against GitHub's merge commit.** On a pull request,
+  `actions/checkout` checks out a temporary merge commit, and the plain
+  Chromatic CLI reports that commit. So the mobile project's
+  `UI Tests: little-lexicon-mobile` status did not reach the pull request. The
+  three jobs now check out `github.event.pull_request.head.sha`. The web
+  workflow does not have this problem because `chromaui/action` handles it.
+
+The CLI sends all Xcode and Gradle output to a log file, so the job log showed
+nothing for an hour. `.github/scripts/chromatic-native-build.sh` now runs the
+CLI in the background and prints the end of that log every minute. When a
+build fails, times out or is cancelled, the log is printed and kept as an
+artifact for 7 days.
+
+Times with nothing cached: Android 9.5 minutes, iOS 20 to 24 minutes, upload
+and capture about 3 minutes. Chromatic's CLI 18.9.4 asks for Node 22 or later
+and warns on Node 20, which these jobs use like the rest of CI. It worked.
+
+Still true: play functions do not run on a device, so the 66 stories that have
+one are captured in their starting state. About a quarter of the native
+snapshots repeat another story exactly (see the spike notes above).
 
 ### For the next step
 
 - Each run is about 400 snapshots (201 stories on 2 platforms), with no
   TurboSnap. Watch the account's usage after the first week.
-- Chromatic will post `UI Tests: little-lexicon-mobile` on each commit. The
-  main ruleset does not require it. Making it required is a separate decision.
+- Chromatic posts `UI Tests: little-lexicon-mobile` on each commit it builds.
+  The main ruleset does not require it. Making it required is a separate
+  decision.
+- The iOS build is the slow job. If it stays near 20 minutes once CocoaPods is
+  cached, caching Xcode's derived data is the next thing to try. The CLI builds
+  into a temporary folder, which makes that harder.

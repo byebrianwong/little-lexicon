@@ -68,6 +68,8 @@ jobs:
       LC_ALL: en_US.UTF-8
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       # Pinned so a change in the runner's default Xcode cannot change the build.
       - name: Select Xcode
         run: sudo xcode-select -s /Applications/Xcode_26.6.app
@@ -124,6 +126,8 @@ jobs:
       contents: read
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       # React Native 0.81 builds with JDK 17. The runner's default JDK is newer.
       - name: Use JDK 17
         run: echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
@@ -189,6 +193,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          # On a pull request, GitHub checks out a temporary merge commit by
+          # default. The Chromatic CLI then records the build against that
+          # commit, which is not in the branch's history, so the
+          # "UI Tests: little-lexicon-mobile" status never reaches the pull
+          # request. The chromaui/action used for the web Storybook handles
+          # this itself; the plain CLI does not. All three jobs check out the
+          # branch's own commit instead.
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           # Chromatic picks a baseline from git history. A shallow clone leaves
           # it with nothing to compare against, so every story reads as new.
           fetch-depth: 0
