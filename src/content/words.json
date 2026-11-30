@@ -51758,10 +51758,14 @@
       "syllables": 4,
       "difficultyTier": 4,
       "frequencyRank": 675703,
-      "etymology": null,
+      "etymology": "Latin histrio meant a stage actor, and histrionicus described anything to do with acting; English took the adjective from Late Latin. Calling behavior histrionic likens it to a showy stage performance.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "histrionic display",
+        "histrionic gestures",
+        "histrionic behavior"
+      ],
       "audioUrl": "audio/words/458.mp3?v=311fd7fc6993",
       "hookAudioUrl": "audio/hooks/458.mp3?v=9f0e3279ee03",
       "senses": [
@@ -51770,7 +51774,7 @@
           "definition": "Theatrical in a way that blows feelings far out of proportion, as if playing to a crowd.",
           "plainLanguageDefinition": "Making a big, showy fuss about your feelings, more than the situation calls for.",
           "senseOrder": 1,
-          "register": null,
+          "register": "disapproving",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/894.mp3?v=4b35ef443c00",
           "examples": [
@@ -51825,11 +51829,11 @@
         {
           "senseId": 1025,
           "definition": "Having to do with the theater and the craft of performing in plays.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To do with the stage and the skills that actors use.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1025.mp3?v=3ac76a8f484b",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1025.mp3?v=9771937eecb8",
           "examples": [],
           "distractors": []
         }
@@ -53349,10 +53353,14 @@
       "syllables": 3,
       "difficultyTier": 4,
       "frequencyRank": 681500,
-      "etymology": null,
+      "etymology": "Through Italian from Latin patina, a shallow dish or pan, which Latin borrowed from Ancient Greek patane. How a word for a dish came to mean the film on old metal is not clear.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "green patina",
+        "patina of age",
+        "rich patina"
+      ],
       "audioUrl": "audio/words/484.mp3?v=2779b9842366",
       "hookAudioUrl": "audio/hooks/484.mp3?v=5c407bcac26e",
       "senses": [
@@ -53416,11 +53424,11 @@
         {
           "senseId": 1003,
           "definition": "A surface look or air that something has gained over time, which may hide what lies beneath.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "An outward look of a quality, such as respectability or success, that can cover up the reality.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1003.mp3?v=8ec5e6d27924",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1003.mp3?v=57eb5e080019",
           "examples": [],
           "distractors": []
         }
@@ -55639,10 +55647,16 @@
       "syllables": 2,
       "difficultyTier": 4,
       "frequencyRank": 856194,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Medieval Latin subsumere, joining sub- (under) and sumere (to take), the verb also behind consume and presume: to take one thing in under a wider heading.",
+      "roots": [
+        "sumere"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "subsumed under the heading",
+        "subsumed under the category",
+        "subsumed into"
+      ],
       "audioUrl": "audio/words/505.mp3?v=1e6f811d15a8",
       "hookAudioUrl": "audio/hooks/505.mp3?v=0ce490773e6c",
       "senses": [
@@ -55651,7 +55665,7 @@
           "definition": "Fold something into a broader group or system as one of its parts.",
           "plainLanguageDefinition": "To take something in as a part of something bigger.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/968.mp3?v=eb521727ee27",
           "examples": [
@@ -57495,10 +57509,14 @@
       "syllables": 2,
       "difficultyTier": 5,
       "frequencyRank": 1080576,
-      "etymology": null,
+      "etymology": "Probably from French bander, a word used in tennis. In English bandy first meant to hit a ball back and forth, and talk that is bandied about gets knocked from one speaker to the next.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "bandied about",
+        "bandied around",
+        "name bandied about"
+      ],
       "audioUrl": "audio/words/521.mp3?v=53371ff6403f",
       "hookAudioUrl": "audio/hooks/521.mp3?v=76b30e21e60b",
       "senses": [
@@ -57567,11 +57585,11 @@
         {
           "senseId": 1237,
           "definition": "Swap sharp words or insults with someone during an argument.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To trade heated or rude remarks with someone in a quarrel.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1237.mp3?v=0fb63e400012",
+          "register": "old-fashioned",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1237.mp3?v=e8218c06b31f",
           "examples": [],
           "distractors": []
         }
@@ -58189,10 +58207,14 @@
       "syllables": 2,
       "difficultyTier": 5,
       "frequencyRank": 1829532,
-      "etymology": null,
+      "etymology": "Latin carina, a ship's keel, reached English through Italian and French. Tipping a ship onto its side was careening it; the later sense of rushing along unsteadily was shaped partly by the verb career.",
       "roots": [],
-      "watchOut": null,
-      "pairings": [],
+      "watchOut": "In British English the usual verb for a wild, headlong rush is career; careen in this sense is mainly American.",
+      "pairings": [
+        "car careened",
+        "careened out of control",
+        "careened around the corner"
+      ],
       "audioUrl": "audio/words/527.mp3?v=a8f75fa0a9bf",
       "hookAudioUrl": "audio/hooks/527.mp3?v=b18179ab1a1e",
       "senses": [
@@ -59277,12 +59299,16 @@
       "syllables": 4,
       "difficultyTier": 3,
       "frequencyRank": 398676,
-      "etymology": null,
+      "etymology": "Formed in the 1600s from disaffect, dis- added to affect, meaning to turn someone's goodwill or loyalty away. Sources differ on which old sense of affect lies behind it.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "disaffected youth",
+        "disaffected members",
+        "disaffected voters"
+      ],
       "audioUrl": "audio/words/536.mp3?v=1a4a776a1d06",
-      "hookAudioUrl": "audio/hooks/536.mp3?v=05bee4498ea6",
+      "hookAudioUrl": "audio/hooks/536.mp3?v=954c1c4110ab",
       "senses": [
         {
           "senseId": 1062,
@@ -59390,7 +59416,7 @@
         }
       ],
       "mnemonics": [
-        "Disaffected is dis- ('not') plus affected in its old sense of 'fond of': disaffected people have lost their fondness for those in charge."
+        "Disaffected is dis- ('undo') plus affect: to disaffect people is to turn their loyalty away, so disaffected people have lost their fondness for those in charge."
       ]
     },
     {
@@ -59514,19 +59540,25 @@
       "syllables": 2,
       "difficultyTier": 4,
       "frequencyRank": 786042,
-      "etymology": null,
-      "roots": [],
-      "watchOut": null,
-      "pairings": [],
+      "etymology": "From French effacer, earlier esfacier, made of es-, from Latin ex- (out, away), and face, from Latin facies, as in facial: to take the face off something, leaving it blank.",
+      "roots": [
+        "facies"
+      ],
+      "watchOut": "It is not deface, which means to spoil the look of something; to efface is to wipe it out until it can no longer be seen.",
+      "pairings": [
+        "efface the memory",
+        "efface the traces",
+        "effaced by time"
+      ],
       "audioUrl": "audio/words/538.mp3?v=52b151f884a4",
-      "hookAudioUrl": "audio/hooks/538.mp3?v=b1450f32fc1d",
+      "hookAudioUrl": "audio/hooks/538.mp3?v=d45c9b7deea7",
       "senses": [
         {
           "senseId": 1064,
           "definition": "Rub out or wear away a mark or memory until it can no longer be made out.",
           "plainLanguageDefinition": "To wipe something out, such as writing or a memory, until it is gone.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1064.mp3?v=f50a982bdf18",
           "examples": [
@@ -59586,11 +59618,11 @@
         {
           "senseId": 1216,
           "definition": "Play down one's own part so that others get the attention.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To act so modestly that others take the attention and the credit.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1216.mp3?v=d02d9ce6c173",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1216.mp3?v=b3c2fa32cd82",
           "examples": [],
           "distractors": []
         }
@@ -59622,7 +59654,7 @@
         }
       ],
       "mnemonics": [
-        "Efface is e- ('out') plus face: to efface something is to wipe its face away until nothing shows."
+        "Efface is ef- (from Latin ex-, 'out') plus face: to efface something is to wipe its face away until nothing shows."
       ]
     },
     {
@@ -62708,10 +62740,16 @@
       "syllables": 4,
       "difficultyTier": 5,
       "frequencyRank": 4551247,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Latin machinatio, partly by way of French, from machinari, to devise or contrive, which is built on machina, a device or contrivance, the source of English machine.",
+      "roots": [
+        "machina"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "political machinations",
+        "secret machinations",
+        "machinations of power"
+      ],
       "audioUrl": "audio/words/565.mp3?v=91029ac0ef46",
       "hookAudioUrl": "audio/hooks/565.mp3?v=48e25acc463f",
       "senses": [
@@ -62720,7 +62758,7 @@
           "definition": "A sly, secret scheme to get one's way, often at someone else's expense.",
           "plainLanguageDefinition": "A sneaky scheme, hatched out of sight, to get the upper hand.",
           "senseOrder": 1,
-          "register": null,
+          "register": "disapproving",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1108.mp3?v=d6ee7b3fa4be",
           "examples": [
@@ -65224,19 +65262,25 @@
       "syllables": 2,
       "difficultyTier": 2,
       "frequencyRank": 290559,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Anglo-Norman purveu est, it is provided, a phrase used in old statutes, going back to Latin providere, from videre, to see. English first used it for the body of a law, and the word view also shaped it.",
+      "roots": [
+        "videre"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "within the purview",
+        "outside the purview",
+        "beyond the purview"
+      ],
       "audioUrl": "audio/words/587.mp3?v=74c8ae4cc380",
-      "hookAudioUrl": "audio/hooks/587.mp3?v=3a341cbfb0c6",
+      "hookAudioUrl": "audio/hooks/587.mp3?v=c188a719bcf8",
       "senses": [
         {
           "senseId": 1140,
           "definition": "The field of questions or tasks that an official, office or court has the power to decide.",
           "plainLanguageDefinition": "The set of things someone is in charge of or allowed to deal with.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1140.mp3?v=d1327f33b39a",
           "examples": [
@@ -65332,7 +65376,7 @@
         }
       ],
       "mnemonics": [
-        "Purview comes from Anglo-French purveu, provided, a word that opened old laws. It also ends in view: matters within your purview are in view of your authority."
+        "Purview comes from Anglo-French purveu, provided, a word used in old laws. It also ends in view: matters within your purview are in view of your authority."
       ]
     },
     {
@@ -66349,10 +66393,14 @@
       "syllables": 1,
       "difficultyTier": 3,
       "frequencyRank": 382960,
-      "etymology": null,
+      "etymology": "Of uncertain origin. Middle English and Scots spate meant a flood, perhaps related to spatter, and a spate of events comes on like a river in sudden flood.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "spate of attacks",
+        "recent spate",
+        "sudden spate"
+      ],
       "audioUrl": "audio/words/597.mp3?v=13a59c5156b0",
       "hookAudioUrl": "audio/hooks/597.mp3?v=1c50286113aa",
       "senses": [
@@ -66416,11 +66464,11 @@
         {
           "senseId": 1225,
           "definition": "A river running high and fast after a storm or a quick thaw.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "A sudden rush of floodwater, as when a stream swells after a storm.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1225.mp3?v=5d5cfa4ee8e7",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1225.mp3?v=435f95d50d10",
           "examples": [],
           "distractors": []
         }
@@ -66855,10 +66903,14 @@
       "syllables": 2,
       "difficultyTier": 3,
       "frequencyRank": 363773,
-      "etymology": null,
+      "etymology": "From Latin supplantare, to trip someone up, made of sub (under) and planta (the sole of the foot), by way of Old French. The image is of tripping a rival to take their place.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "supplant traditional",
+        "supplant existing",
+        "largely supplanted"
+      ],
       "audioUrl": "audio/words/601.mp3?v=c1b7c6d2774b",
       "hookAudioUrl": "audio/hooks/601.mp3?v=217cd7caac7f",
       "senses": [

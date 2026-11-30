@@ -2,7 +2,7 @@
   "meta": {
     "note": "Pipeline record for Little Lexicon content. Word ids are permanent: saved progress refers to them. Edit content here, then run `npx tsx src/run.ts --only=export`.",
     "createdAt": "2026-09-27T21:49:57.900Z",
-    "updatedAt": "2026-11-30T03:39:03.129Z"
+    "updatedAt": "2026-11-30T03:41:02.167Z"
   },
   "counters": {
     "words": 638,
@@ -10,8 +10,8 @@
     "example_sentences": 6651,
     "word_relations": 6806,
     "distractors": 7475,
-    "mnemonics": 1077,
-    "reviews": 1625
+    "mnemonics": 1080,
+    "reviews": 1636
   },
   "words": [
     {
@@ -8362,8 +8362,15 @@
       "syllables": 4,
       "frequency_rank": 675703,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin histrio meant a stage actor, and histrionicus described anything to do with acting; English took the adjective from Late Latin. Calling behavior histrionic likens it to a showy stage performance.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "histrionic display",
+        "histrionic gestures",
+        "histrionic behavior"
+      ]
     },
     {
       "id": 459,
@@ -8625,8 +8632,15 @@
       "syllables": 3,
       "frequency_rank": 681500,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Through Italian from Latin patina, a shallow dish or pan, which Latin borrowed from Ancient Greek patane. How a word for a dish came to mean the film on old metal is not clear.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "green patina",
+        "patina of age",
+        "rich patina"
+      ]
     },
     {
       "id": 485,
@@ -9013,8 +9027,17 @@
       "syllables": 2,
       "frequency_rank": 856194,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Medieval Latin subsumere, joining sub- (under) and sumere (to take), the verb also behind consume and presume: to take one thing in under a wider heading.",
+      "audio_url": null,
+      "roots": [
+        "sumere"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "subsumed under the heading",
+        "subsumed under the category",
+        "subsumed into"
+      ]
     },
     {
       "id": 506,
@@ -9315,8 +9338,15 @@
       "syllables": 2,
       "frequency_rank": 1080576,
       "difficulty_tier": 5,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Probably from French bander, a word used in tennis. In English bandy first meant to hit a ball back and forth, and talk that is bandied about gets knocked from one speaker to the next.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "bandied about",
+        "bandied around",
+        "name bandied about"
+      ]
     },
     {
       "id": 522,
@@ -9416,8 +9446,15 @@
       "syllables": 2,
       "frequency_rank": 1829532,
       "difficulty_tier": 5,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin carina, a ship's keel, reached English through Italian and French. Tipping a ship onto its side was careening it; the later sense of rushing along unsteadily was shaped partly by the verb career.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": "In British English the usual verb for a wild, headlong rush is career; careen in this sense is mainly American.",
+      "pairings": [
+        "car careened",
+        "careened out of control",
+        "careened around the corner"
+      ]
     },
     {
       "id": 528,
@@ -9584,8 +9621,15 @@
       "syllables": 4,
       "frequency_rank": 398676,
       "difficulty_tier": 3,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Formed in the 1600s from disaffect, dis- added to affect, meaning to turn someone's goodwill or loyalty away. Sources differ on which old sense of affect lies behind it.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "disaffected youth",
+        "disaffected members",
+        "disaffected voters"
+      ]
     },
     {
       "id": 537,
@@ -9615,8 +9659,17 @@
       "syllables": 2,
       "frequency_rank": 786042,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From French effacer, earlier esfacier, made of es-, from Latin ex- (out, away), and face, from Latin facies, as in facial: to take the face off something, leaving it blank.",
+      "audio_url": null,
+      "roots": [
+        "facies"
+      ],
+      "watch_out": "It is not deface, which means to spoil the look of something; to efface is to wipe it out until it can no longer be seen.",
+      "pairings": [
+        "efface the memory",
+        "efface the traces",
+        "effaced by time"
+      ]
     },
     {
       "id": 539,
@@ -10119,8 +10172,17 @@
       "syllables": 4,
       "frequency_rank": 4551247,
       "difficulty_tier": 5,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Latin machinatio, partly by way of French, from machinari, to devise or contrive, which is built on machina, a device or contrivance, the source of English machine.",
+      "audio_url": null,
+      "roots": [
+        "machina"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "political machinations",
+        "secret machinations",
+        "machinations of power"
+      ]
     },
     {
       "id": 566,
@@ -10524,8 +10586,17 @@
       "syllables": 2,
       "frequency_rank": 290559,
       "difficulty_tier": 2,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Anglo-Norman purveu est, it is provided, a phrase used in old statutes, going back to Latin providere, from videre, to see. English first used it for the body of a law, and the word view also shaped it.",
+      "audio_url": null,
+      "roots": [
+        "videre"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "within the purview",
+        "outside the purview",
+        "beyond the purview"
+      ]
     },
     {
       "id": 588,
@@ -10708,8 +10779,15 @@
       "syllables": 1,
       "frequency_rank": 382960,
       "difficulty_tier": 3,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Of uncertain origin. Middle English and Scots spate meant a flood, perhaps related to spatter, and a spate of events comes on like a river in sudden flood.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "spate of attacks",
+        "recent spate",
+        "sudden spate"
+      ]
     },
     {
       "id": 598,
@@ -10771,8 +10849,15 @@
       "syllables": 2,
       "frequency_rank": 363773,
       "difficulty_tier": 3,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Latin supplantare, to trip someone up, made of sub (under) and planta (the sole of the foot), by way of Old French. The image is of tripping a rival to take their place.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "supplant traditional",
+        "supplant existing",
+        "largely supplanted"
+      ]
     },
     {
       "id": 602,
@@ -15738,7 +15823,7 @@
       "definition": "Theatrical in a way that blows feelings far out of proportion, as if playing to a crowd.",
       "plain_language_definition": "Making a big, showy fuss about your feelings, more than the situation calls for.",
       "sense_order": 1,
-      "register": null
+      "register": "disapproving"
     },
     {
       "id": 895,
@@ -16018,7 +16103,7 @@
       "definition": "Fold something into a broader group or system as one of its parts.",
       "plain_language_definition": "To take something in as a part of something bigger.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 970,
@@ -16254,9 +16339,10 @@
       "id": 1003,
       "word_id": 484,
       "definition": "A surface look or air that something has gained over time, which may hide what lies beneath.",
-      "plain_language_definition": null,
+      "plain_language_definition": "An outward look of a quality, such as respectability or success, that can cover up the reality.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1004,
@@ -16381,7 +16467,8 @@
       "definition": "Treat a single case as one instance covered by a broader law.",
       "plain_language_definition": null,
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": false
     },
     {
       "id": 1018,
@@ -16450,9 +16537,10 @@
       "id": 1025,
       "word_id": 458,
       "definition": "Having to do with the theater and the craft of performing in plays.",
-      "plain_language_definition": null,
+      "plain_language_definition": "To do with the stage and the skills that actors use.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1026,
@@ -16674,7 +16762,7 @@
       "definition": "Rub out or wear away a mark or memory until it can no longer be made out.",
       "plain_language_definition": "To wipe something out, such as writing or a memory, until it is gone.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1067,
@@ -16890,7 +16978,7 @@
       "definition": "A sly, secret scheme to get one's way, often at someone else's expense.",
       "plain_language_definition": "A sneaky scheme, hatched out of sight, to get the upper hand.",
       "sense_order": 1,
-      "register": null
+      "register": "disapproving"
     },
     {
       "id": 1109,
@@ -17066,7 +17154,7 @@
       "definition": "The field of questions or tasks that an official, office or court has the power to decide.",
       "plain_language_definition": "The set of things someone is in charge of or allowed to deal with.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1141,
@@ -17332,7 +17420,8 @@
       "definition": "The extent of what a person can see or understand.",
       "plain_language_definition": null,
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": false
     },
     {
       "id": 1196,
@@ -17509,9 +17598,10 @@
       "id": 1216,
       "word_id": 538,
       "definition": "Play down one's own part so that others get the attention.",
-      "plain_language_definition": null,
+      "plain_language_definition": "To act so modestly that others take the attention and the credit.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1217,
@@ -17589,9 +17679,10 @@
       "id": 1225,
       "word_id": 597,
       "definition": "A river running high and fast after a storm or a quick thaw.",
-      "plain_language_definition": null,
+      "plain_language_definition": "A sudden rush of floodwater, as when a stream swells after a storm.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1226,
@@ -17696,9 +17787,10 @@
       "id": 1237,
       "word_id": 521,
       "definition": "Swap sharp words or insults with someone during an argument.",
-      "plain_language_definition": null,
+      "plain_language_definition": "To trade heated or rude remarks with someone in a quarrel.",
       "sense_order": 2,
-      "register": null
+      "register": "old-fashioned",
+      "also_means": true
     },
     {
       "id": 1238,
@@ -17742,7 +17834,8 @@
       "definition": "Lay a ship over on a beach at low tide to work on the part normally underwater.",
       "plain_language_definition": null,
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": false
     },
     {
       "id": 1243,
@@ -75753,14 +75846,6 @@
       "revision": 3
     },
     {
-      "id": 876,
-      "word_id": 587,
-      "text": "Purview comes from Anglo-French purveu, provided, a word that opened old laws. It also ends in view: matters within your purview are in view of your authority.",
-      "source": "claude",
-      "user_id": null,
-      "revision": 3
-    },
-    {
       "id": 877,
       "word_id": 588,
       "text": "Quagmire joins quag, an old word for a bog, with mire, deep mud: step into a quagmire and you sink.",
@@ -76153,25 +76238,9 @@
       "revision": 3
     },
     {
-      "id": 926,
-      "word_id": 536,
-      "text": "Disaffected is dis- ('not') plus affected in its old sense of 'fond of': disaffected people have lost their fondness for those in charge.",
-      "source": "claude",
-      "user_id": null,
-      "revision": 3
-    },
-    {
       "id": 927,
       "word_id": 537,
       "text": "Edify comes from Latin aedificare, 'to build', as in edifice: to edify someone is to build up their mind or character.",
-      "source": "claude",
-      "user_id": null,
-      "revision": 3
-    },
-    {
-      "id": 928,
-      "word_id": 538,
-      "text": "Efface is e- ('out') plus face: to efface something is to wipe its face away until nothing shows.",
       "source": "claude",
       "user_id": null,
       "revision": 3
@@ -77300,6 +77369,30 @@
       "id": 1077,
       "word_id": 625,
       "text": "Interloper joins inter-, 'between', with -loper, 'runner': an interloper runs in among people who never invited them.",
+      "source": "claude",
+      "user_id": null,
+      "revision": 3
+    },
+    {
+      "id": 1078,
+      "word_id": 536,
+      "text": "Disaffected is dis- ('undo') plus affect: to disaffect people is to turn their loyalty away, so disaffected people have lost their fondness for those in charge.",
+      "source": "claude",
+      "user_id": null,
+      "revision": 3
+    },
+    {
+      "id": 1079,
+      "word_id": 538,
+      "text": "Efface is ef- (from Latin ex-, 'out') plus face: to efface something is to wipe its face away until nothing shows.",
+      "source": "claude",
+      "user_id": null,
+      "revision": 3
+    },
+    {
+      "id": 1080,
+      "word_id": 587,
+      "text": "Purview comes from Anglo-French purveu, provided, a word used in old laws. It also ends in view: matters within your purview are in view of your authority.",
       "source": "claude",
       "user_id": null,
       "revision": 3
@@ -129931,8 +130024,8 @@
     },
     {
       "path": "definitions/1025.mp3",
-      "bytes": 17032,
-      "key": "a0345344461d2ef6",
+      "bytes": 14524,
+      "key": "f5d24f086ddd489f",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -130078,8 +130171,8 @@
     },
     {
       "path": "definitions/1003.mp3",
-      "bytes": 22047,
-      "key": "40f49130415575ec",
+      "bytes": 25704,
+      "key": "e5639110e901b5b7",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -130484,8 +130577,8 @@
     },
     {
       "path": "definitions/1237.mp3",
-      "bytes": 16614,
-      "key": "6b3d6e543087e703",
+      "bytes": 15256,
+      "key": "98c4a56319ffd99d",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -130673,8 +130766,8 @@
     },
     {
       "path": "definitions/1216.mp3",
-      "bytes": 15256,
-      "key": "4ec00691d796089e",
+      "bytes": 17554,
+      "key": "0220015e26237729",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -131247,8 +131340,8 @@
     },
     {
       "path": "definitions/1225.mp3",
-      "bytes": 16196,
-      "key": "036af5eb1dfebd8a",
+      "bytes": 18390,
+      "key": "fe7e71086d7c221b",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -134957,8 +135050,8 @@
     },
     {
       "path": "hooks/536.mp3",
-      "bytes": 36362,
-      "key": "8d261070bf468dff",
+      "bytes": 42109,
+      "key": "09c5933a27d5b191",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -134971,8 +135064,8 @@
     },
     {
       "path": "hooks/538.mp3",
-      "bytes": 28212,
-      "key": "94cd245ee350617b",
+      "bytes": 31138,
+      "key": "ebd690bfbf9d74bb",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -135315,7 +135408,7 @@
     {
       "path": "hooks/587.mp3",
       "bytes": 42841,
-      "key": "03e56a74270ae37b",
+      "key": "f9170a32d6d1d8bc",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -191281,6 +191374,355 @@
         "alsoMeans": 5
       },
       "checker_notes": "Origin: 'made its neuter form a noun' uses grammar jargon most learners will not follow; 'from modern Latin moratorium, a delay, from Late Latin moratorius, delaying, from morari, to delay' says the same in plain words. Facts match Wiktionary. Pairings: a moratorium on is a generic frame with no partner that shows the meaning; declared a moratorium and temporary moratorium are fine (debt moratorium would belong to the other sense). Tone null is right: only Cambridge marks it formal."
+    },
+    {
+      "id": 1626,
+      "word_id": 458,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "register",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary (Late Latin histrionicus from Latin histrionicus, from histrio \"actor\") and the Oxford Learner's word origin; no hedge in either. Roots left empty: histrio shows up only in histrionics. Tone: Oxford (formal, disapproving) and Cambridge (disapproving) agree on disapproving; formal is Oxford only. Pairings from Google Books 2010 to 2022: histrionic display 1.06, histrionic gestures 1.23, histrionic behavior 0.95 (histrionic personality, 47, left out as a clinical label). Other sense shown: the acting sense is in AHD and Dictionary.com, and histrionic art, talent and ability are among the most frequent pairings. Hook unchanged: histrio \"actor\" matches the sources.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 4
+      },
+      "checker_notes": "Weakest points: pairings and Also means. The three pairings are about 1 per billion in Google Books (display 1.06, gestures 1.23, behavior 0.95 plus behaviour 0.68). That is low, but it is the ceiling for the first sense: the tool's top partners are the clinical 'histrionic personality' and the theatre sense (art, talent, ability). The theatre sense shown under Also means is real ('histrionic art' 3.07) but found mostly in formal or older writing; Oxford and Cambridge do not list it. Origin and hook match Wiktionary (Late Latin histrionicus from histrio, actor) and are in the writer's own words. Disapproving matches Oxford, Cambridge and Longman (histrionics)."
+    },
+    {
+      "id": 1627,
+      "word_id": 484,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary (Italian patina, from Latin patina \"dish, pan\", borrowed from Ancient Greek patane; the Greek word's own source is given as uncertain, so I stop at patane) and Oxford Learner's (\"shallow dish\"). Neither explains the step from dish to film, so the origin says it is not clear rather than inventing one. Roots empty (paten and pan are not stems a learner would link). No tone label in Oxford, Cambridge or Longman for the first sense; Cambridge alone marks the figurative sense formal. Pairings: green patina 11.0, patina of age 10.6, rich patina 3.5. Other sense shown: patina of respectability, of legitimacy and of success are common. Hook unchanged: Oxford gives Latin patina as \"shallow dish\", and the dish is offered as a picture, not as the reason for the meaning.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 4
+      },
+      "checker_notes": "Weakest point: the Also means plain definition 'An outward look of a quality' is a little stiff; it does not retell the Oxford example ('the patina of success') or Longman's 'a patina of wealth/success'. Origin matches Wiktionary (Italian, Latin patina 'dish, pan', Ancient Greek patane) and rightly says the dish-to-film step is unclear; the hook only asks the learner to picture a dish and claims nothing false. Pairings are common (green 11.0, patina of age 10.6, rich 3.5)."
+    },
+    {
+      "id": 1628,
+      "word_id": 505,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings"
+      ],
+      "notes": "Origin checked against Wiktionary (Medieval Latin subsumere, from sub- + sumo \"to take\"; compare consume) and Oxford Learner's (sub- + sumere). Root sumere: consume, presume, assume, resume. Tone formal: Oxford, Cambridge and Longman all mark it formal. Pairings: subsumed under the heading 10.4 and subsumed under the category 10.5 (per billion 4-word phrases), subsumed into 149; subsumed into is a pattern more than a partner. Other sense (a case under a general rule) not shown: it is a near-repeat of the first sense in logic. Hook unchanged: sub \"under\" and sumere \"to take\" match.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: pairings. 'subsumed under the heading' (10.4) and 'subsumed under the category' (10.5) are near repeats of one frame, and 'subsumed into' (149) is a bare preposition; 'subsumed under' (364) is the commonest form. Origin matches Wiktionary (Medieval Latin subsumere, sub- + sumere 'take', compare consume); presume is also from sumere, so the claim holds. Root sumere is in the linking form and shows in consume, presume, assume, resume. Formal is marked by all three learner's dictionaries."
+    },
+    {
+      "id": 1629,
+      "word_id": 521,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary (French bander \"to bandy at tennis\", stated without a hedge), Oxford Learner's (\"perhaps\" from French bander; first English sense \"pass a ball to and fro\") and Longman (\"probably\"); I keep the dictionaries' \"probably\". Roots empty. First sense (bandy about/around) has no label in Oxford or Cambridge. Other sense shown as old-fashioned: Oxford and Cambridge both mark the idiom bandy words old-fashioned, and bandying words is still frequent in the collocation data. Pairings: bandied about 117, bandied around 17, name bandied about 3.4; the first two are the phrasal verb itself rather than partners. Hook unchanged: Oxford dates the first sense as passing a ball to and fro.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 4
+      },
+      "checker_notes": "Weakest points: pairings and Also means. 'bandied about' (117) and 'bandied around' (17) are the same particle frame twice, and only 'name bandied about' (3.4) has a partner that shows what gets bandied. The 'bandy words' sense is old-fashioned (Cambridge and Longman both mark it so, which supports the label), and the plain definition does not show that it lives almost only in the fixed phrase 'bandy words'. Origin: Wiktionary gives French bander 'to bandy at tennis' without a hedge; 'probably' is extra caution that Merriam-Webster's 'perhaps' supports, and 'first meant to hit a ball back and forth' is backed by Etymonline's 1570s 'to strike back and forth' rather than Wiktionary itself. Not copied."
+    },
+    {
+      "id": 1630,
+      "word_id": 527,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 4,
+        "tone": 5,
+        "watchOut": 4,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "watchOut",
+        "pairings"
+      ],
+      "notes": "Origin checked against Wiktionary (French carene \"keel\", from Italian carena, from Latin carina, late 16th century) and Oxford Learner's, which says the current sense was influenced by the verb career; Wiktionary only notes that some count the rushing sense a confusion with career, so the origin says \"shaped partly\". Roots empty. No tone label in Oxford, Cambridge or Longman (only regional labels). Watch-out written as a regional fact from Longman (\"American English\", with British career as the synonym) and Oxford (\"especially North American English\"), not as an error claim and not in the frame of Wiktionary's usage note. Pairings: car careened 12.2, careened out of control 6.6, careened around the corner 7.7. Ship sense not shown: nautical and rarely met. Hook unchanged: carina \"keel\" and tipping a ship on its side are right; the car comparison is an analogy.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 4,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: the watch-out note. It is true and not copied (Longman: careen American English, SYN career British English; Oxford: especially North American; Cambridge: mainly US) and it does not use Wiktionary's usage-note frame. But it states the matter only as a regional difference; the real mix-up is that some readers, especially British ones, treat careen for 'rush headlong' as a confusion with career, which the note only implies. Origin matches Wiktionary (French carene, Italian carena, Latin carina 'keel'); the influence of career is in Oxford's word origin. Pairings are common (car careened 12.2, around the corner 7.7, out of control 6.6)."
+    },
+    {
+      "id": 1631,
+      "word_id": 536,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 4,
+        "hook": 4,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings",
+        "hook"
+      ],
+      "notes": "Origin checked against Wiktionary (disaffect + -ed; disaffect from dis- + affect in its \"influence\" entry, glossed \"cause a loss of affection, sympathy or loyalty\"), Oxford Learner's (dis- expressing reversal + affect \"pretend to have or feel\", mid 17th century) and Dictionary.com (1625 to 1635). The two disagree on which affect, so the origin says sources differ. Roots empty. Tone null: only Longman marks it formal. Pairings: disaffected youth 15.2, disaffected members 6.6, disaffected voters 2.6. Hook changed: the old hook said dis- \"not\" plus affected in an old sense of \"fond of\", which neither source gives for affected (Wiktionary ties disaffect to affect \"influence\"). The new hook keeps only what both support: dis- reversing affect, and disaffect meaning to turn loyalty away.",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: origin. 'Sources differ on which old sense of affect lies behind it' is true (Wiktionary links disaffect to affect 'influence', Etymonline to affect 'like, be fond of') but vague, and the origin never names the link a learner needs (losing one's affection or goodwill). Facts are otherwise right (disaffect = dis- + affect, 1600s) and not copied. Null tone is right: only Longman marks it formal. Pairings are common (youth 15.2, members 6.6, voters 2.6)."
+    },
+    {
+      "id": 1632,
+      "word_id": 538,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 4,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "watchOut",
+        "pairings",
+        "hook",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary (Middle French effacer, from Old French esfacier \"remove the face\"; face from Late Latin facia, from Latin facies), Oxford Learner's (French effacer, prefix from Latin ex- \"away from\" + face) and Dictionary.com (see ef-, face). Root facies, as in facial and superficial. Tone formal: Oxford, Cambridge and Longman all mark the erasing sense formal; Cambridge does not mark efface yourself, so the other sense stays null. Watch-out: efface and deface are a commonly confused pair (Longman cross-refers deface). Pairings: efface the memory 3.3, efface the traces 1.3, effaced by time 1.8 (per billion 3-word phrases). Other sense shown: efface himself, herself and itself are the most frequent pairings, and self-effacing is common. Hook changed: e- became ef- (from Latin ex-, \"out\"), since the English and French prefix is ef-, from Latin ex- by way of Old French es-.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 4,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest points: watch-out note and pairings. Efface and deface are a known confusable pair and the note is true, but the mix-up is less common than the classic watch-out words, and 'It is not deface' reads awkwardly. Pairings are moderate: 'efface the memory' 3.3 (Cambridge's own example frame), 'effaced by time' 1.8, 'efface the traces' 1.25; 'completely effaced' (8.2) is more common. Origin matches Wiktionary (Middle French effacer from Old French esfacier 'remove the face'); es- from Latin ex- and face from Latin facies are standard. Root facies is in the linking form and shows in face, facial, facet, surface. Formal is marked by Oxford, Cambridge and Longman."
+    },
+    {
+      "id": 1633,
+      "word_id": 565,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 4,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings"
+      ],
+      "notes": "Origin checked against Wiktionary (Middle French machination and directly Latin machinationem, from machinor \"devise, invent\"; surface analysis machine + -ation) and Oxford Learner's (machinari \"contrive\", from machina). Root machina, as in machine and machinery. Tone disapproving: Oxford marks it disapproving and Longman says \"used to show disapproval\"; Cambridge has no label. Pairings: political machinations 52.3, secret machinations 5.5, machinations of power 3.7 (per billion 3-word phrases). Hook unchanged; its gloss \"to contrive or plot\" goes a little past Wiktionary's \"devise, invent\" but matches the Latin verb's use and Oxford's \"contrive\".",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: origin. It is a straight chain of glosses (machinatio, machinari 'devise, contrive', machina 'device, contrivance') in the same order and nearly the same glosses as Etymonline's entry; short glosses are fine, but a sentence of the writer's own linking 'device' to 'scheme' would make it less close to the source. Facts match Wiktionary (Middle French and directly Latin, from machinor 'devise'). Root machina is in the linking form (machine, machinery). Disapproving: Oxford marks it and Longman says 'used to show disapproval', so two agree."
+    },
+    {
+      "id": 1634,
+      "word_id": 587,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 4,
+        "hook": 4,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings",
+        "hook"
+      ],
+      "notes": "Origin checked against Wiktionary (Middle English purveu \"proviso\", from Anglo-Norman purveu est \"it is provided\" or purveu que, statutory language, from Old French porveu, from Latin provideo; influenced by view) and Oxford Learner's (from providere, pro- + videre; early use as a legal term for the body of a statute). Root videre, spelled as for prudent. Tone null: Oxford and Cambridge mark it formal, Longman does not. Hook changed: \"a word that opened old laws\" became \"a word used in old laws\"; Longman says the phrase began a law, but Wiktionary says only that it was statutory language, so the hook now says what all the sources share. The \"ends in view\" part stays, since Wiktionary says view influenced the word. The other sense (range of sight or understanding) is not shown: learner's dictionaries do not give it. Main session, round 2: register stays null. Cambridge marks purview formal and Oxford marks only the idiom within/outside the purview of (formal); the cached Longman page has no formal label at all, so the all-three rule for formal is not met. Round 3: register set to formal. The cached Longman page is only a headword stub; Longman's phrase entry within/outside the purview of, which carries the sense, is labeled formal, so all three dictionaries mark it.",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest points: origin and pairings. Formal now matches Oxford (the idiom, its only sense), Longman (the phrase entry) and Cambridge. Origin facts match Wiktionary (Anglo-Norman purveu est 'it is provided', statutory language, Latin providere, influenced by view) and root videre is right, but it skips how 'the body of a law' became 'scope of authority'. Pairings are common (within 192, outside 82, beyond 51) but all one frame; 'exclusive purview' (10.8) would show the meaning."
+    },
+    {
+      "id": 1635,
+      "word_id": 597,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary (Middle English spate, spait \"a flood\", influenced by Scots spate; further origin uncertain, possibly related to spatter and Dutch spatten), Oxford Learner's (of unknown origin) and Longman (\"perhaps\" from Old French espoit). The origin opens with the hedge and keeps \"perhaps\". Roots empty. No tone label in the learner's dictionaries. Pairings: spate of attacks 5.5 (per billion 3-word phrases), recent spate 31.7, sudden spate 3.6. Other sense shown, with the plain line now describing the flood itself rather than the river; Oxford and Cambridge give \"in (full) spate\" for a river. Hook unchanged: the Middle English and Scots word meant a flood.",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 4
+      },
+      "checker_notes": "Weakest points: origin and Also means. 'Of uncertain origin.' overstates: Wiktionary gives the immediate source (Middle English spate 'flood', with Scots spate) and calls only the further origin uncertain; 'Its earlier origin is uncertain' would be exact. The hedge on spatter is kept correctly. The river sense under Also means is current but chiefly British and mostly in the phrase 'in (full) spate'. Pairings are common (recent 31.7, spate of attacks 5.5, sudden 3.6)."
+    },
+    {
+      "id": 1636,
+      "word_id": 601,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings"
+      ],
+      "notes": "Origin checked against Wiktionary (Middle English supplanten, from Old French supplanter, from Latin supplanto \"trip up\", from sub + planta \"sole\"), Oxford Learner's and Longman (\"to defeat by causing to fall over with the foot\"). Roots empty: planta shows up only in technical words such as plantar. Tone null: Oxford and Cambridge mark it formal, Longman does not. Pairings: largely supplanted 25.3, gradually supplanted 11.6, supplanted the old 4.5; the two adverbs are common but say little about the meaning. Hook unchanged: supplantare \"trip up\" and planta \"sole\" match. Main session, round 2: pairings now supplant the old (5.0 per billion), supplanted by (337) and largely supplanted (25.3), so two show the old giving way to the new; dropped gradually supplanted and supplanted the old. Round 3: pairings now supplant traditional (3.9), supplant existing (5.7) and largely supplanted (25.3); the first two show the new taking the place of the established.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: pairings. 'supplant existing' (5.7) and 'supplant traditional' (3.9) come from the tool's lists and show what gets replaced; 'largely supplanted' (25.3) is common but a generic adverb. Origin and hook match Wiktionary (Old French supplanter, Latin supplantare 'trip up', sub + planta 'sole') and are in the writer's own words. Null tone is right: Longman does not mark it formal."
     }
   ]
 }
