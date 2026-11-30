@@ -139,6 +139,25 @@ jobs:
             ~/.gradle/wrapper
           key: gradle-${{ runner.os }}-${{ hashFiles('package-lock.json', 'app.json') }}
           restore-keys: gradle-${{ runner.os }}-
+      # Settings in ~/.gradle apply to this runner only and leave the app's own
+      # Android project alone. On the first runs, Android's release lint check
+      # (lintVitalAnalyzeRelease) failed in three modules, and the build then
+      # made no progress for over an hour. Lint has no effect on what the
+      # stories look like, so it is skipped. Gradle also gets more memory than
+      # the 2 GB the Expo template sets. The runner has 16 GB.
+      - name: Configure Gradle for CI
+        run: |
+          mkdir -p ~/.gradle/init.d
+          cat > ~/.gradle/init.d/skip-lint-vital.gradle <<'EOF'
+          gradle.allprojects { project ->
+            project.tasks.configureEach { task ->
+              if (task.name.startsWith('lintVital')) {
+                task.enabled = false
+              }
+            }
+          }
+          EOF
+          echo 'org.gradle.jvmargs=-Xmx6g -XX:MaxMetaspaceSize=1g' >> ~/.gradle/gradle.properties
       # Chromatic's emulators run x86_64, which the CLI always builds.
       - name: Build Android Storybook
         id: build
