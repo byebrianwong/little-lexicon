@@ -68692,10 +68692,13 @@
       "syllables": 1,
       "difficultyTier": 4,
       "frequencyRank": 981894,
-      "etymology": null,
+      "etymology": "Old English hwettan meant to sharpen a blade and could also mean to urge someone on. German wetzen, to sharpen, is a relative.",
       "roots": [],
-      "watchOut": null,
-      "pairings": [],
+      "watchOut": "It is often misspelled wet: you whet, or sharpen, an appetite or interest, you do not wet it.",
+      "pairings": [
+        "whet the appetite",
+        "whetted his appetite"
+      ],
       "audioUrl": "audio/words/616.mp3?v=a9c5b5cec3dd",
       "hookAudioUrl": "audio/hooks/616.mp3?v=7feea9e84f7a",
       "senses": [
@@ -68945,10 +68948,16 @@
       "syllables": 3,
       "difficultyTier": 1,
       "frequencyRank": 153505,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin attritio was a rubbing against something, from atterere, to wear away, built on terere, to rub. A group thinned by attrition is worn down bit by bit, like stone under water.",
+      "roots": [
+        "terere"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "war of attrition",
+        "attrition rate",
+        "student attrition"
+      ],
       "audioUrl": "audio/words/618.mp3?v=307fe8106de6",
       "hookAudioUrl": "audio/hooks/618.mp3?v=92b26c814417",
       "senses": [
@@ -68957,7 +68966,7 @@
           "definition": "The slow thinning of a group or force as members drop out or are lost over time and not replaced.",
           "plainLanguageDefinition": "A slow loss of people or strength over time, often because those who leave are not replaced.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1346.mp3?v=551f47a13de3",
           "examples": [
@@ -69019,7 +69028,7 @@
           "definition": "The grinding down of rock or tooth enamel by repeated rubbing.",
           "plainLanguageDefinition": null,
           "senseOrder": 2,
-          "register": null,
+          "register": "technical",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1399.mp3?v=c35a93bcfe34",
           "examples": [],
@@ -69064,10 +69073,14 @@
       "syllables": 3,
       "difficultyTier": 5,
       "frequencyRank": 1990588,
-      "etymology": null,
+      "etymology": "From Medieval Latin bifurcatus, forked in two, made of bi-, two, and Latin furca, a fork.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "artery bifurcates",
+        "trachea bifurcates",
+        "bifurcates into two"
+      ],
       "audioUrl": "audio/words/619.mp3?v=718c3d49599c",
       "hookAudioUrl": "audio/hooks/619.mp3?v=345e28c669e2",
       "senses": [
@@ -69076,7 +69089,7 @@
           "definition": "Split into two diverging branches or paths, or make something split that way.",
           "plainLanguageDefinition": "To split in two, the way a single road forks to the left and the right.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1349.mp3?v=3bcac11d65dc",
           "examples": [
@@ -69167,10 +69180,16 @@
       "syllables": 4,
       "difficultyTier": 5,
       "frequencyRank": 1636040,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Medieval Latin expropriatus, made of ex-, out of, and Latin proprius, one's own, which is also behind proper and appropriate. Expropriated property is taken out of its owner's hands.",
+      "roots": [
+        "proprius"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "expropriate land",
+        "expropriated property",
+        "the government expropriated"
+      ],
       "audioUrl": "audio/words/620.mp3?v=13ebc65569de",
       "hookAudioUrl": "audio/hooks/620.mp3?v=459f19ac8cee",
       "senses": [
@@ -69179,7 +69198,7 @@
           "definition": "Use official power to take private land or assets from their owners, often for public projects.",
           "plainLanguageDefinition": "For a government to seize people's land, homes or businesses, often to put them to public use.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1351.mp3?v=222551dd1a01",
           "examples": [
@@ -69267,10 +69286,14 @@
       "syllables": 4,
       "difficultyTier": 3,
       "frequencyRank": 459768,
-      "etymology": null,
+      "etymology": "Formed in English in the late 1800s by joining extra-, outside, to the end of interpolate, to estimate between known values. To extrapolate is to estimate beyond them.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "extrapolate from",
+        "extrapolate the results",
+        "extrapolate beyond"
+      ],
       "audioUrl": "audio/words/621.mp3?v=c7f9e435b397",
       "hookAudioUrl": "audio/hooks/621.mp3?v=01f0e7f852ee",
       "senses": [
@@ -69363,10 +69386,16 @@
       "syllables": 2,
       "difficultyTier": 2,
       "frequencyRank": 229611,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From French gentil, well-born, which goes back to Latin gens, a clan or family, also the source of gentle and gentile. The mocking sense of prim or put-on grew in the 1800s.",
+      "roots": [
+        "gens"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "genteel poverty",
+        "shabby genteel",
+        "genteel manners"
+      ],
       "audioUrl": "audio/words/622.mp3?v=dcb2d5e6afaa",
       "hookAudioUrl": "audio/hooks/622.mp3?v=60c75f90a7ee",
       "senses": [
@@ -69375,7 +69404,7 @@
           "definition": "Polished in an upper-class way, sometimes so carefully that it seems prim or put on.",
           "plainLanguageDefinition": "Very proper and refined, in a fussy or upper-class way.",
           "senseOrder": 1,
-          "register": null,
+          "register": "old-fashioned",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1355.mp3?v=0e55fb6cb84d",
           "examples": [
@@ -69470,10 +69499,16 @@
       "syllables": 3,
       "difficultyTier": 1,
       "frequencyRank": 100927,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Ancient Greek heuriskein, to find, the verb behind eureka, I have found. The English form is irregular, since the Greek adjective was heuretikos.",
+      "roots": [
+        "heuriskein"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "availability heuristic",
+        "heuristics and biases",
+        "rely on heuristics"
+      ],
       "audioUrl": "audio/words/623.mp3?v=01ccfa9ef42b",
       "hookAudioUrl": "audio/hooks/623.mp3?v=10c71473fa60",
       "senses": [
@@ -69570,10 +69605,16 @@
       "syllables": 5,
       "difficultyTier": 3,
       "frequencyRank": 445749,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Latin incendiarius, fire-raising, from incendere, to set on fire, built on candere, to glow or be hot. Incense, burned for its scent, comes from the same verb.",
+      "roots": [
+        "candere"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "incendiary rhetoric",
+        "incendiary language",
+        "incendiary speeches"
+      ],
       "audioUrl": "audio/words/624.mp3?v=5cddc527a02b",
       "hookAudioUrl": "audio/hooks/624.mp3?v=94aff6c82a76",
       "senses": [
@@ -69642,11 +69683,11 @@
         {
           "senseId": 1400,
           "definition": "Filled with fuel or chemicals meant to set its target ablaze.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Meant to burn whatever it hits, like certain bombs, shells and bullets.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1400.mp3?v=88fae1eaca17",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1400.mp3?v=19c249fb9c7f",
           "examples": [],
           "distractors": []
         }
@@ -69689,12 +69730,16 @@
       "syllables": 4,
       "difficultyTier": 5,
       "frequencyRank": 1298870,
-      "etymology": null,
+      "etymology": "It first meant, spelled enterloper, a trader who poached on a chartered company's monopoly. It joins inter-, between, with loper, a runner, as in the old word landloper, a vagabond.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "unwelcome interloper",
+        "felt like an interloper",
+        "foreign interlopers"
+      ],
       "audioUrl": "audio/words/625.mp3?v=066244d7fffb",
-      "hookAudioUrl": "audio/hooks/625.mp3?v=bfb1e226800e",
+      "hookAudioUrl": "audio/hooks/625.mp3?v=711d7c4d572a",
       "senses": [
         {
           "senseId": 1360,
@@ -69777,7 +69822,7 @@
         }
       ],
       "mnemonics": [
-        "Interloper joins inter-, 'between', with -loper, from Dutch loper, 'runner': an interloper runs in among people who never invited them."
+        "Interloper joins inter-, 'between', with -loper, 'runner': an interloper runs in among people who never invited them."
       ]
     },
     {
@@ -69788,10 +69833,16 @@
       "syllables": 2,
       "difficultyTier": 1,
       "frequencyRank": 106596,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Latin junctura, a joint, from jungere, to join, the verb behind junction. It first meant a joining and later a point in the course of events.",
+      "roots": [
+        "jungere"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "critical juncture",
+        "at this juncture",
+        "crucial juncture"
+      ],
       "audioUrl": "audio/words/626.mp3?v=e567a6fa2e0c",
       "hookAudioUrl": "audio/hooks/626.mp3?v=1616be2528f0",
       "senses": [
@@ -69800,7 +69851,7 @@
           "definition": "A moment in the course of events, often one where much depends on what happens next.",
           "plainLanguageDefinition": "A moment in how things unfold, often one where a big choice has to be made.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1361.mp3?v=83fe4e7e3158",
           "examples": [
@@ -69855,11 +69906,11 @@
         {
           "senseId": 1401,
           "definition": "The spot where two pieces are fastened or fitted together.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "The spot where one part is joined to another, such as two boards or two lengths of pipe.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1401.mp3?v=7ba9decb1a41",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1401.mp3?v=6bea15c2dd83",
           "examples": [],
           "distractors": []
         }
@@ -69898,10 +69949,16 @@
       "syllables": 5,
       "difficultyTier": 2,
       "frequencyRank": 287027,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Built on Latin morari, to delay (from mora, a delay): Late Latin moratorius meant delaying, and modern Latin made its neuter form a noun.",
+      "roots": [
+        "morari"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "a moratorium on",
+        "declared a moratorium",
+        "temporary moratorium"
+      ],
       "audioUrl": "audio/words/627.mp3?v=b4aed5b57a0e",
       "hookAudioUrl": "audio/hooks/627.mp3?v=c23a8858d3c3",
       "senses": [
@@ -69970,11 +70027,11 @@
         {
           "senseId": 1402,
           "definition": "A legal grace period that lets debtors put off their payments for a time.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "An officially allowed pause in paying back debts, such as mortgage or loan payments.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1402.mp3?v=6471e8f1fd2c",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1402.mp3?v=fa2974feaa37",
           "examples": [],
           "distractors": []
         }
@@ -70013,10 +70070,16 @@
       "syllables": 3,
       "difficultyTier": 3,
       "frequencyRank": null,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin palpare meant \"to touch gently\"; its adjective palpabilis, \"able to be touched\", reached English through Middle French. A palpable mood feels solid enough to touch.",
+      "roots": [
+        "palpare"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "palpable tension",
+        "almost palpable",
+        "palpable excitement"
+      ],
       "audioUrl": "audio/words/628.mp3?v=c42f8290b3a2",
       "hookAudioUrl": "audio/hooks/628.mp3?v=17f3fe6b7c81",
       "senses": [
@@ -70085,11 +70148,11 @@
         {
           "senseId": 1403,
           "definition": "Physically present in a way that a hand could feel.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Solid or real enough that a hand could feel it, as a doctor feels a lump.",
           "senseOrder": 2,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1403.mp3?v=510fd8fddc01",
+          "audioUrl": "audio/definitions/1403.mp3?v=96b238bd9629",
           "examples": [],
           "distractors": []
         }
@@ -70140,10 +70203,16 @@
       "syllables": 2,
       "difficultyTier": 1,
       "frequencyRank": 128481,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Ancient Greek prassein, \"to do\", gave the noun praxis, \"action, doing\", which English took both straight from Greek and by way of Latin. Practical comes from the same verb.",
+      "roots": [
+        "prassein"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "theory and praxis",
+        "political praxis",
+        "feminist praxis"
+      ],
       "audioUrl": "audio/words/629.mp3?v=43410ae88de6",
       "hookAudioUrl": "audio/hooks/629.mp3?v=1e3ac5d3fed0",
       "senses": [
@@ -70152,7 +70221,7 @@
           "definition": "Ideas carried out in practice, as opposed to just worked out in theory.",
           "plainLanguageDefinition": "Turning what you know or believe into things you actually do.",
           "senseOrder": 1,
-          "register": null,
+          "register": "technical",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1369.mp3?v=bcfdf3252684",
           "examples": [
@@ -70207,11 +70276,11 @@
         {
           "senseId": 1388,
           "definition": "An established way of doing things that a group follows as a matter of course.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "A custom or settled way of doing things that a group keeps to.",
           "senseOrder": 2,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1388.mp3?v=3319afa49cab",
+          "audioUrl": "audio/definitions/1388.mp3?v=91fcfc83bf19",
           "examples": [],
           "distractors": []
         }
@@ -70242,10 +70311,16 @@
       "syllables": 4,
       "difficultyTier": 1,
       "frequencyRank": 118491,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin prae (\"before\") and rogare (\"to ask\") gave praerogativus, \"voting first\", and English took the noun through Anglo-Norman. Being asked for your vote first was a privilege, so the word came to mean a special right.",
+      "roots": [
+        "rogare"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "royal prerogative",
+        "exclusive prerogative",
+        "sole prerogative"
+      ],
       "audioUrl": "audio/words/630.mp3?v=4f2f20f2e8c6",
       "hookAudioUrl": "audio/hooks/630.mp3?v=ab57459ea958",
       "senses": [
@@ -70342,10 +70417,16 @@
       "syllables": 3,
       "difficultyTier": 1,
       "frequencyRank": 100146,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin semen, \"seed\", gave seminalis, \"of seed\", which came into English through Old French. A seminal work is a seed that later work grows from.",
+      "roots": [
+        "semen"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "seminal work",
+        "seminal paper",
+        "seminal study"
+      ],
       "audioUrl": "audio/words/631.mp3?v=a9acd1d6d8cc",
       "hookAudioUrl": "audio/hooks/631.mp3?v=5430fa7ebc4e",
       "senses": [
@@ -70354,7 +70435,7 @@
           "definition": "Breaking new ground in a way that strongly shapes later work in the same field.",
           "plainLanguageDefinition": "Being an early work that many later ones learned from and followed.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1371.mp3?v=b4143f113e6d",
           "examples": [
@@ -70414,11 +70495,11 @@
         {
           "senseId": 1389,
           "definition": "Relating to semen, the fluid that carries sperm.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "In biology, to do with the sperm-carrying fluid that males release.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1389.mp3?v=49a2733e20fa",
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1389.mp3?v=1dc07a8845b5",
           "examples": [],
           "distractors": []
         }
@@ -70461,10 +70542,13 @@
       "syllables": 3,
       "difficultyTier": 5,
       "frequencyRank": 1694594,
-      "etymology": null,
+      "etymology": "In Latin a sequester was a trustee who held disputed property for both sides. Late Latin made the verb sequestrare, \"to set aside for safekeeping\", which reached English through Old French.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "sequestered himself",
+        "sequester themselves"
+      ],
       "audioUrl": "audio/words/632.mp3?v=857076716968",
       "hookAudioUrl": "audio/hooks/632.mp3?v=dec15720f8a9",
       "senses": [
@@ -70533,22 +70617,22 @@
         {
           "senseId": 1390,
           "definition": "Hold a debtor's property under a court order until a claim is settled.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "In law, for a court to take charge of someone's goods until they settle what they owe.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1390.mp3?v=6ce4aedb13cf",
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1390.mp3?v=2ef286958e50",
           "examples": [],
           "distractors": []
         },
         {
           "senseId": 1391,
           "definition": "Capture carbon dioxide or another gas and lock it away where it cannot reach the air.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "In science, to lock carbon dioxide away in rock, soil or plants so it stays out of the air.",
           "senseOrder": 3,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1391.mp3?v=b94dbab2d119",
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1391.mp3?v=80852dbb86e8",
           "examples": [],
           "distractors": []
         }
@@ -70579,10 +70663,14 @@
       "syllables": 3,
       "difficultyTier": 3,
       "frequencyRank": 385311,
-      "etymology": null,
+      "etymology": "Latin stipulari meant \"to demand a formal promise\", and English made stipulate from its past participle, stipulatus. What you stipulate is a term the other side must promise to meet.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "law stipulates",
+        "contract stipulates",
+        "expressly stipulated"
+      ],
       "audioUrl": "audio/words/633.mp3?v=658da90c23d5",
       "hookAudioUrl": "audio/hooks/633.mp3?v=c8fb000401ce",
       "senses": [
@@ -70591,7 +70679,7 @@
           "definition": "Set down in binding terms a specific condition that must be met.",
           "plainLanguageDefinition": "To make something a firm condition of a deal or a rule.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1376.mp3?v=d875075a2530",
           "examples": [
@@ -70651,11 +70739,11 @@
         {
           "senseId": 1392,
           "definition": "Agree, in a lawsuit or debate, to treat a fact as settled so no one needs to prove it.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "In court, to accept a fact as given so neither side has to prove it.",
           "senseOrder": 2,
-          "register": null,
+          "register": "technical",
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1392.mp3?v=03dad8cac85f",
+          "audioUrl": "audio/definitions/1392.mp3?v=58beddff54da",
           "examples": [],
           "distractors": []
         }
@@ -70690,10 +70778,16 @@
       "syllables": 3,
       "difficultyTier": 4,
       "frequencyRank": 750372,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin jugum, \"yoke\", gave jugare (\"to yoke\"), and with sub (\"under\") the verb subjugare: to put a people under the yoke like cattle. Conjugate is built on the same verb jugare.",
+      "roots": [
+        "jugum"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "subjugated peoples",
+        "subjugate women",
+        "completely subjugated"
+      ],
       "audioUrl": "audio/words/634.mp3?v=1c35bd960d23",
       "hookAudioUrl": "audio/hooks/634.mp3?v=888a2b643f60",
       "senses": [
@@ -70702,7 +70796,7 @@
           "definition": "Force a people or group under one's rule and keep them powerless.",
           "plainLanguageDefinition": "To take control of people by force and keep them down.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1379.mp3?v=ae0409be6228",
           "examples": [
@@ -70762,11 +70856,11 @@
         {
           "senseId": 1393,
           "definition": "Rank one goal or interest below another and let it give way.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To hold back one aim so that a more pressing one can come first.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1393.mp3?v=b2b1e132281d",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1393.mp3?v=356a5ed8bcfa",
           "examples": [],
           "distractors": []
         }
@@ -70821,10 +70915,16 @@
       "syllables": 2,
       "difficultyTier": 2,
       "frequencyRank": 287387,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin subvertere, \"to overturn\", joins sub (\"from below\") and vertere (\"to turn\"), and English took it through Old French. Something subverted is tipped over from underneath.",
+      "roots": [
+        "vertere"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "subvert democracy",
+        "subvert the constitution",
+        "subvert the government"
+      ],
       "audioUrl": "audio/words/635.mp3?v=f89fac3eebca",
       "hookAudioUrl": "audio/hooks/635.mp3?v=6802eaf15528",
       "senses": [
@@ -70833,7 +70933,7 @@
           "definition": "Undercut the power of an established order, often by stealth.",
           "plainLanguageDefinition": "To work against a system or idea in hidden ways, trying to bring it down.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1381.mp3?v=ad2b8dfed6aa",
           "examples": [
@@ -70893,22 +70993,22 @@
         {
           "senseId": 1394,
           "definition": "Turn someone against their own loyalties or principles.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To lead a person away from their loyalty or beliefs.",
           "senseOrder": 2,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1394.mp3?v=9ec6f8520440",
+          "audioUrl": "audio/definitions/1394.mp3?v=186a16014949",
           "examples": [],
           "distractors": []
         },
         {
           "senseId": 1395,
           "definition": "Upend a familiar convention or what an audience expects to happen.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To turn a usual pattern upside down, as a film does with a twist nobody saw coming.",
           "senseOrder": 3,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1395.mp3?v=f0f2ac27d7ed",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1395.mp3?v=69f4384d385c",
           "examples": [],
           "distractors": []
         }
@@ -70955,10 +71055,14 @@
       "syllables": 2,
       "difficultyTier": 3,
       "frequencyRank": 491410,
-      "etymology": null,
+      "etymology": "Latin tepere (\"to be warm\") gave tepidus, \"lukewarm\", which in Latin could also mean faint or listless; English borrowed it directly.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "tepid response",
+        "tepid support",
+        "tepid reception"
+      ],
       "audioUrl": "audio/words/636.mp3?v=e3b3b02bcd32",
       "hookAudioUrl": "audio/hooks/636.mp3?v=a7bd9a9aa8fa",
       "senses": [
@@ -71027,11 +71131,11 @@
         {
           "senseId": 1396,
           "definition": "Only faintly warm, as water is after standing for a while.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Barely warm, like coffee left on a desk for an hour.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1396.mp3?v=21d1c9991c0a",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1396.mp3?v=bc7e52b415a9",
           "examples": [],
           "distractors": []
         }
@@ -71078,10 +71182,14 @@
       "syllables": 3,
       "difficultyTier": 2,
       "frequencyRank": 314587,
-      "etymology": null,
+      "etymology": "Made in English from un- (\"not\") and fettered. A fetter, Old English feter, is a chain for the feet, and the word is related to foot.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "unfettered access",
+        "unfettered discretion",
+        "unfettered capitalism"
+      ],
       "audioUrl": "audio/words/637.mp3?v=7199772e173b",
       "hookAudioUrl": "audio/hooks/637.mp3?v=16780f85a9a9",
       "senses": [
@@ -71090,7 +71198,7 @@
           "definition": "Free of any checks or restraints, so it can go as far as it will.",
           "plainLanguageDefinition": "Completely free, with no limits on what it can do.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1386.mp3?v=744d51d5aa37",
           "examples": [
@@ -71150,11 +71258,11 @@
         {
           "senseId": 1397,
           "definition": "Not held by chains or leg irons.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Free of chains or shackles.",
           "senseOrder": 2,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1397.mp3?v=318ba48c000f",
+          "audioUrl": "audio/definitions/1397.mp3?v=790376c78b85",
           "examples": [],
           "distractors": []
         }
@@ -71209,10 +71317,16 @@
       "syllables": 2,
       "difficultyTier": 3,
       "frequencyRank": 586816,
-      "etymology": null,
-      "roots": [],
+      "etymology": "It goes back to Latin viridis (\"green\"), through Old French vert and the verb verdoier, \"to be green\", whose present participle became Middle French verdoyant.",
+      "roots": [
+        "viridis"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "verdant hills",
+        "verdant valley",
+        "verdant fields"
+      ],
       "audioUrl": "audio/words/638.mp3?v=e5ca15fc2389",
       "hookAudioUrl": "audio/hooks/638.mp3?v=2fb8cd7cc8f5",
       "senses": [
@@ -71221,7 +71335,7 @@
           "definition": "Lush and green with plants that are growing well.",
           "plainLanguageDefinition": "Bright green and full of growing grass and trees.",
           "senseOrder": 1,
-          "register": null,
+          "register": "literary",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1387.mp3?v=588a57918368",
           "examples": [
@@ -71281,11 +71395,11 @@
         {
           "senseId": 1398,
           "definition": "Having the fresh green color of young leaves.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Bright green, the shade of spring growth.",
           "senseOrder": 2,
-          "register": null,
+          "register": "literary",
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1398.mp3?v=8f0661ed81fc",
+          "audioUrl": "audio/definitions/1398.mp3?v=a84a2025dcee",
           "examples": [],
           "distractors": []
         }

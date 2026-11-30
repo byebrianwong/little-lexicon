@@ -2,7 +2,7 @@
   "meta": {
     "note": "Pipeline record for Little Lexicon content. Word ids are permanent: saved progress refers to them. Edit content here, then run `npx tsx src/run.ts --only=export`.",
     "createdAt": "2026-09-27T21:49:57.900Z",
-    "updatedAt": "2026-11-30T03:31:49.978Z"
+    "updatedAt": "2026-11-30T03:39:03.129Z"
   },
   "counters": {
     "words": 638,
@@ -10,8 +10,8 @@
     "example_sentences": 6651,
     "word_relations": 6806,
     "distractors": 7475,
-    "mnemonics": 1076,
-    "reviews": 1603
+    "mnemonics": 1077,
+    "reviews": 1625
   },
   "words": [
     {
@@ -11049,8 +11049,14 @@
       "syllables": 1,
       "frequency_rank": 981894,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Old English hwettan meant to sharpen a blade and could also mean to urge someone on. German wetzen, to sharpen, is a relative.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": "It is often misspelled wet: you whet, or sharpen, an appetite or interest, you do not wet it.",
+      "pairings": [
+        "whet the appetite",
+        "whetted his appetite"
+      ]
     },
     {
       "id": 617,
@@ -11078,8 +11084,17 @@
       "syllables": 3,
       "frequency_rank": 153505,
       "difficulty_tier": 1,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin attritio was a rubbing against something, from atterere, to wear away, built on terere, to rub. A group thinned by attrition is worn down bit by bit, like stone under water.",
+      "audio_url": null,
+      "roots": [
+        "terere"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "war of attrition",
+        "attrition rate",
+        "student attrition"
+      ]
     },
     {
       "id": 619,
@@ -11089,8 +11104,15 @@
       "syllables": 3,
       "frequency_rank": 1990588,
       "difficulty_tier": 5,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Medieval Latin bifurcatus, forked in two, made of bi-, two, and Latin furca, a fork.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "artery bifurcates",
+        "trachea bifurcates",
+        "bifurcates into two"
+      ]
     },
     {
       "id": 620,
@@ -11100,8 +11122,17 @@
       "syllables": 4,
       "frequency_rank": 1636040,
       "difficulty_tier": 5,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Medieval Latin expropriatus, made of ex-, out of, and Latin proprius, one's own, which is also behind proper and appropriate. Expropriated property is taken out of its owner's hands.",
+      "audio_url": null,
+      "roots": [
+        "proprius"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "expropriate land",
+        "expropriated property",
+        "the government expropriated"
+      ]
     },
     {
       "id": 621,
@@ -11111,8 +11142,15 @@
       "syllables": 4,
       "frequency_rank": 459768,
       "difficulty_tier": 3,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Formed in English in the late 1800s by joining extra-, outside, to the end of interpolate, to estimate between known values. To extrapolate is to estimate beyond them.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "extrapolate from",
+        "extrapolate the results",
+        "extrapolate beyond"
+      ]
     },
     {
       "id": 622,
@@ -11122,8 +11160,17 @@
       "syllables": 2,
       "frequency_rank": 229611,
       "difficulty_tier": 2,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From French gentil, well-born, which goes back to Latin gens, a clan or family, also the source of gentle and gentile. The mocking sense of prim or put-on grew in the 1800s.",
+      "audio_url": null,
+      "roots": [
+        "gens"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "genteel poverty",
+        "shabby genteel",
+        "genteel manners"
+      ]
     },
     {
       "id": 623,
@@ -11133,8 +11180,17 @@
       "syllables": 3,
       "frequency_rank": 100927,
       "difficulty_tier": 1,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Ancient Greek heuriskein, to find, the verb behind eureka, I have found. The English form is irregular, since the Greek adjective was heuretikos.",
+      "audio_url": null,
+      "roots": [
+        "heuriskein"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "availability heuristic",
+        "heuristics and biases",
+        "rely on heuristics"
+      ]
     },
     {
       "id": 624,
@@ -11144,8 +11200,17 @@
       "syllables": 5,
       "frequency_rank": 445749,
       "difficulty_tier": 3,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Latin incendiarius, fire-raising, from incendere, to set on fire, built on candere, to glow or be hot. Incense, burned for its scent, comes from the same verb.",
+      "audio_url": null,
+      "roots": [
+        "candere"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "incendiary rhetoric",
+        "incendiary language",
+        "incendiary speeches"
+      ]
     },
     {
       "id": 625,
@@ -11155,8 +11220,15 @@
       "syllables": 4,
       "frequency_rank": 1298870,
       "difficulty_tier": 5,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "It first meant, spelled enterloper, a trader who poached on a chartered company's monopoly. It joins inter-, between, with loper, a runner, as in the old word landloper, a vagabond.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "unwelcome interloper",
+        "felt like an interloper",
+        "foreign interlopers"
+      ]
     },
     {
       "id": 626,
@@ -11166,8 +11238,17 @@
       "syllables": 2,
       "frequency_rank": 106596,
       "difficulty_tier": 1,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Latin junctura, a joint, from jungere, to join, the verb behind junction. It first meant a joining and later a point in the course of events.",
+      "audio_url": null,
+      "roots": [
+        "jungere"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "critical juncture",
+        "at this juncture",
+        "crucial juncture"
+      ]
     },
     {
       "id": 627,
@@ -11177,8 +11258,17 @@
       "syllables": 5,
       "frequency_rank": 287027,
       "difficulty_tier": 2,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Built on Latin morari, to delay (from mora, a delay): Late Latin moratorius meant delaying, and modern Latin made its neuter form a noun.",
+      "audio_url": null,
+      "roots": [
+        "morari"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "a moratorium on",
+        "declared a moratorium",
+        "temporary moratorium"
+      ]
     },
     {
       "id": 628,
@@ -11188,8 +11278,17 @@
       "syllables": 3,
       "frequency_rank": null,
       "difficulty_tier": 3,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin palpare meant \"to touch gently\"; its adjective palpabilis, \"able to be touched\", reached English through Middle French. A palpable mood feels solid enough to touch.",
+      "audio_url": null,
+      "roots": [
+        "palpare"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "palpable tension",
+        "almost palpable",
+        "palpable excitement"
+      ]
     },
     {
       "id": 629,
@@ -11199,8 +11298,17 @@
       "syllables": 2,
       "frequency_rank": 128481,
       "difficulty_tier": 1,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Ancient Greek prassein, \"to do\", gave the noun praxis, \"action, doing\", which English took both straight from Greek and by way of Latin. Practical comes from the same verb.",
+      "audio_url": null,
+      "roots": [
+        "prassein"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "theory and praxis",
+        "political praxis",
+        "feminist praxis"
+      ]
     },
     {
       "id": 630,
@@ -11210,8 +11318,17 @@
       "syllables": 4,
       "frequency_rank": 118491,
       "difficulty_tier": 1,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin prae (\"before\") and rogare (\"to ask\") gave praerogativus, \"voting first\", and English took the noun through Anglo-Norman. Being asked for your vote first was a privilege, so the word came to mean a special right.",
+      "audio_url": null,
+      "roots": [
+        "rogare"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "royal prerogative",
+        "exclusive prerogative",
+        "sole prerogative"
+      ]
     },
     {
       "id": 631,
@@ -11221,8 +11338,17 @@
       "syllables": 3,
       "frequency_rank": 100146,
       "difficulty_tier": 1,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin semen, \"seed\", gave seminalis, \"of seed\", which came into English through Old French. A seminal work is a seed that later work grows from.",
+      "audio_url": null,
+      "roots": [
+        "semen"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "seminal work",
+        "seminal paper",
+        "seminal study"
+      ]
     },
     {
       "id": 632,
@@ -11232,8 +11358,14 @@
       "syllables": 3,
       "frequency_rank": 1694594,
       "difficulty_tier": 5,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "In Latin a sequester was a trustee who held disputed property for both sides. Late Latin made the verb sequestrare, \"to set aside for safekeeping\", which reached English through Old French.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "sequestered himself",
+        "sequester themselves"
+      ]
     },
     {
       "id": 633,
@@ -11243,8 +11375,15 @@
       "syllables": 3,
       "frequency_rank": 385311,
       "difficulty_tier": 3,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin stipulari meant \"to demand a formal promise\", and English made stipulate from its past participle, stipulatus. What you stipulate is a term the other side must promise to meet.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "law stipulates",
+        "contract stipulates",
+        "expressly stipulated"
+      ]
     },
     {
       "id": 634,
@@ -11254,8 +11393,17 @@
       "syllables": 3,
       "frequency_rank": 750372,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin jugum, \"yoke\", gave jugare (\"to yoke\"), and with sub (\"under\") the verb subjugare: to put a people under the yoke like cattle. Conjugate is built on the same verb jugare.",
+      "audio_url": null,
+      "roots": [
+        "jugum"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "subjugated peoples",
+        "subjugate women",
+        "completely subjugated"
+      ]
     },
     {
       "id": 635,
@@ -11265,8 +11413,17 @@
       "syllables": 2,
       "frequency_rank": 287387,
       "difficulty_tier": 2,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin subvertere, \"to overturn\", joins sub (\"from below\") and vertere (\"to turn\"), and English took it through Old French. Something subverted is tipped over from underneath.",
+      "audio_url": null,
+      "roots": [
+        "vertere"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "subvert democracy",
+        "subvert the constitution",
+        "subvert the government"
+      ]
     },
     {
       "id": 636,
@@ -11276,8 +11433,15 @@
       "syllables": 2,
       "frequency_rank": 491410,
       "difficulty_tier": 3,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin tepere (\"to be warm\") gave tepidus, \"lukewarm\", which in Latin could also mean faint or listless; English borrowed it directly.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "tepid response",
+        "tepid support",
+        "tepid reception"
+      ]
     },
     {
       "id": 637,
@@ -11287,8 +11451,15 @@
       "syllables": 3,
       "frequency_rank": 314587,
       "difficulty_tier": 2,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Made in English from un- (\"not\") and fettered. A fetter, Old English feter, is a chain for the feet, and the word is related to foot.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "unfettered access",
+        "unfettered discretion",
+        "unfettered capitalism"
+      ]
     },
     {
       "id": 638,
@@ -11298,8 +11469,17 @@
       "syllables": 2,
       "frequency_rank": 586816,
       "difficulty_tier": 3,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "It goes back to Latin viridis (\"green\"), through Old French vert and the verb verdoier, \"to be green\", whose present participle became Middle French verdoyant.",
+      "audio_url": null,
+      "roots": [
+        "viridis"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "verdant hills",
+        "verdant valley",
+        "verdant fields"
+      ]
     }
   ],
   "senses": [
@@ -17482,7 +17662,8 @@
       "definition": "Draw a knife or scythe across a stone until it cuts cleanly again.",
       "plain_language_definition": null,
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": false
     },
     {
       "id": 1234,
@@ -18476,7 +18657,7 @@
       "definition": "The slow thinning of a group or force as members drop out or are lost over time and not replaced.",
       "plain_language_definition": "A slow loss of people or strength over time, often because those who leave are not replaced.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1349,
@@ -18484,7 +18665,7 @@
       "definition": "Split into two diverging branches or paths, or make something split that way.",
       "plain_language_definition": "To split in two, the way a single road forks to the left and the right.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1351,
@@ -18492,7 +18673,7 @@
       "definition": "Use official power to take private land or assets from their owners, often for public projects.",
       "plain_language_definition": "For a government to seize people's land, homes or businesses, often to put them to public use.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1352,
@@ -18508,7 +18689,7 @@
       "definition": "Polished in an upper-class way, sometimes so carefully that it seems prim or put on.",
       "plain_language_definition": "Very proper and refined, in a fussy or upper-class way.",
       "sense_order": 1,
-      "register": null
+      "register": "old-fashioned"
     },
     {
       "id": 1356,
@@ -18540,7 +18721,7 @@
       "definition": "A moment in the course of events, often one where much depends on what happens next.",
       "plain_language_definition": "A moment in how things unfold, often one where a big choice has to be made.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1364,
@@ -18564,7 +18745,7 @@
       "definition": "Ideas carried out in practice, as opposed to just worked out in theory.",
       "plain_language_definition": "Turning what you know or believe into things you actually do.",
       "sense_order": 1,
-      "register": null
+      "register": "technical"
     },
     {
       "id": 1370,
@@ -18580,7 +18761,7 @@
       "definition": "Breaking new ground in a way that strongly shapes later work in the same field.",
       "plain_language_definition": "Being an early work that many later ones learned from and followed.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1373,
@@ -18596,7 +18777,7 @@
       "definition": "Set down in binding terms a specific condition that must be met.",
       "plain_language_definition": "To make something a firm condition of a deal or a rule.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1379,
@@ -18604,7 +18785,7 @@
       "definition": "Force a people or group under one's rule and keep them powerless.",
       "plain_language_definition": "To take control of people by force and keep them down.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1381,
@@ -18612,7 +18793,7 @@
       "definition": "Undercut the power of an established order, often by stealth.",
       "plain_language_definition": "To work against a system or idea in hidden ways, trying to bring it down.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1384,
@@ -18628,7 +18809,7 @@
       "definition": "Free of any checks or restraints, so it can go as far as it will.",
       "plain_language_definition": "Completely free, with no limits on what it can do.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 1387,
@@ -18636,95 +18817,106 @@
       "definition": "Lush and green with plants that are growing well.",
       "plain_language_definition": "Bright green and full of growing grass and trees.",
       "sense_order": 1,
-      "register": null
+      "register": "literary"
     },
     {
       "id": 1388,
       "word_id": 629,
       "definition": "An established way of doing things that a group follows as a matter of course.",
-      "plain_language_definition": null,
+      "plain_language_definition": "A custom or settled way of doing things that a group keeps to.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": false
     },
     {
       "id": 1389,
       "word_id": 631,
       "definition": "Relating to semen, the fluid that carries sperm.",
-      "plain_language_definition": null,
+      "plain_language_definition": "In biology, to do with the sperm-carrying fluid that males release.",
       "sense_order": 2,
-      "register": null
+      "register": "technical",
+      "also_means": true
     },
     {
       "id": 1390,
       "word_id": 632,
       "definition": "Hold a debtor's property under a court order until a claim is settled.",
-      "plain_language_definition": null,
+      "plain_language_definition": "In law, for a court to take charge of someone's goods until they settle what they owe.",
       "sense_order": 2,
-      "register": null
+      "register": "technical",
+      "also_means": true
     },
     {
       "id": 1391,
       "word_id": 632,
       "definition": "Capture carbon dioxide or another gas and lock it away where it cannot reach the air.",
-      "plain_language_definition": null,
+      "plain_language_definition": "In science, to lock carbon dioxide away in rock, soil or plants so it stays out of the air.",
       "sense_order": 3,
-      "register": null
+      "register": "technical",
+      "also_means": true
     },
     {
       "id": 1392,
       "word_id": 633,
       "definition": "Agree, in a lawsuit or debate, to treat a fact as settled so no one needs to prove it.",
-      "plain_language_definition": null,
+      "plain_language_definition": "In court, to accept a fact as given so neither side has to prove it.",
       "sense_order": 2,
-      "register": null
+      "register": "technical",
+      "also_means": false
     },
     {
       "id": 1393,
       "word_id": 634,
       "definition": "Rank one goal or interest below another and let it give way.",
-      "plain_language_definition": null,
+      "plain_language_definition": "To hold back one aim so that a more pressing one can come first.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1394,
       "word_id": 635,
       "definition": "Turn someone against their own loyalties or principles.",
-      "plain_language_definition": null,
+      "plain_language_definition": "To lead a person away from their loyalty or beliefs.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": false
     },
     {
       "id": 1395,
       "word_id": 635,
       "definition": "Upend a familiar convention or what an audience expects to happen.",
-      "plain_language_definition": null,
+      "plain_language_definition": "To turn a usual pattern upside down, as a film does with a twist nobody saw coming.",
       "sense_order": 3,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1396,
       "word_id": 636,
       "definition": "Only faintly warm, as water is after standing for a while.",
-      "plain_language_definition": null,
+      "plain_language_definition": "Barely warm, like coffee left on a desk for an hour.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1397,
       "word_id": 637,
       "definition": "Not held by chains or leg irons.",
-      "plain_language_definition": null,
+      "plain_language_definition": "Free of chains or shackles.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": false
     },
     {
       "id": 1398,
       "word_id": 638,
       "definition": "Having the fresh green color of young leaves.",
-      "plain_language_definition": null,
+      "plain_language_definition": "Bright green, the shade of spring growth.",
       "sense_order": 2,
-      "register": null
+      "register": "literary",
+      "also_means": false
     },
     {
       "id": 1399,
@@ -18732,39 +18924,44 @@
       "definition": "The grinding down of rock or tooth enamel by repeated rubbing.",
       "plain_language_definition": null,
       "sense_order": 2,
-      "register": null
+      "register": "technical",
+      "also_means": false
     },
     {
       "id": 1400,
       "word_id": 624,
       "definition": "Filled with fuel or chemicals meant to set its target ablaze.",
-      "plain_language_definition": null,
+      "plain_language_definition": "Meant to burn whatever it hits, like certain bombs, shells and bullets.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1401,
       "word_id": 626,
       "definition": "The spot where two pieces are fastened or fitted together.",
-      "plain_language_definition": null,
+      "plain_language_definition": "The spot where one part is joined to another, such as two boards or two lengths of pipe.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1402,
       "word_id": 627,
       "definition": "A legal grace period that lets debtors put off their payments for a time.",
-      "plain_language_definition": null,
+      "plain_language_definition": "An officially allowed pause in paying back debts, such as mortgage or loan payments.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": true
     },
     {
       "id": 1403,
       "word_id": 628,
       "definition": "Physically present in a way that a hand could feel.",
-      "plain_language_definition": null,
+      "plain_language_definition": "Solid or real enough that a hand could feel it, as a doctor feels a lump.",
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": false
     },
     {
       "id": 1404,
@@ -77076,14 +77273,6 @@
       "revision": 3
     },
     {
-      "id": 1073,
-      "word_id": 625,
-      "text": "Interloper joins inter-, 'between', with -loper, from Dutch loper, 'runner': an interloper runs in among people who never invited them.",
-      "source": "claude",
-      "user_id": null,
-      "revision": 3
-    },
-    {
       "id": 1074,
       "word_id": 626,
       "text": "Juncture comes from Latin jungere, 'to join', like junction: picture a juncture as a junction in time, where the road ahead splits.",
@@ -77103,6 +77292,14 @@
       "id": 1076,
       "word_id": 628,
       "text": "Palpable comes from Latin palpare, 'to touch': a palpable feeling is so strong you could almost reach out and touch it.",
+      "source": "claude",
+      "user_id": null,
+      "revision": 3
+    },
+    {
+      "id": 1077,
+      "word_id": 625,
+      "text": "Interloper joins inter-, 'between', with -loper, 'runner': an interloper runs in among people who never invited them.",
       "source": "claude",
       "user_id": null,
       "revision": 3
@@ -135845,8 +136042,8 @@
     },
     {
       "path": "definitions/1388.mp3",
-      "bytes": 19749,
-      "key": "b8ad747a3b10d370",
+      "bytes": 16509,
+      "key": "9f5bd98115dbab3a",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -135866,8 +136063,8 @@
     },
     {
       "path": "definitions/1389.mp3",
-      "bytes": 13688,
-      "key": "9733ab9ecef47970",
+      "bytes": 17763,
+      "key": "46d1d4de0cb09560",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -135880,15 +136077,15 @@
     },
     {
       "path": "definitions/1390.mp3",
-      "bytes": 18390,
-      "key": "bacdc22759b88c41",
+      "bytes": 20793,
+      "key": "871738ff415f451e",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
       "path": "definitions/1391.mp3",
-      "bytes": 23092,
-      "key": "9f9fedd0a6329b9e",
+      "bytes": 25496,
+      "key": "25c5bc7cdaf087c3",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -135901,8 +136098,8 @@
     },
     {
       "path": "definitions/1392.mp3",
-      "bytes": 22988,
-      "key": "2df9f0a2161ad17c",
+      "bytes": 18390,
+      "key": "c3a56855e8c403f5",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -135915,8 +136112,8 @@
     },
     {
       "path": "definitions/1393.mp3",
-      "bytes": 16718,
-      "key": "810db97a5b23007e",
+      "bytes": 17032,
+      "key": "235f4d61471eb6ec",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -135929,15 +136126,15 @@
     },
     {
       "path": "definitions/1394.mp3",
-      "bytes": 14629,
-      "key": "6b82f390b0732bda",
+      "bytes": 14211,
+      "key": "edc63f0233534f74",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
       "path": "definitions/1395.mp3",
-      "bytes": 18704,
-      "key": "3579cacaea245087",
+      "bytes": 23719,
+      "key": "e7aa5578e0878ddb",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -135950,8 +136147,8 @@
     },
     {
       "path": "definitions/1396.mp3",
-      "bytes": 17136,
-      "key": "3a96f3ca2ba3a0b2",
+      "bytes": 14838,
+      "key": "4501fad0b158f312",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -135964,8 +136161,8 @@
     },
     {
       "path": "definitions/1397.mp3",
-      "bytes": 11076,
-      "key": "efcc62af445d66c0",
+      "bytes": 8777,
+      "key": "2b90835ace4bcd8c",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -135978,8 +136175,8 @@
     },
     {
       "path": "definitions/1398.mp3",
-      "bytes": 11807,
-      "key": "62566683cacbd779",
+      "bytes": 11703,
+      "key": "bab29fe0a63c36c5",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -136370,29 +136567,29 @@
     },
     {
       "path": "definitions/1400.mp3",
-      "bytes": 16927,
-      "key": "ad2379a28258ba5a",
+      "bytes": 17450,
+      "key": "55056440d82a2afe",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
       "path": "definitions/1401.mp3",
-      "bytes": 15464,
-      "key": "64704c320558df85",
+      "bytes": 21838,
+      "key": "3c0ae86613a4d8c9",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
       "path": "definitions/1402.mp3",
-      "bytes": 18390,
-      "key": "ecf888c8957757b0",
+      "bytes": 21525,
+      "key": "2b272d49508eb3ad",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
       "path": "definitions/1403.mp3",
-      "bytes": 13793,
-      "key": "4f3793d44e56c64f",
+      "bytes": 19122,
+      "key": "a3ade42da68ac1a4",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -136447,8 +136644,8 @@
     },
     {
       "path": "hooks/625.mp3",
-      "bytes": 35944,
-      "key": "e5f25cda8ab8ea2c",
+      "bytes": 31869,
+      "key": "8fd1ff0fb9c8a275",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -190382,6 +190579,708 @@
         "related": 5
       },
       "checker_notes": "Weakest: other sense 'Send a club down to a lower league' shares 'down to a lower division' with Cambridge, Oxford and Longman; shared by 3+, so 4. legislate shares only 'leg' and '-ate' in spelling, from a different root. The hook is true but plain. Leaving out delegate is right, since relegate's own minor sense is to assign a task."
+    },
+    {
+      "id": 1604,
+      "word_id": 628,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary palpable (Middle French palpable, Latin palpabilis, from palpo \"to touch softly\") and the Latin palpo page; written in reverse order, Latin first. Root palpare also gives palpate and palpitate (Wiktionary: palpate from palpatus, palpitate from palpito, a frequentative of palpo). Hook claim (palpare, to touch) agrees; no change. Tone: only Longman marks it formal, Oxford and Cambridge do not, so null. Pairings from Datamuse and Google Books (palpable tension 24.6, almost palpable 83.9, palpable excitement 7.6); almost palpable is a generic adverb, hence 4. The physical sense is mainly medical (palpable mass) and only Dictionary.com and AHD give it, so it is not shown.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 4
+      },
+      "checker_notes": "Pairings: almost palpable (84 per billion) is common but its partner is a generic adverb; palpable sense (59) or palpable relief would show the meaning better. Also means: the physical sense is the most frequent use in the tool's data (palpable mass, tumor, nodes, pulse), so leaving it hidden is defensible but a learner reading health news will meet it. Origin, root palpare (palpate, palpitate) and hook match Wiktionary and Oxford; null tone is right (only Longman marks it formal)."
+    },
+    {
+      "id": 1605,
+      "word_id": 629,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 4,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary praxis (partly Latin praxis, partly Greek praxis, \"action, activity, practice\") and the Ancient Greek page, which derives praxis from prasso \"to do, to practice\". Root prassein spelled as on pragmatic; practical goes back to Greek praktikos, from prasso (Wiktionary practic). Hook (Greek for action, shares a root with practical) agrees; no change. Tone: Oxford labels it (philosophy) and Cambridge marks it specialized, so technical; Longman has no entry. A first-sense technical label is unusual in the record, hence 4. Pairings: theory and praxis 77.2, political praxis 34.6, feminist praxis 24.5 per billion; political is a bit generic. The custom sense is in AHD and Dictionary.com only and is rare, so not shown.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 4,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Tone: technical on the first sense matches Oxford's (philosophy) and Cambridge's specialized labels (Longman has no entry), but the rubric keeps technical mainly for other senses; defensible. Pairings: all common in the data, though feminist praxis is narrow; social praxis is more frequent in the tool's list. Origin matches Wiktionary (partly via Latin, partly straight from Greek); prassein is spelled as on pragmatic."
+    },
+    {
+      "id": 1606,
+      "word_id": 630,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "pairings"
+      ],
+      "notes": "Origin checked against Wiktionary prerogative (Anglo-Norman, Latin praerogativa \"claim, privilege\", from praerogativus \"having first vote; privileged\") and the Latin pages praerogativus (from praerogo \"to ask first\") and praerogo (prae- + rogo \"ask\"); Longman also gives \"voting first in a Roman election\". Hook claims (rogare shared with interrogate, being asked first was a special right) agree; interrogo is inter + rogo on Wiktionary. No change. Tone: Oxford and Cambridge mark formal, Longman does not, so null. Watch-out null: the known slip is the spelling perogative (2.5 per billion against 1501.5 in Google Books), not a misreading of the meaning. Pairings: royal prerogative 129.7, exclusive 21.2, sole 18.0 per billion; exclusive and sole overlap. No other senses.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Pairings: royal prerogative is the strong one; exclusive prerogative and sole prerogative are common but near-duplicate intensifiers that would fit many nouns (managerial or presidential prerogative would show the meaning better). Origin agrees with Wiktionary's Latin praerogativus (asked first for one's vote) and the Anglo-Norman step; null tone is right (Oxford and Cambridge formal, Longman unlabelled)."
+    },
+    {
+      "id": 1607,
+      "word_id": 631,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary seminal (Middle English, Old French seminal, Latin seminalis, from semen \"seed\"); written Latin first, not in Wiktionary's order. Root semen spelled as on disseminate. Hook (semen, seed; a seed a field grows from) agrees; no change. Tone: Oxford, Cambridge and Longman all mark the influence sense formal, so formal; all three mark the semen sense specialist or technical. That sense is shown because seminal fluid and seminal vesicles are very common (80k and 143k in Datamuse) and a reader meets them in health texts. Pairings: seminal work 492.7, paper 140.4, study 112.6 per billion.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: the three pairings (work, paper, study) are near-synonyms, though all are very common. Origin matches Wiktionary; root semen is spelled as on disseminate; formal is marked by all three learner's dictionaries; the semen sense is rightly shown as technical (seminal fluid and vesicles dominate the data)."
+    },
+    {
+      "id": 1608,
+      "word_id": 632,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary sequester (Middle English, Old French sequestrer, Late Latin sequestro \"separate, give up for safekeeping\", Latin sequester \"mediator, depositary\") and the Latin page (sequester: depositary, trustee who cares for property in dispute). Wiktionary hedges the \"follower\" step (\"probably\"), and the Latin page derives it from secus instead, so I left that step out and set no root (sequi would rest on the hedge). Hook (Latin sequester, a trustee holding disputed goods apart) agrees; no change. Tone: only Longman marks the first sense formal, so null; Oxford and Cambridge label the property sense law or specialized, and Cambridge and AHD give the carbon sense, so both are technical. Both are shown: Oxford and Cambridge list the property sense, and carbon sequestering is the commonest use in Datamuse. Pairings: sequestered himself 8.1, sequester themselves 4.1 per billion; the jury phrases are about 1.4, too rare, so only two reflexive pairings, hence 4.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Pairings: sequestered himself (8 per billion) and sequester themselves (4) are common but are the same reflexive pattern twice with generic partners; the other frequent partners (carbon, calcium) belong to other senses. Origin matches Wiktionary and Oxford (Latin sequester, trustee or depositary; Late Latin sequestrare) and rightly leaves out the hedged 'follower' step; both shown senses are current and labelled technical as Oxford and Cambridge mark them."
+    },
+    {
+      "id": 1609,
+      "word_id": 633,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "register",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary stipulate (Latin stipulatus, participle of stipulor \"to demand a formal promise\") and Oxford's note (stipulari). The Latin stipulor page says it probably comes from stipula \"straw\", used in sealing agreements; that is hedged and sounds like a neat story, so I left it out. No root: stipulari shows in no other common English word (stipule is from stipula, a separate step). Hook (stipulari, to make someone formally promise the terms of a deal) agrees; no change. Tone: Oxford, Cambridge and Longman all mark it formal. The legal sense is in AHD and Dictionary.com only, not the learner's dictionaries, so it is not shown. Pairings: law stipulates 52.4, contract stipulates 12.0, expressly stipulated 14.7 per billion.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: none of substance. Origin matches Wiktionary (stipulor, to demand a formal promise; English from the participle stipulatus); formal is marked by all three learner's dictionaries; the legal 'agree to a fact' sense is rightly hidden, since no learner's dictionary lists it."
+    },
+    {
+      "id": 1610,
+      "word_id": 634,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary subjugate (Latin subiugatus, from subiugo, from sub- \"under\" + iugo \"to yoke\", from iugum \"yoke for cattle\"), written root-first. Conjugate checked against Wiktionary conjugate (Latin coniugo, from con- + iugo \"to join\"). Root jugum in the j spelling English dictionaries use. Hook (sub, under, plus jugum, yoke) is a shortcut through the verb iugare but true in substance; no change. Tone: all three mark it formal. The other sense is in Cambridge, AHD and WordUp, so it is shown, with a plain definition worded away from Cambridge's and WordUp's; 4 because a careful editor might find it less common. Pairings: subjugated peoples 14.3, subjugate women 7.3, completely subjugated 6.2 per billion; completely is generic.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 4
+      },
+      "checker_notes": "Pairings: completely subjugated is common but its partner is a generic adverb. Also means: the sense is real (Cambridge and Longman list it), but the plain definition frames it as one aim giving way to 'a more pressing one'; the dictionaries describe treating your own wishes or needs as less important than other people's, so 'more pressing' adds an idea. Origin matches Wiktionary (sub + iugare from iugum; conjugate from the same verb)."
+    },
+    {
+      "id": 1611,
+      "word_id": 635,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary subvert (Middle English, Old French subvertir, Latin subverto \"to overthrow\", literally \"turn from beneath\"). Root vertere (convert, divert, revert, avert). Hook (sub, from below, plus vertere, to turn) agrees; no change. Tone: Oxford, Cambridge and Longman all mark it formal. The convention sense is in Oxford and AHD and is common (subverts expectations, subvert traditional in Datamuse), so it is shown; the loyalty sense is in Longman and WordUp but is rarer today, so it is not. Pairings: subvert the constitution 6.2, subvert democracy 4.5, subvert the government 4.3 per billion.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: all three pairings are political objects of the same kind (democracy, constitution, government), though each is in the tool's data. Origin matches Wiktionary (subvertere via Old French, literally turn from beneath) in its own words; vertere is a good linking root; the 'subvert expectations' sense is rightly shown."
+    },
+    {
+      "id": 1612,
+      "word_id": 636,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary tepid (borrowed from Latin tepidus) and the Latin tepidus page (from tepeo \"to be warm\"; senses tepid, lukewarm, and faint, languid). No root: tepere shows in no other common English word. Hook (Latin tepidus, lukewarm) agrees; no change. Tone: no label in Oxford, Cambridge or Longman. The temperature sense is shown because tepid water is by far the commonest use (400k in Datamuse) and every learner's dictionary lists it. Pairings: tepid response 12.0, tepid support 7.3, tepid reception 2.9 per billion.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: tepid reception (2.9 per billion) is the least common pairing, but it is real and shows the sense. Origin claims are supported by Wiktionary's Latin tepidus page (from tepeo, to be warm; senses include faint, languid); the literal sense is rightly shown under Also means."
+    },
+    {
+      "id": 1613,
+      "word_id": 637,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "register",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary unfettered (un- + fettered) and fetter (Old English feter, Proto-Germanic *feturaz, from a root meaning \"to step\"; related to foot). No root: the stems are Germanic and none is a learner root. Hook (un- plus fetter, a chain around a prisoner's ankles) agrees; no change. Tone: Oxford, Cambridge and Longman all mark it formal. The literal sense is rare in use, so not shown. Pairings: unfettered access 72.9, discretion 27.5, capitalism 14.1 per billion.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: none of substance. Origin matches Wiktionary (un- + fettered; fetter from Old English feter, related to foot); formal is marked by all three learner's dictionaries; pairings are the top three nouns in the tool's data."
+    },
+    {
+      "id": 1614,
+      "word_id": 638,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary verdant (Middle French verdoyant, Old French verdoier, from vert \"green\", Vulgar Latin *virdis, Latin viridis), written in reverse order; the gloss \"to be green\" is from Longman's note. Root viridis (verdure, viridian). Hook (Old French vert, the same vert in verdigris) agrees: Wiktionary verdigris is from Old French verte grez, earlier verte de Grece. No change. Tone: Oxford, Cambridge and Longman all mark it literary. The color sense is a near repeat of the first, so not shown. Pairings: verdant hills 13.0, verdant valley 12.0, verdant fields 10.6 per billion.",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Origin: true to Wiktionary, but it reads as Wiktionary's chain run backwards (viridis, vert, verdoier, verdoyant) and never says plainly that English took the word from Middle French verdoyant; a careful editor would make that step explicit. Root viridis is in the linking form, though learners will mostly see verd- (verdure, verdigris). Literary is marked by all three learner's dictionaries."
+    },
+    {
+      "id": 1615,
+      "word_id": 616,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "watchOut",
+        "pairings"
+      ],
+      "notes": "Origin checked against tools/etymology.py (Middle English whetten, Old English hwettan 'to sharpen', also figurative 'to encourage, incite'; cognate German wetzen) and Oxford's word origin (Old English hwettan, related to German wetzen). No hedge. No roots: whetstone is the same word. Hook claim (whet is the old word for sharpening on a whetstone) is true; unchanged. Tone null: no labels on the desire sense; on the blade sense Cambridge says old use and Longman literary, so they do not agree and the sense stays null and hidden. Watch out: wet your appetite is a well-known misspelling (0.73 per billion in Google Books against 26.67 for whet your appetite, and far more common online). Pairings: whet the appetite 20.59, whetted his appetite 12.37; every curiosity or interest form is under 0.6, so both pairings use appetite (pairings 4). The blade-sharpening sense is not shown under Also means: it is old use (Cambridge), literary (Longman), and failed an earlier review when shown; plain left empty as it is not shown.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: both pairings use the same partner (appetite), so the second adds little; Google Books shows whet curiosity is rare (0.42 per billion), so appetite is the right choice, but one pairing in two forms is thin. Origin matches Wiktionary (Old English hwettan, to sharpen, figuratively to incite; German wetzen cognate). Not showing the blade sense is right: Cambridge marks it old use and Longman literary."
+    },
+    {
+      "id": 1616,
+      "word_id": 618,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 4,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against tools/etymology.py (Middle French attricion, Latin attritio 'a rubbing against', from atterere 'to wear', ad- + terere 'to rub') and Oxford (late Latin attritio, from atterere 'to rub'). No hedge. Root terere, spelled as on contrite and detritus. Hook claim (from Latin terere, to rub) is true; unchanged. Tone formal: Oxford and Longman put formal on the whole entry; Cambridge's British entry marks only the wearing-down-an-enemy sense, but its American entry marks the gradual-reduction sense fml, so all three mark this sense formal (tone 4, as the sense blends Cambridge's labeled and unlabeled senses). Pairings: war of attrition 154.65, attrition rate 99.37, student attrition 20.93. The rubbing sense (rock, tooth enamel) is not shown: a specialist sense the learner's dictionaries leave out (dental attrition 5.96); register technical.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: war of attrition leans toward the wearing-down-an-enemy sense (Oxford and Longman sense 1) more than the members-not-replaced sense defined here, though the definition's 'force' covers it. Origin matches Wiktionary (attritio, atterere, ad- + terere); terere links contrite and detritus. formal is marked by Oxford, Cambridge and Longman."
+    },
+    {
+      "id": 1617,
+      "word_id": 619,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "register",
+        "pairings"
+      ],
+      "notes": "Origin checked against tools/etymology.py (learned borrowing from Medieval Latin bifurcatus; bi- + furcate; furcate from Latin furca 'fork') and Oxford (medieval Latin bifurcat- 'divided into two forks', from bifurcus, bi- + furca). No hedge. Roots empty: furca shows in no common English word beyond bifurcate's own family. Hook claim (bi- 'two' + furca 'fork') is true; unchanged. Tone formal: Oxford, Cambridge and Longman all mark it formal. Pairings: artery bifurcates 5.00, trachea bifurcates 2.81, bifurcates into two 6.32 (the last is close to generic, so pairings 4; road bifurcates is only 0.55). No other senses.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Pairings: bifurcates into two is generic and repeats the bi- of the word, and the other two are anatomy only (trachea bifurcates is 2.8 per billion), while the examples show the common figurative use; bifurcated system (5.4) would show it. Origin matches Wiktionary and Oxford (Medieval Latin bifurcatus, bi- + furca). formal is marked by all three learner's dictionaries."
+    },
+    {
+      "id": 1618,
+      "word_id": 620,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings"
+      ],
+      "notes": "Origin checked against tools/etymology.py (Medieval Latin expropriatus only), Oxford's word origin (medieval Latin expropriare, from ex- 'out, from' + proprium 'property', neuter of proprius 'own'), and the tool on appropriate and proper (both from Latin proprius 'one's own'). No hedge. Root proprius. Hook claim (proprius 'one's own', ex- 'out') is true; unchanged. Tone formal: Oxford (formal or law), Cambridge and Longman all mark it formal. Pairings: expropriated land 11.78 (expropriate land 7.26), expropriated property 9.12, the government expropriated 1.74. No watch-out: no common mix-up. No other senses.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: Wiktionary gives only Medieval Latin expropriatus; the ex- + proprius step is supported by Oxford (proprium, from proprius) and Longman, so it is true. the government expropriated is the least frequent pairing (1.7 per billion) but government is the top subject in the tool's data. formal is marked by all three."
+    },
+    {
+      "id": 1619,
+      "word_id": 621,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings"
+      ],
+      "notes": "Origin checked against the Wiktionary page in the cache (the tool printed it empty; the template is extra- + (inter)polate), the tool on interpolate (Latin interpolatus), and Oxford (late 19th century, extra- 'outside' + a shortened form of interpolate); the date comes from Oxford. No hedge. No roots: extra- is a prefix. Hook claim (extra- is Latin for outside) is true; unchanged. Tone null: Oxford and Longman say formal, Cambridge does not. Pairings: extrapolate from 106.94, extrapolate the results 9.06, extrapolate beyond 5.55 (extrapolate from is a construction more than a partner, so pairings 4). No other senses.",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Origin: 'joining extra- to the end of interpolate' can be read as adding extra- after interpolate; Oxford and Longman describe extra- plus -polate, the shortened end of interpolate, and saying it that way would be clearer. Facts match Wiktionary's extra- + (inter)polate and the late 19th century date. Pairings: extrapolate from has no partner that shows the meaning; the tool's top objects are data, results and trends. Tone null is right: Cambridge does not mark it formal."
+    },
+    {
+      "id": 1620,
+      "word_id": 622,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 4,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings"
+      ],
+      "notes": "Origin checked against tools/etymology.py (French gentil, Latin gentilis, from gens 'clan, tribe, family'; doublet of gentle and gentile) and Oxford (late 16th century from French gentil 'well-born'; the ironic or derogatory use dates from the 19th century). Wiktionary glosses French gentil only as 'gentile', so 'well-born' rests on Oxford. No hedge. Root gens (gentle, gentile, gentleman). Hook claim (borrowed from French gentil, 'of good family') agrees with Oxford's 'well-born'; unchanged. Tone null: Cambridge and Longman mark only their high-social-class sense old-fashioned and Oxford says sometimes disapproving; this sense blends polite manners (unlabeled) with class, and the definition already says prim or put on (tone 4). Pairings: genteel poverty 15.94, shabby genteel 5.12, genteel manners 4.81. No other senses. Main session, round 2: set register to old-fashioned, which Cambridge and Longman both give this sense (the two-of-three rule), after the second reviewer scored null tone 3.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: old-fashioned now matches Cambridge and Longman, which both label the upper-class sense; Oxford instead marks it sometimes disapproving, and the word is still current in set phrases like genteel poverty and shabby genteel, so the label should not be read as obsolete. Origin facts check out against Wiktionary (gentil, gentilis, gens; doublet of gentle and gentile) and Oxford's word origin (well-born; ironic use from the 19th century). Pairings are common in Google Books (genteel poverty 15.9, shabby genteel 5.1, genteel manners 4.8 per billion)."
+    },
+    {
+      "id": 1621,
+      "word_id": 623,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "pairings"
+      ],
+      "notes": "Origin checked against tools/etymology.py (irregular formation from Ancient Greek heurisko 'I find, discover'; compare the proper Greek heuretikos), the tool on eureka (Greek heureka 'I have found', from heurisko) and Oxford (early 19th century, formed irregularly from Greek heuriskein 'find'). No hedge. Root heuriskein, the infinitive as English dictionaries cite it. Hook claim (shares its Greek root with eureka) is true; unchanged. Tone null: Oxford and Longman mark only the adjective (heuristic teaching) formal; Cambridge says specialized. Pairings: availability heuristic 57.00, heuristics and biases 111.01, rely on heuristics 6.13. No other senses.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: the root heuriskein is visible only in eureka, where the spelling hides it, and links no other word in the list. Origin keeps Wiktionary's point that the formation is irregular (compare heuretikos). Tone null is right: Oxford and Longman say formal, Cambridge says specialized."
+    },
+    {
+      "id": 1622,
+      "word_id": 624,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against tools/etymology.py (Latin incendiarius 'setting alight', from incendium, from incendo 'to set on fire', in- + candeo 'to be hot') and the tool on incense (from Late Latin incensum, past participle of incendo; noun and verb). No hedge. Root candere, spelled as on candor. Hook claim (incendere also gives incensed) is true; unchanged. Tone null: only Oxford marks the stirring-anger sense formal. Pairings: incendiary rhetoric 5.71, incendiary language 4.17, incendiary speeches 2.92 (incendiary bombs belongs to the other sense). The fire-weapon sense is shown under Also means: it is the most common use in the tool's data (incendiary bombs, devices, bullets) and all learner's dictionaries list it; no label.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point: the Also means plain definition 'Meant to burn whatever it hits' fits bombs and bullets but not a planted incendiary device; 'Made to start fires' would cover both. Showing the fire sense is right (incendiary bombs is by far the commonest use). Origin matches Wiktionary (incendiarius, incendere, in- + candere); incense and incensed do come from incendere; candere links candor."
+    },
+    {
+      "id": 1623,
+      "word_id": 625,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings",
+        "hook"
+      ],
+      "notes": "Origin checked against tools/etymology.py (inter- + loper 'runner, rover', as in landloper 'vagrant', from lope; originally spelled enterloper for an unauthorized trader trespassing on chartered companies' privileges; general sense from the 1630s) and Oxford (late 16th century, unauthorized trader; landloper from Middle Dutch landlooper). No hedge. No roots: inter- is a prefix and loper is in no other common word. Hook changed: 'with -loper, from Dutch loper, runner' became 'with -loper, runner'. Wiktionary does not call loper Dutch (it derives lope from Old Norse), and Oxford gives Middle Dutch only for landloper, so the Dutch claim said more than the sources (it was 3 before the change). Tone null: only Cambridge marks it disapproving. Pairings: an unwelcome interloper 1.03 to 1.39, felt like an interloper 6.05, foreign interlopers 3.68 (modest numbers, so pairings 4). No other senses.",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Origin: the first sentence is awkward ('It first meant, spelled enterloper, a trader ...') and puts the old meaning before the formation; the facts match Wiktionary (inter- + loper as in landloper, first spelled enterloper, unauthorized trader on chartered companies' privileges). Pairings: unwelcome interloper is in the tool's list but rare (1.4 per billion) and repeats what interloper already means. The hook change (dropping 'from Dutch loper', which Wiktionary does not state) leaves only supported claims. Tone null: only Cambridge marks it disapproving."
+    },
+    {
+      "id": 1624,
+      "word_id": 626,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against tools/etymology.py (Middle English juncture, from Latin iunctura; doublet of jointure), the tool on junction (Latin iunctio, from iungo 'join'), and Oxford (late Middle English in the sense 'act of joining', from Latin junctura 'joint', from jungere 'to join'). No hedge. Root jungere, j-spelling as the record uses for judex and jocus. Hook claim (from jungere, like junction) is true; unchanged. Tone formal: Oxford, Cambridge and Longman all mark it formal. Pairings: at this juncture 807.95, critical juncture 216.58, crucial juncture 33.92. No watch-out: 'at this junction' (36.29 against 807.95) is mostly literal junctions, not clear evidence of a mix-up. The joining-place sense is shown under Also means: Wiktionary lists it first and 'at the juncture of' is 102.50 per billion; the learner's dictionaries leave it out, so alsoMeans 4.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 4
+      },
+      "checker_notes": "Also means: the joint sense is in AHD but not in Oxford, Cambridge or Longman; it is still met often (at the juncture of is 102 per billion), but mostly for where two things or areas meet, so the plain definition's boards and pipes are narrower than typical use. Origin matches Wiktionary and Oxford's word origin (junctura, jungere; first 'act of joining'). formal is marked by all three."
+    },
+    {
+      "id": 1625,
+      "word_id": 627,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 4,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against tools/etymology.py (New Latin, from Late Latin moratorium, neuter of moratorius 'delaying', from moror 'to delay', from mora 'delay') and Oxford (late 19th century, modern Latin, from late Latin moratorius, from morari, from mora). No hedge. Root morari, spelled as on demur. Hook claim (from Latin morari, to delay) is true; unchanged. Tone null: only Cambridge marks it formal. Pairings: a moratorium on 164.90, declared a moratorium 8.25, temporary moratorium 9.33. The debt sense is shown under Also means: Cambridge and Longman list it and it is common (debt moratorium 5.77, mortgage moratorium 2.23). Left without the technical label because news readers meet it often, though AHD files it under Law (tone 4).",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Origin: 'made its neuter form a noun' uses grammar jargon most learners will not follow; 'from modern Latin moratorium, a delay, from Late Latin moratorius, delaying, from morari, to delay' says the same in plain words. Facts match Wiktionary. Pairings: a moratorium on is a generic frame with no partner that shows the meaning; declared a moratorium and temporary moratorium are fine (debt moratorium would belong to the other sense). Tone null is right: only Cambridge marks it formal."
     }
   ]
 }
