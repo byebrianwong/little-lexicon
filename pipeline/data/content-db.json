@@ -2,7 +2,7 @@
   "meta": {
     "note": "Pipeline record for Little Lexicon content. Word ids are permanent: saved progress refers to them. Edit content here, then run `npx tsx src/run.ts --only=export`.",
     "createdAt": "2026-09-27T21:49:57.900Z",
-    "updatedAt": "2026-11-30T03:43:23.754Z"
+    "updatedAt": "2026-11-30T03:44:51.872Z"
   },
   "counters": {
     "words": 638,
@@ -10,8 +10,8 @@
     "example_sentences": 6651,
     "word_relations": 6806,
     "distractors": 7475,
-    "mnemonics": 1080,
-    "reviews": 1642
+    "mnemonics": 1081,
+    "reviews": 1654
   },
   "words": [
     {
@@ -5780,8 +5780,15 @@
       "syllables": 2,
       "frequency_rank": 166455,
       "difficulty_tier": 1,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Arabic samt ar-ra's, \"the direction of the head,\" cut down to samt and taken into Medieval Latin as cenit; the n may come from a misread m. The point straight overhead later stood for any highest point.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "reached its zenith",
+        "zenith of his career",
+        "zenith of his power"
+      ]
     },
     {
       "id": 317,
@@ -5811,8 +5818,13 @@
       "syllables": 2,
       "frequency_rank": 1397163,
       "difficulty_tier": 5,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin abjurare, to deny something on oath, joined ab (\"away\") and jurare (\"to swear\"), a verb also found in perjure. It came into late Middle English through Old French.",
+      "audio_url": null,
+      "roots": [
+        "jurare"
+      ],
+      "watch_out": "Do not confuse abjure with adjure, which means to urge or command someone solemnly; to abjure is to renounce a belief or loyalty.",
+      "pairings": []
     },
     {
       "id": 319,
@@ -6123,8 +6135,14 @@
       "syllables": 2,
       "frequency_rank": 975275,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "A callow youth is, at root, a bald one: Old English calu meant \"bald,\" and English applied it to nestlings without feathers before it applied it to the untried young.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "callow youth",
+        "callow young man"
+      ]
     },
     {
       "id": 336,
@@ -6134,8 +6152,14 @@
       "syllables": 2,
       "frequency_rank": 1320020,
       "difficulty_tier": 5,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From French canard, \"duck,\" which French also uses for a hoax. The hoax sense comes from an old saying, vendre un canard à moitié, \"to half-sell a duck\"; the story behind the saying is only guessed at.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "old canard",
+        "the canard that"
+      ]
     },
     {
       "id": 337,
@@ -6145,8 +6169,17 @@
       "syllables": 4,
       "frequency_rank": 740348,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Latin caput (\"head\") gave capitulum, a little heading or chapter, and Medieval Latin capitulare, to list under headings. In English it first meant drawing up terms, and from the late 1600s surrendering.",
+      "audio_url": null,
+      "roots": [
+        "caput"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "forced to capitulate",
+        "refused to capitulate",
+        "garrison capitulated"
+      ]
     },
     {
       "id": 338,
@@ -6193,8 +6226,14 @@
       "syllables": 3,
       "frequency_rank": 578257,
       "difficulty_tier": 3,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Ancient Greek Chimaira, the fire-breathing monster of myth, a name that meant \"she-goat\"; it came to English through Latin and French. English later used the name for any wild fancy that cannot come true.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "mere chimera",
+        "the chimera of"
+      ]
     },
     {
       "id": 341,
@@ -6511,8 +6550,17 @@
       "syllables": 5,
       "frequency_rank": 291320,
       "difficulty_tier": 2,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Through French from Latin aequanimitas, built on aequus (\"level, fair\"), the stem behind equal, and animus (\"mind\"): a mind kept level.",
+      "audio_url": null,
+      "roots": [
+        "aequus",
+        "animus"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "perfect equanimity",
+        "accept with equanimity"
+      ]
     },
     {
       "id": 358,
@@ -7249,8 +7297,11 @@
       "syllables": 3,
       "frequency_rank": 3005928,
       "difficulty_tier": 5,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Built on Latin os, ossis (\"bone\"); English may have copied French ossifier or shortened its own ossification. Turning to bone gave the later sense of ideas or systems going stiff.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": []
     },
     {
       "id": 398,
@@ -7332,8 +7383,16 @@
       "syllables": 3,
       "frequency_rank": 948932,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Ancient Greek phlegmatikos, through Latin and Old French, built on phlegma, which also gave English phlegm. Ancient doctors counted phlegm among the four humors and tied it to a calm, sluggish temper.",
+      "audio_url": null,
+      "roots": [
+        "phlegma"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "phlegmatic temperament",
+        "phlegmatic disposition"
+      ]
     },
     {
       "id": 403,
@@ -7443,8 +7502,13 @@
       "syllables": 3,
       "frequency_rank": 742746,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "From Latin redolere (\"to give off a smell\"), built on olere (\"to smell\"), as in olfactory, and taken into English through Old French. Its sense of calling something to mind grew out of the smell sense.",
+      "audio_url": null,
+      "roots": [
+        "olere"
+      ],
+      "watch_out": null,
+      "pairings": []
     },
     {
       "id": 409,
@@ -8138,8 +8202,14 @@
       "syllables": 1,
       "frequency_rank": 611902,
       "difficulty_tier": 4,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Of uncertain origin, perhaps from Latin durus (\"hard\"), and first found in Scots.",
+      "audio_url": null,
+      "roots": [],
+      "watch_out": null,
+      "pairings": [
+        "dour expression",
+        "dour face"
+      ]
     },
     {
       "id": 446,
@@ -8167,8 +8237,17 @@
       "syllables": 4,
       "frequency_rank": 174631,
       "difficulty_tier": 1,
-      "etymology": null,
-      "audio_url": null
+      "etymology": "Late Latin elucidare meant to throw light on something; it joins e- (\"out\") with lucidus (\"bright, clear\"), the adjective behind lucid.",
+      "audio_url": null,
+      "roots": [
+        "lucidus"
+      ],
+      "watch_out": null,
+      "pairings": [
+        "elucidate the meaning",
+        "elucidate the nature",
+        "elucidate the mechanism"
+      ]
     },
     {
       "id": 448,
@@ -14579,7 +14658,7 @@
       "definition": "Formally reject or disavow a formerly held belief or allegiance.",
       "plain_language_definition": "To swear off a cause or belief you once held and promise to be done with it.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 665,
@@ -14715,7 +14794,7 @@
       "definition": "Naive and unworldly, as someone young who has not yet been tested by life.",
       "plain_language_definition": "Young and still new to how the world works.",
       "sense_order": 1,
-      "register": null
+      "register": "disapproving"
     },
     {
       "id": 689,
@@ -14755,7 +14834,7 @@
       "definition": "Something longed for or pursued that exists only in the imagination and cannot actually be had.",
       "plain_language_definition": "Something people chase or wish for that is only a fantasy.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 695,
@@ -14891,7 +14970,7 @@
       "definition": "A settled calm that lets a person meet trouble without losing balance.",
       "plain_language_definition": "The ability to keep a cool, steady head when things go badly.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 715,
@@ -15211,7 +15290,7 @@
       "definition": "Stiffen over time into set habits or forms that resist reform.",
       "plain_language_definition": "To get stuck in old ways and stop changing or growing.",
       "sense_order": 1,
-      "register": null
+      "register": "disapproving"
     },
     {
       "id": 773,
@@ -15299,7 +15378,7 @@
       "definition": "Strongly suggesting something else, so that it calls that thing to mind.",
       "plain_language_definition": "Strongly reminding you of something, the way a scent can bring back a place or time.",
       "sense_order": 1,
-      "register": null
+      "register": "literary"
     },
     {
       "id": 789,
@@ -15467,9 +15546,10 @@
       "id": 824,
       "word_id": 408,
       "definition": "Heavy with the odor of a particular thing.",
-      "plain_language_definition": null,
+      "plain_language_definition": "Filled with a strong smell of one particular thing.",
       "sense_order": 2,
-      "register": null
+      "register": "literary",
+      "also_means": true
     },
     {
       "id": 825,
@@ -15477,7 +15557,8 @@
       "definition": "Giving off a sweet, pleasant scent.",
       "plain_language_definition": null,
       "sense_order": 3,
-      "register": null
+      "register": null,
+      "also_means": false
     },
     {
       "id": 826,
@@ -15735,7 +15816,7 @@
       "definition": "Explain a puzzling point or idea in enough detail that others can understand it.",
       "plain_language_definition": "To explain a hard idea so that other people can finally follow it.",
       "sense_order": 1,
-      "register": null
+      "register": "formal"
     },
     {
       "id": 879,
@@ -16297,7 +16378,8 @@
       "definition": "Grimly stubborn and unwilling to give any ground.",
       "plain_language_definition": null,
       "sense_order": 2,
-      "register": null
+      "register": null,
+      "also_means": false
     },
     {
       "id": 999,
@@ -18498,9 +18580,10 @@
       "id": 1316,
       "word_id": 316,
       "definition": "The point overhead where a plumb line, extended upward, would meet the sky.",
-      "plain_language_definition": null,
+      "plain_language_definition": "The point in the sky that lies straight over an observer's head.",
       "sense_order": 2,
-      "register": null
+      "register": "technical",
+      "also_means": true
     },
     {
       "id": 1317,
@@ -18659,9 +18742,10 @@
       "id": 1336,
       "word_id": 397,
       "definition": "Of cartilage or other soft tissue, slowly turn to bone.",
-      "plain_language_definition": null,
+      "plain_language_definition": "To slowly harden and change into bone.",
       "sense_order": 2,
-      "register": null
+      "register": "technical",
+      "also_means": true
     },
     {
       "id": 1337,
@@ -75276,14 +75360,6 @@
       "revision": 3
     },
     {
-      "id": 798,
-      "word_id": 445,
-      "text": "Dour probably comes from Latin durus, hard: picture a dour face as hard as stone, never softening into a smile.",
-      "source": "claude",
-      "user_id": null,
-      "revision": 3
-    },
-    {
       "id": 799,
       "word_id": 446,
       "text": "Droll comes from French drôle, funny or odd: a droll remark is funny in an odd, quiet way.",
@@ -77399,6 +77475,14 @@
       "id": 1080,
       "word_id": 587,
       "text": "Purview comes from Anglo-French purveu, provided, a word used in old laws. It also ends in view: matters within your purview are in view of your authority.",
+      "source": "claude",
+      "user_id": null,
+      "revision": 3
+    },
+    {
+      "id": 1081,
+      "word_id": 445,
+      "text": "Dour may come from Latin durus, hard: picture a dour face as hard as stone, never softening into a smile.",
       "source": "claude",
       "user_id": null,
       "revision": 3
@@ -128679,8 +128763,8 @@
     },
     {
       "path": "definitions/1316.mp3",
-      "bytes": 19435,
-      "key": "9f5f7263ed7067b9",
+      "bytes": 15047,
+      "key": "0ea2434b1b3a192c",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -129393,8 +129477,8 @@
     },
     {
       "path": "definitions/1336.mp3",
-      "bytes": 15673,
-      "key": "d4d7a86755e87efd",
+      "bytes": 11285,
+      "key": "13a8423727f4b5b8",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -129498,8 +129582,8 @@
     },
     {
       "path": "definitions/824.mp3",
-      "bytes": 11807,
-      "key": "f912b3a9ba9c0ace",
+      "bytes": 13793,
+      "key": "27c666554ef1dc5b",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -134503,8 +134587,8 @@
     },
     {
       "path": "hooks/445.mp3",
-      "bytes": 31138,
-      "key": "4f84c9e0515681ec",
+      "bytes": 28421,
+      "key": "974360b0b3fdde25",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -191904,6 +191988,381 @@
         "alsoMeans": 5
       },
       "checker_notes": "Origin checked against Wiktionary's Latin relego (Etymology 2: re- back, again + lego send, dispatch; figurative sense 'put aside, reject'; delego is related), so every claim holds; root legare is the infinitive. Sports sense is in Oxford and Longman (British English), plain definition correct. Weakest point: no watch-out for relegate versus delegate, which some writers mix up, but it is not a classic misreading, so null is fine."
+    },
+    {
+      "id": 1643,
+      "word_id": 316,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 4,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings",
+        "otherSenses"
+      ],
+      "notes": "Origin checked against Wiktionary via tools/etymology.py (Middle English cenyth, Medieval Latin cenit, Arabic samt \"direction, path\", short for samt ar-ra's \"direction of the head\"). Wiktionary hedges the m to n change (misreading or sound approximation), so the origin says \"may\". The figurative step follows the sense order in Oxford, Cambridge and Longman. Roots empty: no Arabic stem a learner would spot elsewhere. Hook kept: \"the path over the head\" is a loose gloss of \"direction of the head\" and skips the Latin step, but nothing in it is false. Tone: only Oxford marks the success sense formal, so null; the overhead sense is specialized (Cambridge) and technical (Longman), so technical, and shown because \"the sun at its zenith\" is common. Pairings from collocations.py --check: reached its zenith 102.09, zenith of his career 4.19, zenith of his power 4.17 per billion (\"at its zenith\" left out because it is common for the sun too).",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Origin 4: 'the n may come from a misread m' simplifies Wiktionary (the -ni- of cenit for the -m- of samt) and drops its other suggestion, a sound-based approximation; the hedge 'may' is kept, so nothing is false. Hook's 'path over the head' matches Oxford's gloss 'path (over the head)'. Pairings checked: reached its zenith 102/bn, zenith of his career 4.2, zenith of his power 4.2 (4-grams)."
+    },
+    {
+      "id": 1644,
+      "word_id": 318,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 4,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "watchOut"
+      ],
+      "notes": "Origin checked against Wiktionary via tools/etymology.py (late Middle English abjuren, Anglo-Norman and Old French abjurer, Latin abiurare \"to deny on oath\", from ab- + iuro \"to swear\") and perjure (Latin periuro). jurare is the j spelling of iurare, as in the hook; it is the stem of perjure and jury. Hook kept: ab and jurare are both right. Tone formal: Oxford, Cambridge and Longman all mark it formal. Watch-out on the abjure/adjure look-alike, a pair usage guides list. Pairings left empty: only \"abjure violence\" is common (3.25 per billion); abjured heresy 0.61, abjure allegiance 0.25, solemnly abjured 0.59, publicly abjured 0.58, abjure the faith 0.64 are rare, and one pairing alone is not allowed.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 4,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point is the watch-out (4): abjure/adjure is a real confusable and the note is true, but adjure is itself rare, so the mix-up is less common than the classic ones. Origin matches Wiktionary (Latin abiurare 'deny on oath', ab- + iurare, via Old/Anglo-Norman French into late Middle English); jurare is a sound root (perjure, jury, adjure). Formal is marked by Oxford, Cambridge and Longman. Empty pairings is right: abjure violence is 3.3/bn but no second partner is common (solemnly abjured 0.59, publicly abjured 0.58)."
+    },
+    {
+      "id": 1645,
+      "word_id": 335,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "register",
+        "pairings"
+      ],
+      "notes": "Round 2: origin rewritten from a new angle (today's phrase first, then the bald root and the bird step) so it no longer follows vocabulary.com's note. Origin checked against Wiktionary via tools/etymology.py (Middle English calwe, Old English calu \"bald\") and its sense list, which gives \"of a young bird: featherless, unfledged\" with the inexperienced sense marked figurative under it. The Latin calvus link is one of two options in Wiktionary, so left out; roots empty. Hook kept: calu \"bald\" and the featherless hatchling are both supported. Tone disapproving: Oxford (formal, disapproving), Cambridge (disapproving) and Longman (\"used to show disapproval\"). Pairings: callow youth 22.29, callow young man 1.67 per billion (callow student, the earlier rare one, dropped).",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point is pairings (4): callow youth is 22/bn, but callow young man is only 1.7/bn. The new origin is in fresh wording and no longer tracks vocabulary.com's note; the facts hold (Wiktionary: Old English calu 'bald' and the unfledged-bird sense; Oxford: 'bald' extended to 'unfledged', which led to 'immature'). The opening 'a callow youth is, at root, a bald one' is a little arch but true."
+    },
+    {
+      "id": 1646,
+      "word_id": 336,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings"
+      ],
+      "notes": "Origin checked against Wiktionary via tools/etymology.py (borrowed from French canard \"duck, hoax\"; the sense from vendre un canard à moitié). Wiktionary tells the duck-seller joke with \"perhaps\" and \"may\", so the origin does not retell it and says the story is a guess. Hook kept: canard is French for duck. Tone null: Oxford formal, Cambridge literary, Longman written; no two agree. Pairings: old canard 4.90, the canard that 5.62 per billion; the second is a frame, but it shows that a canard is a claim. antisemitic canard 0.31, racist canard 0.13 and familiar canard 0.19 are rare.",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Origin 4: Wiktionary states the vendre un canard a moitie saying as the source and hedges only the joke behind it, which the origin keeps ('only guessed at'); Oxford and Dictionary.com give only French 'duck, hoax' and do not mention the saying, so stating it as settled is the edge of what the sources support. Pairings 4: old canard (4.9/bn) is good, but 'the canard that' (5.6/bn) is a frame that fits almost any noun; it does show the canard-that-clause use, and no other partner is common (anti-semitic canard 0.41, familiar canard 0.19). No tone label is right: Oxford formal, Cambridge literary, Longman written, no two agree."
+    },
+    {
+      "id": 1647,
+      "word_id": 337,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 4,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "pairings"
+      ],
+      "notes": "Round 2: origin rewritten to start from caput and run forward, so it no longer follows Oxford's word-origin chain. Origin checked against Wiktionary via tools/etymology.py (Medieval Latin capitulatus, from capitulo \"to draw up under headings\", later \"to bargain, parley\", from capitulum \"heading, chapter\", diminutive of caput) and its English sense list: obsolete \"to draw up articles of agreement, propose terms, bargain\", and \"to surrender on stipulated terms\" from the end of the 17th century. Root caput (capital, decapitate). Hook kept: it matches these senses, though \"narrowed to agreeing to surrender\" is loose. Tone null: only Longman marks it formal. Pairings: forced to capitulate 11.13, refused to capitulate 6.76, garrison capitulated 1.79 per billion; capitulate to pressure 0.22 and capitulate to demands 0.34 are rare.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point is pairings (4): forced to capitulate (11/bn) and refused to capitulate (6.8/bn) are common but are frames that fit many verbs; garrison capitulated (1.8/bn) shows the military sense. The new origin runs caput to capitulum to capitulare in its own order and words, no longer following Oxford's chain. Both English steps are supported (Wiktionary: obsolete 'draw up articles of agreement', surrender 'from the end of the 17th c.'; Oxford: 'parley, draw up terms' in the mid 16th c.). Small nit: 'a little heading' blurs the literal 'little head'."
+    },
+    {
+      "id": 1648,
+      "word_id": 340,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "register",
+        "pairings"
+      ],
+      "notes": "Origin checked against Wiktionary via tools/etymology.py (Middle English chimere, French chimere, Latin Chimaera, Ancient Greek Chimaira, the monster, from chimaira \"she-goat\", from chimaros \"male goat\"). Roots empty: chimaira shows up only in chimera and chimerical. Hook kept: the lion, goat and snake monster is in Oxford, Cambridge and Longman. Tone formal: Oxford (formal), Cambridge (formal or literary) and Longman (formal) all mark the impossible-hope sense. Pairings: mere chimera 4.42, the chimera of 24.66 per billion; the second is a frame (\"the chimera of perfect security\"). vain chimera 0.44 and pursue a chimera 0.25 are rare.",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Origin 4: facts match Wiktionary (Chimaira 'she-goat', through Latin and French), but the step from the monster to an impossible hope is left implicit ('later used the name for any wild fancy'); saying the beast was imaginary or made of mismatched parts would explain it, and 'wild fancy' is dated wording. Pairings 4: mere chimera (4.4/bn, the top Datamuse adjective) is good; 'the chimera of' (24.7/bn) is a frame that fits any noun, though it shows the 'the chimera of fame' use. Formal: all three learner's dictionaries mark this sense formal (Cambridge 'formal or literary')."
+    },
+    {
+      "id": 1649,
+      "word_id": 357,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings"
+      ],
+      "notes": "Origin checked against Wiktionary via tools/etymology.py (French equanimite, Latin aequanimitas, from aequus \"even, calm, fair\" + animus \"mind, soul\") and equal (Latin aequalis). Roots spelled as in the record (aequus: equivocate, iniquity; animus: magnanimous, animus). Hook kept: aequus and animus are right. Tone formal: Oxford, Cambridge and Longman all mark it formal. Pairings: perfect equanimity 8.88, accept with equanimity 2.84 per billion.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point is pairings (4): 'perfect equanimity' (8.9/bn) is the top collocate but 'perfect' fits any noun; accept with equanimity (2.8/bn) shows the meaning. Origin: 'level' is not in Wiktionary's gloss of aequus ('even; calm; fair') but is a correct Latin sense. Formal marked by all three dictionaries."
+    },
+    {
+      "id": 1650,
+      "word_id": 397,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 4,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "register",
+        "otherSenses"
+      ],
+      "notes": "Round 2: origin rewritten in plain words, Latin os first, without \"back-formation\" or Wiktionary's order; the either/or hedge is kept as \"may\". Origin checked against Wiktionary via tools/etymology.py (back-formation from ossification, or modeled on French ossifier, from Latin os, ossis \"bone\" + -ify); the either/or is kept. Roots empty: os is under 3 letters, and ossis is not the linking form. Hook kept: Latin os \"bone\" is right. Tone: Oxford and Cambridge mark the rigid sense formal and disapproving, Longman formal; disapproving chosen because it matters more for use (all three formal too). The bone sense is specialist, specialized and technical in the three, so technical, and shown because it is the literal meaning behind the figurative one. Pairings empty: the figurative phrases are rare (ossified bureaucracy 0.43, ossified institutions 0.41, ossified political 0.84, increasingly ossified 0.70), and the common ones (become ossified 7.98, ossified into 6.78) are shared with the bone sense.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point is small: 'copied French ossifier' is looser than Wiktionary's 'modeled on'. The new origin is in plain words and its own order (Latin os, ossis first, then the two routes), keeps Wiktionary's either/or by saying 'may have ... or', and replaces the jargon 'back-formation' with 'shortened its own ossification'. Disapproving is backed by Oxford and Cambridge; the bone sense under Also means is right, with the technical label."
+    },
+    {
+      "id": 1651,
+      "word_id": 402,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "pairings"
+      ],
+      "notes": "Round 2: \"humours\" changed to American \"humors\". Origin checked against Wiktionary via tools/etymology.py (Middle English fleumatik, Old French fleumatique, Latin phlegmaticus, Ancient Greek phlegmatikos, from phlegma, the humor that Hippocratic and Galenic medicine linked with mildness, coldness and sluggishness). Root phlegma (phlegm). Hook kept: phlegm as one of four humors thought to shape temper is right. Tone null: only Cambridge marks it formal. Pairings: phlegmatic temperament 6.02, phlegmatic disposition 1.09 per billion.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 4,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 4,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Hook 4: 'comes from phlegm' is loose, since phlegmatic and phlegm both come from Greek phlegma, though it names the right humor. Pairings 4: phlegmatic temperament is 6.0/bn, but phlegmatic disposition is only 1.1/bn and nearly repeats temperament. The origin now uses the American spelling 'humors'. Its facts match Wiktionary (Greek phlegmatikos from phlegma, through Latin and Old French, the humor tied to sluggishness) in its own words."
+    },
+    {
+      "id": 1652,
+      "word_id": 408,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "otherSenses"
+      ],
+      "notes": "Round 2: pairings set to empty; strongly redolent of (1.88) and language redolent of (1.64) are not clearly common, and the alternatives are rarer. Origin checked against Wiktionary via tools/etymology.py (Middle English redolent, 1400, Old French redolent, Latin redolens, from redoleo \"to emit a scent\", from red- + oleo \"to smell\"); Wiktionary marks the reminiscent sense as figurative, after the smell senses. Root olere (olfactory, from olfacere, olere + facere). Hook kept: olere and olfactory are right. Tone literary: Oxford and Cambridge mark the word literary, Longman formal for this sense and literary for the smell sense. Also means shows the smell sense only, in a plain definition with no example; the \"sweet scent\" sense is a near-repeat of it and is not shown. Pairings empty: strongly redolent of 1.88 and language redolent of 1.64 per billion are not clearly common, and nouns before redolent (air, atmosphere, room) belong to the smell sense.",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point is small: with pairings now empty, the 'redolent of' pattern is shown only in the examples, which is fine because no partner is common (all under 2/bn). Origin matches Wiktionary (redolere 'emit a scent', red- + olere 'to smell', via Old French); olere links to olfactory. Literary: Oxford and Cambridge mark it."
+    },
+    {
+      "id": 1653,
+      "word_id": 445,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "pairings",
+        "hook"
+      ],
+      "notes": "Round 2: origin cut to one short sentence that keeps the uncertainty and drops the vowel argument and the Gaelic step. Origin checked against Wiktionary via tools/etymology.py (Middle English dour \"severe\", from 14th-century Scots, of uncertain origin; usually derived from Latin durus, but the vowel is a problem unless through Scottish Gaelic dur). The hedge is kept, and durus is left out of roots because the link is uncertain. Hook changed: \"Dour probably comes from Latin durus\" to \"Dour may come from Latin durus\", since Wiktionary calls the origin uncertain. Tone null: no label in Oxford, Cambridge or Longman. The stubborn sense is not shown: Oxford, Cambridge and Longman do not list it. Pairings: dour expression 19.58, dour face 9.64 per billion.",
+      "checker_scores": {
+        "origin": 4,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Origin 4: true, and in its own words (Wiktionary: Scots, 14th c., of uncertain origin, usually derived from Latin durus; Oxford: probably via Scottish Gaelic dur, perhaps from durus). The uncertainty is kept, and the Gaelic step is left out, which is allowed. Small nits: 'and first found in Scots' is tacked on awkwardly after the 'perhaps' phrase, and the link from 'hard' to 'grim' is left to the reader. Pairings are common (dour expression 20/bn, dour face 9.6/bn), and hiding the 'grimly stubborn' sense is right."
+    },
+    {
+      "id": 1654,
+      "word_id": 447,
+      "rubric": "extras",
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "origin",
+        "roots",
+        "register",
+        "pairings"
+      ],
+      "notes": "Origin checked against Wiktionary via tools/etymology.py (Late Latin elucidatus, from elucido \"to lighten, enlighten\", from e(x)- + lucidus \"bright, clear\") and lucid (Latin lucidus). Root lucidus (lucid, pellucid). Hook kept: elucidare is built on lucidus, the source of lucid. Tone formal: Oxford, Cambridge and Longman all mark it formal. Pairings: elucidate the meaning 10.00, elucidate the nature 19.33, elucidate the mechanism 26.51 per billion (further elucidate, the earlier generic one, dropped).",
+      "checker_scores": {
+        "origin": 5,
+        "hook": 5,
+        "tone": 5,
+        "watchOut": 5,
+        "pairings": 5,
+        "alsoMeans": 5
+      },
+      "checker_notes": "Weakest point is small: 'the nature' in 'elucidate the nature' is an object that fits many verbs, though all three pairings are common (meaning 10/bn, nature 20/bn, mechanism 27/bn; elucidate the role is 37/bn). Origin matches Wiktionary (Late Latin elucidare 'to lighten, enlighten', e(x)- + lucidus 'bright, clear'), in fresh wording; lucidus links to lucid. Formal marked by all three dictionaries."
     }
   ]
 }

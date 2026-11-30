@@ -2216,10 +2216,10 @@ in wrong answers. Curation will catch it word by word.
 ### Where to pick up
 
 - Follow `.claude/skills/improve-words/SKILL.md`, starting at "Start here".
-- `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-11-16
-  (after adding praxis and 20 more): all 600 taught words reviewed (26 more
-  are retired), 0 flagged, 0 to go. `extras status`: 555 of 600 have an
-  extras review; the 21 new words and 24 older ones have none yet. Batch 5
+- `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-11-30:
+  all 600 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
+  `extras status`: all 600 have an extras review. The extras reviewers'
+  follow-ups (wrong and missing other senses on 11 words) are fixed. Batch 5
   of the re-review of older words
   (the last 89 last reviewed before 2026-10-17) is still to do. Every word has
   a plain definition, 3 or more examples, 4 or more wrong answers with
@@ -2779,6 +2779,49 @@ in wrong answers. Curation will catch it word by word.
   - Pronunciations were written by the writers, checked by the reviewers
     and set with `curate.ts ipa`. expropriate uses /ɪk-/ like the other
     ex- words. The 21 words have no extras (origin, tone, pairings) yet.
+- 2026-11-30: the extras follow-ups and the 45 words with no extras. Run in
+  a cloud session, with Kokoro set up there for the clips (the Linux steps
+  in `pipeline/README.md` worked as written; one test clip took 18 s
+  including the model download). Status now: 600 of 600 reviewed on both
+  rubrics, 0 flagged.
+  - Main worksheet, 11 words: assuage, usurp, fallacious, reticent,
+    conundrum, dirge, mundane, sublime, inure, connive, relegate. All
+    fixed. Dropped assuage's conciliate sense, usurp's supplant sense,
+    fallacious's "intended to deceive" and reticent's two near-repeats.
+    Added conundrum's riddle sense, dirge's gloomy-music sense, mundane's
+    earthly sense, sublime's "boundless" sense and inure's legal sense;
+    relegate got the sports sense and lost its rare "hand over" and
+    banishment senses (delegate's and banish's meanings). The writer
+    added "connive at" (turn a blind eye); the main session dropped it
+    because it is close to condone's definition. As expected for older
+    words, the writer also rewrote many older wrong answers and examples
+    that followed WordUp, Cambridge, Oxford or AHD. 3 of 11 failed the
+    first review (reticent's recalcitrant option kept Longman's
+    punishment detail; mundane's look-alikes shared only "-ane"; sublime's
+    new sense said "unruffled", which made it read like insouciant and
+    sanguine). All passed in round 2.
+  - Extras, 45 words on 4 worksheets (the 24 held back on 2026-10-30 and
+    the 21 added on 2026-11-16), plus a fifth worksheet for the 6 words
+    with a new sense, to set their Also means lines. First-review failures:
+    sheet a 4 of 12 (callow, ossify and dour origins following
+    Vocabulary.com or Wiktionary clause by clause; redolent's pairings
+    rare), sheet b 2 of 11 (purview's tone, supplant's pairings), sheet c
+    1 of 11 (genteel's missing old-fashioned label), sheet d 0 of 11,
+    sheet e 2 of 6 (conundrum's origin kept Wiktionary's clause order;
+    inure's legal sense shown though learner's dictionaries leave it out).
+    purview and supplant took three rounds; the rest two.
+  - New Also means lines: conundrum, dirge, mundane, sublime and relegate.
+    inure's legal sense is labeled technical but hidden. redolent has no
+    pairings: nothing past "redolent of" is common.
+  - Hooks corrected in the extras run: interloper (loper is not called
+    Dutch in the sources), disaffected (no source says affected once
+    meant fond of), efface (ef- from ex-), purview (a word used in old
+    laws), dour ("may come from").
+  - Learned: a cached Longman page can be a headword stub with no label;
+    the label sits on the phrase entry it points to (purview, "within/
+    outside the purview of", which is marked formal). Writers on new
+    extras worksheets set verdict "pass" after filling empty fields;
+    `extras check` rejects that, and the verdict must be "fixed".
 
 ## The placement test no longer finishes during render
 
@@ -4344,6 +4387,9 @@ commit for each part.
 
 ### Held back (no extras yet)
 
+Done on 2026-11-30: all 24 now have extras (see the 2026-11-30 entry in the
+curation log). The list below is kept as the record of why they failed.
+
 These 24 words failed the second review. `extras next` will offer them
 again, because they have no extras review. The reviewer's reason:
 
@@ -4367,7 +4413,12 @@ again, because they have no extras review. The reviewer's reason:
 
 ### Follow-ups
 
-Main-worksheet issues the extras reviewers noticed (not fixed here):
+Main-worksheet issues the extras reviewers noticed (not fixed here). All
+but the last item were fixed on 2026-11-30; see the curation log. connive's
+"connive at" sense was left out on purpose: it is close to condone's
+definition, and it could be shown as a wrong option for condone. The hooks
+in the last item had already been rewritten before 2026-11-30 and no longer
+name those words.
 
 - assuage: its second sense ("gain the good will of") is conciliate's
   meaning. usurp: its second sense ("push aside and take over the role of

@@ -35310,10 +35310,14 @@
       "syllables": 2,
       "difficultyTier": 1,
       "frequencyRank": 166455,
-      "etymology": null,
+      "etymology": "From Arabic samt ar-ra's, \"the direction of the head,\" cut down to samt and taken into Medieval Latin as cenit; the n may come from a misread m. The point straight overhead later stood for any highest point.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "reached its zenith",
+        "zenith of his career",
+        "zenith of his power"
+      ],
       "audioUrl": "audio/words/316.mp3?v=f90c71e9a599",
       "hookAudioUrl": "audio/hooks/316.mp3?v=b3e8ee7c6a68",
       "senses": [
@@ -35377,11 +35381,11 @@
         {
           "senseId": 1316,
           "definition": "The point overhead where a plumb line, extended upward, would meet the sky.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "The point in the sky that lies straight over an observer's head.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1316.mp3?v=bb6426fb347b",
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1316.mp3?v=ee55da0d26ac",
           "examples": [],
           "distractors": []
         }
@@ -35563,9 +35567,11 @@
       "syllables": 2,
       "difficultyTier": 5,
       "frequencyRank": 1397163,
-      "etymology": null,
-      "roots": [],
-      "watchOut": null,
+      "etymology": "Latin abjurare, to deny something on oath, joined ab (\"away\") and jurare (\"to swear\"), a verb also found in perjure. It came into late Middle English through Old French.",
+      "roots": [
+        "jurare"
+      ],
+      "watchOut": "Do not confuse abjure with adjure, which means to urge or command someone solemnly; to abjure is to renounce a belief or loyalty.",
       "pairings": [],
       "audioUrl": "audio/words/318.mp3?v=6db5c0d87c27",
       "hookAudioUrl": "audio/hooks/318.mp3?v=8ce59b99a1bd",
@@ -35575,7 +35581,7 @@
           "definition": "Formally reject or disavow a formerly held belief or allegiance.",
           "plainLanguageDefinition": "To swear off a cause or belief you once held and promise to be done with it.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/664.mp3?v=538398398968",
           "examples": [
@@ -37560,10 +37566,13 @@
       "syllables": 2,
       "difficultyTier": 4,
       "frequencyRank": 975275,
-      "etymology": null,
+      "etymology": "A callow youth is, at root, a bald one: Old English calu meant \"bald,\" and English applied it to nestlings without feathers before it applied it to the untried young.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "callow youth",
+        "callow young man"
+      ],
       "audioUrl": "audio/words/335.mp3?v=7bc77fa66580",
       "hookAudioUrl": "audio/hooks/335.mp3?v=66b1e6989766",
       "senses": [
@@ -37572,7 +37581,7 @@
           "definition": "Naive and unworldly, as someone young who has not yet been tested by life.",
           "plainLanguageDefinition": "Young and still new to how the world works.",
           "senseOrder": 1,
-          "register": null,
+          "register": "disapproving",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/688.mp3?v=f1d3957496a0",
           "examples": [
@@ -37679,10 +37688,13 @@
       "syllables": 2,
       "difficultyTier": 5,
       "frequencyRank": 1320020,
-      "etymology": null,
+      "etymology": "From French canard, \"duck,\" which French also uses for a hoax. The hoax sense comes from an old saying, vendre un canard à moitié, \"to half-sell a duck\"; the story behind the saying is only guessed at.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "old canard",
+        "the canard that"
+      ],
       "audioUrl": "audio/words/336.mp3?v=0b6781a7c023",
       "hookAudioUrl": "audio/hooks/336.mp3?v=280dcb32a60f",
       "senses": [
@@ -37790,10 +37802,16 @@
       "syllables": 4,
       "difficultyTier": 4,
       "frequencyRank": 740348,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin caput (\"head\") gave capitulum, a little heading or chapter, and Medieval Latin capitulare, to list under headings. In English it first meant drawing up terms, and from the late 1600s surrendering.",
+      "roots": [
+        "caput"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "forced to capitulate",
+        "refused to capitulate",
+        "garrison capitulated"
+      ],
       "audioUrl": "audio/words/337.mp3?v=2172c27d2844",
       "hookAudioUrl": "audio/hooks/337.mp3?v=babcf6dadc31",
       "senses": [
@@ -38144,10 +38162,13 @@
       "syllables": 3,
       "difficultyTier": 3,
       "frequencyRank": 578257,
-      "etymology": null,
+      "etymology": "From Ancient Greek Chimaira, the fire-breathing monster of myth, a name that meant \"she-goat\"; it came to English through Latin and French. English later used the name for any wild fancy that cannot come true.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "mere chimera",
+        "the chimera of"
+      ],
       "audioUrl": "audio/words/340.mp3?v=35f535f7b50e",
       "hookAudioUrl": "audio/hooks/340.mp3?v=a95d30f10597",
       "senses": [
@@ -38156,7 +38177,7 @@
           "definition": "Something longed for or pursued that exists only in the imagination and cannot actually be had.",
           "plainLanguageDefinition": "Something people chase or wish for that is only a fantasy.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/694.mp3?v=5f5e516fb540",
           "examples": [
@@ -40062,10 +40083,16 @@
       "syllables": 5,
       "difficultyTier": 2,
       "frequencyRank": 291320,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Through French from Latin aequanimitas, built on aequus (\"level, fair\"), the stem behind equal, and animus (\"mind\"): a mind kept level.",
+      "roots": [
+        "aequus",
+        "animus"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "perfect equanimity",
+        "accept with equanimity"
+      ],
       "audioUrl": "audio/words/357.mp3?v=78a1481f7e8e",
       "hookAudioUrl": "audio/hooks/357.mp3?v=47a742be671e",
       "senses": [
@@ -40074,7 +40101,7 @@
           "definition": "A settled calm that lets a person meet trouble without losing balance.",
           "plainLanguageDefinition": "The ability to keep a cool, steady head when things go badly.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/714.mp3?v=db3cadea06ea",
           "examples": [
@@ -44601,7 +44628,7 @@
       "syllables": 3,
       "difficultyTier": 5,
       "frequencyRank": 3005928,
-      "etymology": null,
+      "etymology": "Built on Latin os, ossis (\"bone\"); English may have copied French ossifier or shortened its own ossification. Turning to bone gave the later sense of ideas or systems going stiff.",
       "roots": [],
       "watchOut": null,
       "pairings": [],
@@ -44613,7 +44640,7 @@
           "definition": "Stiffen over time into set habits or forms that resist reform.",
           "plainLanguageDefinition": "To get stuck in old ways and stop changing or growing.",
           "senseOrder": 1,
-          "register": null,
+          "register": "disapproving",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/770.mp3?v=7cf6583bb4df",
           "examples": [
@@ -44668,11 +44695,11 @@
         {
           "senseId": 1336,
           "definition": "Of cartilage or other soft tissue, slowly turn to bone.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To slowly harden and change into bone.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1336.mp3?v=36e4b60c2bab",
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1336.mp3?v=5dc3ef0f2989",
           "examples": [],
           "distractors": []
         }
@@ -45142,10 +45169,15 @@
       "syllables": 3,
       "difficultyTier": 4,
       "frequencyRank": 948932,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Ancient Greek phlegmatikos, through Latin and Old French, built on phlegma, which also gave English phlegm. Ancient doctors counted phlegm among the four humors and tied it to a calm, sluggish temper.",
+      "roots": [
+        "phlegma"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "phlegmatic temperament",
+        "phlegmatic disposition"
+      ],
       "audioUrl": "audio/words/402.mp3?v=70461cd0b9fe",
       "hookAudioUrl": "audio/hooks/402.mp3?v=65079cca9b11",
       "senses": [
@@ -45854,8 +45886,10 @@
       "syllables": 3,
       "difficultyTier": 4,
       "frequencyRank": 742746,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Latin redolere (\"to give off a smell\"), built on olere (\"to smell\"), as in olfactory, and taken into English through Old French. Its sense of calling something to mind grew out of the smell sense.",
+      "roots": [
+        "olere"
+      ],
       "watchOut": null,
       "pairings": [],
       "audioUrl": "audio/words/408.mp3?v=4954c52847a1",
@@ -45866,7 +45900,7 @@
           "definition": "Strongly suggesting something else, so that it calls that thing to mind.",
           "plainLanguageDefinition": "Strongly reminding you of something, the way a scent can bring back a place or time.",
           "senseOrder": 1,
-          "register": null,
+          "register": "literary",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/786.mp3?v=34c6ec80c6b9",
           "examples": [
@@ -45921,11 +45955,11 @@
         {
           "senseId": 824,
           "definition": "Heavy with the odor of a particular thing.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Filled with a strong smell of one particular thing.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/824.mp3?v=4342fb9318ea",
+          "register": "literary",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/824.mp3?v=229fb55acbf8",
           "examples": [],
           "distractors": []
         },
@@ -50260,12 +50294,15 @@
       "syllables": 1,
       "difficultyTier": 4,
       "frequencyRank": 611902,
-      "etymology": null,
+      "etymology": "Of uncertain origin, perhaps from Latin durus (\"hard\"), and first found in Scots.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "dour expression",
+        "dour face"
+      ],
       "audioUrl": "audio/words/445.mp3?v=103098977f88",
-      "hookAudioUrl": "audio/hooks/445.mp3?v=0116b3a816fb",
+      "hookAudioUrl": "audio/hooks/445.mp3?v=0b20a62089ea",
       "senses": [
         {
           "senseId": 873,
@@ -50384,7 +50421,7 @@
         }
       ],
       "mnemonics": [
-        "Dour probably comes from Latin durus, hard: picture a dour face as hard as stone, never softening into a smile."
+        "Dour may come from Latin durus, hard: picture a dour face as hard as stone, never softening into a smile."
       ]
     },
     {
@@ -50510,10 +50547,16 @@
       "syllables": 4,
       "difficultyTier": 1,
       "frequencyRank": 174631,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Late Latin elucidare meant to throw light on something; it joins e- (\"out\") with lucidus (\"bright, clear\"), the adjective behind lucid.",
+      "roots": [
+        "lucidus"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "elucidate the meaning",
+        "elucidate the nature",
+        "elucidate the mechanism"
+      ],
       "audioUrl": "audio/words/447.mp3?v=eba41928c868",
       "hookAudioUrl": "audio/hooks/447.mp3?v=77b73c96d8bb",
       "senses": [
@@ -50522,7 +50565,7 @@
           "definition": "Explain a puzzling point or idea in enough detail that others can understand it.",
           "plainLanguageDefinition": "To explain a hard idea so that other people can finally follow it.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/877.mp3?v=9a699b1bbe76",
           "examples": [
