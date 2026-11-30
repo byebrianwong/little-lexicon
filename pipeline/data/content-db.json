@@ -2,16 +2,16 @@
   "meta": {
     "note": "Pipeline record for Little Lexicon content. Word ids are permanent: saved progress refers to them. Edit content here, then run `npx tsx src/run.ts --only=export`.",
     "createdAt": "2026-09-27T21:49:57.900Z",
-    "updatedAt": "2026-11-17T08:13:53.638Z"
+    "updatedAt": "2026-11-30T03:31:49.978Z"
   },
   "counters": {
     "words": 638,
-    "senses": 1403,
-    "example_sentences": 6615,
-    "word_relations": 6801,
-    "distractors": 7433,
+    "senses": 1410,
+    "example_sentences": 6651,
+    "word_relations": 6806,
+    "distractors": 7475,
     "mnemonics": 1076,
-    "reviews": 1592
+    "reviews": 1603
   },
   "words": [
     {
@@ -11490,7 +11490,7 @@
     {
       "id": 48,
       "word_id": 24,
-      "definition": "Ease a painful or unwelcome feeling, such as guilt, fear or grief, so that it troubles someone less.",
+      "definition": "Ease a painful or unwelcome feeling, such as guilt or fear, so that it troubles someone less.",
       "plain_language_definition": "To ease a bad feeling, such as worry or guilt.",
       "sense_order": 1,
       "register": null
@@ -11765,8 +11765,8 @@
     {
       "id": 100,
       "word_id": 55,
-      "definition": "A puzzle or problem that resists every attempt to work it out.",
-      "plain_language_definition": "A question that keeps you stuck no matter how you turn it over.",
+      "definition": "A puzzle or problem so tangled that people struggle to work it out.",
+      "plain_language_definition": "A question that keeps you stuck as you turn it over and over.",
       "sense_order": 1,
       "register": null
     },
@@ -11951,7 +11951,7 @@
     {
       "id": 136,
       "word_id": 76,
-      "definition": "A lament in song, by which mourners give voice to their grief for the dead.",
+      "definition": "A lament for the dead, whether sung by mourners or played by musicians.",
       "plain_language_definition": "A sorrowful song that people sing or play to grieve a death.",
       "sense_order": 1,
       "register": null
@@ -12844,7 +12844,7 @@
     {
       "id": 314,
       "word_id": 181,
-      "definition": "Part of the routine of daily life, and so dull rather than remarkable.",
+      "definition": "Too much a part of everyday routine to be of any interest.",
       "plain_language_definition": "Plain and everyday, the kind of thing nobody would bother to talk about.",
       "sense_order": 1,
       "register": null
@@ -13485,24 +13485,6 @@
       "register": null
     },
     {
-      "id": 446,
-      "word_id": 257,
-      "definition": "Cool and formal in manner.",
-      "plain_language_definition": "Distant and stiff in the way one behaves with others.",
-      "sense_order": 2,
-      "register": null,
-      "also_means": false
-    },
-    {
-      "id": 447,
-      "word_id": 257,
-      "definition": "Reluctant to draw attention to yourself.",
-      "plain_language_definition": "Shy about standing out or being noticed by others.",
-      "sense_order": 3,
-      "register": null,
-      "also_means": false
-    },
-    {
       "id": 448,
       "word_id": 258,
       "definition": "Feeling or showing profound respect or veneration.",
@@ -13658,19 +13640,10 @@
     {
       "id": 480,
       "word_id": 276,
-      "definition": "Grand or excellent far beyond the ordinary, enough to stir awe or rapt delight.",
-      "plain_language_definition": "Amazingly good or grand, the kind of thing that leaves you lost for words.",
+      "definition": "Magnificent enough to stir awe, far beyond the merely good.",
+      "plain_language_definition": "Grand or beautiful enough to leave you lost for words.",
       "sense_order": 1,
       "register": null
-    },
-    {
-      "id": 481,
-      "word_id": 276,
-      "definition": "Worthy of adoration or reverence.",
-      "plain_language_definition": "Extremely worthy of deep respect and honor.",
-      "sense_order": 2,
-      "register": null,
-      "also_means": false
     },
     {
       "id": 483,
@@ -14071,24 +14044,6 @@
       "also_means": false
     },
     {
-      "id": 579,
-      "word_id": 24,
-      "definition": "Satisfy a need of the body, such as thirst or hunger.",
-      "plain_language_definition": "To satisfy hunger, thirst or a similar need of the body.",
-      "sense_order": 2,
-      "register": null,
-      "also_means": true
-    },
-    {
-      "id": 580,
-      "word_id": 24,
-      "definition": "Cause to be more favorably inclined; gain the good will of.",
-      "plain_language_definition": "To calm someone and win their goodwill.",
-      "sense_order": 3,
-      "register": null,
-      "also_means": false
-    },
-    {
       "id": 582,
       "word_id": 29,
       "definition": "Show that a claim or expectation was mistaken.",
@@ -14132,15 +14087,6 @@
       "sense_order": 3,
       "register": null,
       "also_means": true
-    },
-    {
-      "id": 598,
-      "word_id": 116,
-      "definition": "Intended to deceive or trick.",
-      "plain_language_definition": null,
-      "sense_order": 2,
-      "register": null,
-      "also_means": false
     },
     {
       "id": 601,
@@ -17290,15 +17236,6 @@
       "also_means": true
     },
     {
-      "id": 1205,
-      "word_id": 612,
-      "definition": "Push aside and take over the role or place of something else.",
-      "plain_language_definition": "Take over a role that something else used to fill.",
-      "sense_order": 2,
-      "register": null,
-      "also_means": false
-    },
-    {
       "id": 1206,
       "word_id": 613,
       "definition": "Full of variety; diverse in makeup or character.",
@@ -18364,24 +18301,6 @@
       "also_means": false
     },
     {
-      "id": 1325,
-      "word_id": 252,
-      "definition": "Hand a matter over to someone else to settle.",
-      "plain_language_definition": "To pass a question to another person or body to decide.",
-      "sense_order": 2,
-      "register": null,
-      "also_means": false
-    },
-    {
-      "id": 1326,
-      "word_id": 252,
-      "definition": "Order someone to leave the country and stay away.",
-      "plain_language_definition": "To send a person into exile.",
-      "sense_order": 3,
-      "register": null,
-      "also_means": false
-    },
-    {
       "id": 1327,
       "word_id": 261,
       "definition": "An economic or diplomatic penalty aimed at pressuring a state or group to change course.",
@@ -18843,6 +18762,62 @@
       "id": 1403,
       "word_id": 628,
       "definition": "Physically present in a way that a hand could feel.",
+      "plain_language_definition": null,
+      "sense_order": 2,
+      "register": null
+    },
+    {
+      "id": 1404,
+      "word_id": 24,
+      "definition": "Quiet a hunger or thirst by giving the body what it wants.",
+      "plain_language_definition": null,
+      "sense_order": 2,
+      "register": null
+    },
+    {
+      "id": 1405,
+      "word_id": 55,
+      "definition": "A playful word puzzle that is solved by spotting a hidden double meaning.",
+      "plain_language_definition": null,
+      "sense_order": 2,
+      "register": null
+    },
+    {
+      "id": 1406,
+      "word_id": 76,
+      "definition": "Music, or a sound like it, that plods so mournfully it dampens everyone's mood.",
+      "plain_language_definition": null,
+      "sense_order": 2,
+      "register": null
+    },
+    {
+      "id": 1407,
+      "word_id": 181,
+      "definition": "Belonging to earthly life and its practical affairs, as against matters of the soul.",
+      "plain_language_definition": null,
+      "sense_order": 2,
+      "register": null
+    },
+    {
+      "id": 1408,
+      "word_id": 276,
+      "definition": "Boundless, of a state of mind such as self-belief or disdain that knows no limits.",
+      "plain_language_definition": null,
+      "sense_order": 2,
+      "register": null
+    },
+    {
+      "id": 1409,
+      "word_id": 380,
+      "definition": "Come to serve someone's interests, a use found mostly in legal documents.",
+      "plain_language_definition": null,
+      "sense_order": 2,
+      "register": null
+    },
+    {
+      "id": 1410,
+      "word_id": 252,
+      "definition": "Send a club down to a lower league at the end of a bad season.",
       "plain_language_definition": null,
       "sense_order": 2,
       "register": null
@@ -19498,114 +19473,6 @@
       "is_generated": true
     },
     {
-      "id": 2058,
-      "sense_id": 445,
-      "text": "Despite persistent questioning by the reporters, the author remained notably reticent about her upcoming novel.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2059,
-      "sense_id": 445,
-      "text": "He was naturally reticent in large social gatherings, preferring to observe from a quiet corner.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2060,
-      "sense_id": 445,
-      "text": "The usually reticent diplomat surprised everyone with a passionate speech at the summit.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2061,
-      "sense_id": 445,
-      "text": "Teachers often find it difficult to draw out answers from students who are exceptionally reticent.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2062,
-      "sense_id": 446,
-      "text": "Her reticent demeanor during the negotiation prevented the other party from gauging her true intentions.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2063,
-      "sense_id": 446,
-      "text": "The aristocrat maintained a cool and reticent posture throughout the entire formal banquet.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2064,
-      "sense_id": 446,
-      "text": "His reticent response to the compliment left the guests feeling slightly uncomfortable.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2065,
-      "sense_id": 446,
-      "text": "She adopted a distinctly reticent approach when dealing with unfamiliar colleagues.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2066,
-      "sense_id": 447,
-      "text": "He was a reticent scholar who preferred dusty archives to the spotlight of academic conferences.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2067,
-      "sense_id": 447,
-      "text": "Her reticent nature ensured that she slipped out of the crowded party unnoticed.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2068,
-      "sense_id": 447,
-      "text": "Despite her immense talent, she remained reticent and rarely sought public applause.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2069,
-      "sense_id": 447,
-      "text": "The reticent artist avoided giving interviews about her award-winning paintings.",
-      "audio_url": null,
-      "cloze_target": "reticent",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
       "id": 2158,
       "sense_id": 471,
       "text": "In older legal codes, a spurious child faced significant restrictions on inheritance.",
@@ -19638,42 +19505,6 @@
       "text": "Social customs of the era strictly stigmatized anyone born with a spurious status.",
       "audio_url": null,
       "cloze_target": "spurious",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2198,
-      "sense_id": 481,
-      "text": "Generations of scholars have studied the sublime teachings of the ancient philosopher.",
-      "audio_url": null,
-      "cloze_target": "sublime",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2199,
-      "sense_id": 481,
-      "text": "She approached the sacred altar with a sense of sublime reverence.",
-      "audio_url": null,
-      "cloze_target": "sublime",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2200,
-      "sense_id": 481,
-      "text": "The saintly leader exhibited a sublime dedication to helping the poor.",
-      "audio_url": null,
-      "cloze_target": "sublime",
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 2201,
-      "sense_id": 481,
-      "text": "Historians marveled at the sublime integrity of the whistle blower.",
-      "audio_url": null,
-      "cloze_target": "sublime",
       "source": "gemini",
       "is_generated": true
     },
@@ -20380,42 +20211,6 @@
       "is_generated": true
     },
     {
-      "id": 2851,
-      "sense_id": 48,
-      "text": "The surgeon's calm, step-by-step explanation did much to assuage the parents' fears about the operation.",
-      "cloze_target": "assuage",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 2852,
-      "sense_id": 48,
-      "text": "He sent flowers and a long apology, hoping to assuage his guilt over forgetting her birthday.",
-      "cloze_target": "assuage",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 2853,
-      "sense_id": 48,
-      "text": "Nothing the coach said could assuage the team's disappointment after losing the final in overtime.",
-      "cloze_target": "assuage",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 2854,
-      "sense_id": 48,
-      "text": "Years went by, but time did little to assuage her grief over the loss of her brother.",
-      "cloze_target": "assuage",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
       "id": 2855,
       "sense_id": 51,
       "text": "The explorer devised an audacious plan to cross the Antarctic continent alone on foot.",
@@ -20555,42 +20350,6 @@
       "sense_id": 25,
       "text": "Fact-checkers flagged an anachronism in the script, since the song the hero hums was written thirty years after the story takes place.",
       "cloze_target": "anachronism",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 3002,
-      "sense_id": 202,
-      "text": "The economic proposal rested on fallacious assumptions about consumer behavior.",
-      "cloze_target": "fallacious",
-      "audio_url": null,
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 3003,
-      "sense_id": 202,
-      "text": "The ad's claim that one celebrity's success proves the diet works is plainly fallacious.",
-      "cloze_target": "fallacious",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 3004,
-      "sense_id": 202,
-      "text": "The lawyer exposed the fallacious reasoning behind the witness testimony.",
-      "cloze_target": "fallacious",
-      "audio_url": null,
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 3005,
-      "sense_id": 202,
-      "text": "It is fallacious to assume that because two events happened together, one must have caused the other.",
-      "cloze_target": "fallacious",
       "audio_url": null,
       "source": "claude",
       "is_generated": true
@@ -24295,42 +24054,6 @@
       "is_generated": true
     },
     {
-      "id": 4528,
-      "sense_id": 856,
-      "text": "The two clerks connived to move small sums into a hidden account over several years.",
-      "cloze_target": "connived",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 4529,
-      "sense_id": 856,
-      "text": "Historians believe the king's brother connived with foreign envoys to seize the throne.",
-      "cloze_target": "connived",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 4530,
-      "sense_id": 856,
-      "text": "She suspected her siblings had connived to cut her out of their father's will.",
-      "cloze_target": "connived",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 4531,
-      "sense_id": 856,
-      "text": "Several players connived with gamblers to lose matches on purpose.",
-      "cloze_target": "connived",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
       "id": 4532,
       "sense_id": 858,
       "text": "A consummate diplomat, she could calm two furious delegations with a few well-chosen words.",
@@ -26594,42 +26317,6 @@
       "sense_id": 1183,
       "text": "We talked it over with the landlord, and the upshot is that we can stay until June.",
       "cloze_target": "upshot",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 4858,
-      "sense_id": 1184,
-      "text": "The general used the army to usurp the presidency while the elected leader was abroad.",
-      "cloze_target": "usurp",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 4859,
-      "sense_id": 1184,
-      "text": "In the play, Macbeth murders the king in order to usurp the Scottish throne.",
-      "cloze_target": "usurp",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 4860,
-      "sense_id": 1184,
-      "text": "Local councils complained that the new state agency had usurped powers the law gave to them.",
-      "cloze_target": "usurped",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 4861,
-      "sense_id": 1184,
-      "text": "The prince's uncle usurped the crown and sent the rightful heir into exile.",
-      "cloze_target": "usurped",
       "audio_url": null,
       "source": "claude",
       "is_generated": true
@@ -29974,42 +29661,6 @@
       "is_generated": true
     },
     {
-      "id": 5233,
-      "sense_id": 136,
-      "text": "The village band marched ahead of the hearse, playing a dirge so slow that each step took two beats.",
-      "cloze_target": "dirge",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5234,
-      "sense_id": 136,
-      "text": "Sailors sang a dirge on deck as their shipmate's body, sewn into canvas, was lowered into the sea.",
-      "cloze_target": "dirge",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5235,
-      "sense_id": 136,
-      "text": "With its slow, gloomy chords, the band's new single sounds more like a dirge than a dance track.",
-      "cloze_target": "dirge",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5236,
-      "sense_id": 136,
-      "text": "Every year on the anniversary of the mine collapse, the town choir sings a dirge for the miners who never came home.",
-      "cloze_target": "dirge",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
       "id": 5237,
       "sense_id": 137,
       "text": "Let me disabuse you of the idea that the job is easy; most new hires quit within a month.",
@@ -32102,42 +31753,6 @@
       "sense_id": 99,
       "text": "The company's statement sounded more defensive than contrite, and angry customers were not satisfied.",
       "cloze_target": "contrite",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5470,
-      "sense_id": 100,
-      "text": "Keeping the old bridge open while building a new one beside it was a conundrum that stumped three engineering firms.",
-      "cloze_target": "conundrum",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5471,
-      "sense_id": 100,
-      "text": "Nobody on the team could crack the conundrum of why the app ran fine on every phone except the boss's.",
-      "cloze_target": "conundrum",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5472,
-      "sense_id": 100,
-      "text": "Why the bees abandoned a healthy hive remained a conundrum that nobody in the beekeeping club could explain.",
-      "cloze_target": "conundrum",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5473,
-      "sense_id": 100,
-      "text": "Fitting six people, two dogs and a piano into a two-bedroom flat posed a conundrum the family argued about for weeks.",
-      "cloze_target": "conundrum",
       "audio_url": null,
       "source": "claude",
       "is_generated": true
@@ -34361,42 +33976,6 @@
       "sense_id": 313,
       "text": "The novel's hero is a morose detective who answers every friendly question with a grunt and a scowl.",
       "cloze_target": "morose",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5721,
-      "sense_id": 314,
-      "text": "The astronaut's video diary surprised viewers by dwelling on the mundane side of orbit: brushing teeth, fixing a fan and logging meals.",
-      "cloze_target": "mundane",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5722,
-      "sense_id": 314,
-      "text": "He sought to escape his mundane routine by planning an adventurous trip abroad.",
-      "cloze_target": "mundane",
-      "audio_url": null,
-      "source": "gemini",
-      "is_generated": true
-    },
-    {
-      "id": 5723,
-      "sense_id": 314,
-      "text": "Fans picture rock stars partying every night, but most of a tour is mundane: long drives, sound checks and hotel laundry.",
-      "cloze_target": "mundane",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5724,
-      "sense_id": 314,
-      "text": "Most of a lighthouse keeper's life was mundane: polishing brass, logging the weather and trimming wicks.",
-      "cloze_target": "mundane",
       "audio_url": null,
       "source": "claude",
       "is_generated": true
@@ -36962,42 +36541,6 @@
       "sense_id": 479,
       "text": "The childproof latch stymied Grandpa for a good ten minutes before a four-year-old opened it for him.",
       "cloze_target": "stymied",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 6010,
-      "sense_id": 480,
-      "text": "Standing beneath the roaring falls, soaked in spray, she found the scene sublime rather than merely pretty.",
-      "cloze_target": "sublime",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 6011,
-      "sense_id": 480,
-      "text": "After a week of camp food, the plain bowl of noodles tasted sublime, better than any restaurant meal she could remember.",
-      "cloze_target": "sublime",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 6012,
-      "sense_id": 480,
-      "text": "The goalkeeper's sublime save, a full-stretch dive to tip the ball over the bar, is still replayed on television.",
-      "cloze_target": "sublime",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 6013,
-      "sense_id": 480,
-      "text": "Astronauts often describe the view of Earth from orbit as sublime, a beauty so vast that it makes their own worries seem tiny.",
-      "cloze_target": "sublime",
       "audio_url": null,
       "source": "claude",
       "is_generated": true
@@ -42191,6 +41734,330 @@
       "sense_id": 1366,
       "text": "Deep in the cave, the children's fear was palpable; they stopped talking and gripped each other's hands.",
       "cloze_target": "palpable",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6616,
+      "sense_id": 48,
+      "text": "The surgeon's calm, step-by-step explanation did much to assuage the parents' fears about the operation.",
+      "cloze_target": "assuage",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6617,
+      "sense_id": 48,
+      "text": "He sent flowers and a long apology, hoping to assuage his guilt over forgetting her birthday.",
+      "cloze_target": "assuage",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6618,
+      "sense_id": 48,
+      "text": "Even a pizza party and a pep talk could not assuage the team's disappointment after losing the final in overtime.",
+      "cloze_target": "assuage",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6619,
+      "sense_id": 48,
+      "text": "Years went by, but the passing time never managed to assuage her grief over her brother's death.",
+      "cloze_target": "assuage",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6620,
+      "sense_id": 1184,
+      "text": "Three colonels seized the radio station and announced that they had usurped the presidency from the elected government.",
+      "cloze_target": "usurped",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6621,
+      "sense_id": 1184,
+      "text": "In the play, Macbeth murders the king in order to usurp the Scottish throne.",
+      "cloze_target": "usurp",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6622,
+      "sense_id": 1184,
+      "text": "The court ruled that the mayor had usurped the city council's right to set the budget when she signed it into force on her own.",
+      "cloze_target": "usurped",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6623,
+      "sense_id": 1184,
+      "text": "The rebel lord who usurped the crown never felt safe, since the rightful heir was still alive across the sea.",
+      "cloze_target": "usurped",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6624,
+      "sense_id": 202,
+      "text": "His argument that the bridge must be safe because it has never fallen down is fallacious, since plenty of old bridges collapse without warning.",
+      "cloze_target": "fallacious",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6625,
+      "sense_id": 202,
+      "text": "Calling a policy wrong just because a disliked politician supports it is fallacious: it attacks the person instead of the idea.",
+      "cloze_target": "fallacious",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6626,
+      "sense_id": 202,
+      "text": "The pamphlet's case against the new highway was fallacious from start to finish, resting on a single anecdote and a misread chart.",
+      "cloze_target": "fallacious",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6627,
+      "sense_id": 202,
+      "text": "Her conclusion that the whole class had cheated, drawn from one copied answer, was fallacious.",
+      "cloze_target": "fallacious",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6628,
+      "sense_id": 445,
+      "text": "The new neighbor was pleasant but reticent, chatting about the weather while saying nothing of where she had come from.",
+      "cloze_target": "reticent",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6629,
+      "sense_id": 445,
+      "text": "Asked about his divorce, the normally chatty actor became reticent, giving one-word answers and steering the interview back to his new film.",
+      "cloze_target": "reticent",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6630,
+      "sense_id": 445,
+      "text": "The usually reticent diplomat surprised everyone at the summit by speaking openly about her own childhood as a refugee.",
+      "cloze_target": "reticent",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6631,
+      "sense_id": 445,
+      "text": "My grandfather was reticent about the war; in fifty years he told us only that he had been cold and hungry.",
+      "cloze_target": "reticent",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6632,
+      "sense_id": 100,
+      "text": "How to pay for the new roof without closing the library for a year was a conundrum that stumped the town council for months.",
+      "cloze_target": "conundrum",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6633,
+      "sense_id": 100,
+      "text": "Nobody on the team could crack the conundrum of why the app ran fine on every phone except the boss's.",
+      "cloze_target": "conundrum",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6634,
+      "sense_id": 100,
+      "text": "Why the bees abandoned a healthy hive remained a conundrum that nobody in the beekeeping club could explain.",
+      "cloze_target": "conundrum",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6635,
+      "sense_id": 100,
+      "text": "Fitting six people, two dogs and a piano into a two-bedroom flat posed a conundrum the family argued about for weeks.",
+      "cloze_target": "conundrum",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6636,
+      "sense_id": 136,
+      "text": "The village band marched ahead of the hearse, playing a dirge so slow that each step took two beats.",
+      "cloze_target": "dirge",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6637,
+      "sense_id": 136,
+      "text": "Sailors sang a dirge on deck as their shipmate's body, sewn into canvas, was lowered into the sea.",
+      "cloze_target": "dirge",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6638,
+      "sense_id": 136,
+      "text": "In many Irish villages, women once gathered beside the body of the dead and sang a dirge through the night.",
+      "cloze_target": "dirge",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6639,
+      "sense_id": 136,
+      "text": "Every year on the anniversary of the mine collapse, the town choir sings a dirge for the miners who never came home.",
+      "cloze_target": "dirge",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6640,
+      "sense_id": 314,
+      "text": "The astronaut's video diary surprised viewers by dwelling on the mundane side of orbit: brushing teeth, fixing a fan and logging meals.",
+      "cloze_target": "mundane",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6641,
+      "sense_id": 314,
+      "text": "To keep the novel from feeling mundane, the author cut every scene of the hero buying groceries or waiting for buses.",
+      "cloze_target": "mundane",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6642,
+      "sense_id": 314,
+      "text": "The painter liked to say that his best ideas came during mundane moments, like peeling potatoes or waiting at a red light.",
+      "cloze_target": "mundane",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6643,
+      "sense_id": 314,
+      "text": "After a month of trekking in the mountains, she found herself missing mundane comforts such as her own kettle and a dry pair of socks.",
+      "cloze_target": "mundane",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6644,
+      "sense_id": 480,
+      "text": "Standing beneath the roaring falls, soaked in spray, she found the scene sublime rather than merely pretty.",
+      "cloze_target": "sublime",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6645,
+      "sense_id": 480,
+      "text": "After a week of camp food, the plain bowl of noodles tasted sublime, better than any restaurant meal she could remember.",
+      "cloze_target": "sublime",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6646,
+      "sense_id": 480,
+      "text": "Fans still call it the most sublime goal in the club's history: a forty-yard volley that left the whole stadium speechless.",
+      "cloze_target": "sublime",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6647,
+      "sense_id": 480,
+      "text": "Astronauts often describe the view of Earth from orbit as sublime, a beauty so vast that it makes their own worries seem tiny.",
+      "cloze_target": "sublime",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6648,
+      "sense_id": 856,
+      "text": "The two bidders connived to keep their offers low, splitting the contracts between them in secret.",
+      "cloze_target": "connived",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6649,
+      "sense_id": 856,
+      "text": "Historians believe the king's brother connived with foreign envoys to seize the throne.",
+      "cloze_target": "connived",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6650,
+      "sense_id": 856,
+      "text": "She suspected her siblings had connived to cut her out of their father's will.",
+      "cloze_target": "connived",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true
+    },
+    {
+      "id": 6651,
+      "sense_id": 856,
+      "text": "Several players connived with gamblers to lose matches on purpose.",
+      "cloze_target": "connived",
       "audio_url": null,
       "source": "claude",
       "is_generated": true
@@ -71185,41 +71052,6 @@
       "source": "claude"
     },
     {
-      "id": 6575,
-      "word_id": 55,
-      "related_lemma": "puzzle",
-      "relation_type": "synonym",
-      "source": "claude"
-    },
-    {
-      "id": 6576,
-      "word_id": 55,
-      "related_lemma": "enigma",
-      "relation_type": "synonym",
-      "source": "wordnet"
-    },
-    {
-      "id": 6577,
-      "word_id": 55,
-      "related_lemma": "riddle",
-      "relation_type": "synonym",
-      "source": "wordnet"
-    },
-    {
-      "id": 6578,
-      "word_id": 55,
-      "related_lemma": "poser",
-      "relation_type": "synonym",
-      "source": "claude"
-    },
-    {
-      "id": 6579,
-      "word_id": 55,
-      "related_lemma": "brain-teaser",
-      "relation_type": "synonym",
-      "source": "wordnet"
-    },
-    {
       "id": 6580,
       "word_id": 157,
       "related_lemma": "unmanageable",
@@ -72232,6 +72064,41 @@
       "word_id": 628,
       "related_lemma": "inconspicuous",
       "relation_type": "antonym",
+      "source": "claude"
+    },
+    {
+      "id": 6802,
+      "word_id": 55,
+      "related_lemma": "puzzle",
+      "relation_type": "synonym",
+      "source": "claude"
+    },
+    {
+      "id": 6803,
+      "word_id": 55,
+      "related_lemma": "enigma",
+      "relation_type": "synonym",
+      "source": "wordnet"
+    },
+    {
+      "id": 6804,
+      "word_id": 55,
+      "related_lemma": "riddle",
+      "relation_type": "synonym",
+      "source": "wordnet"
+    },
+    {
+      "id": 6805,
+      "word_id": 55,
+      "related_lemma": "poser",
+      "relation_type": "synonym",
+      "source": "claude"
+    },
+    {
+      "id": 6806,
+      "word_id": 55,
+      "related_lemma": "quandary",
+      "relation_type": "synonym",
       "source": "claude"
     }
   ],
@@ -77771,86 +77638,6 @@
       "source": "gemini"
     },
     {
-      "id": 2100,
-      "sense_id": 446,
-      "distractor_lemma": "Excessively warm and enthusiastic in greeting others.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "gemini"
-    },
-    {
-      "id": 2101,
-      "sense_id": 446,
-      "distractor_lemma": "Lacking proper manners or social etiquette.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "gemini"
-    },
-    {
-      "id": 2102,
-      "sense_id": 446,
-      "distractor_lemma": "Prone to emotional outbursts in public.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "gemini"
-    },
-    {
-      "id": 2103,
-      "sense_id": 446,
-      "distractor_lemma": "Displaying vibrant and colorful personal style.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "gemini"
-    },
-    {
-      "id": 2104,
-      "sense_id": 446,
-      "distractor_lemma": "Quick to form close personal attachments.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "gemini"
-    },
-    {
-      "id": 2105,
-      "sense_id": 447,
-      "distractor_lemma": "Constantly seeking the center of attention in every room.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "gemini"
-    },
-    {
-      "id": 2106,
-      "sense_id": 447,
-      "distractor_lemma": "Boasting loudly about personal achievements.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "gemini"
-    },
-    {
-      "id": 2107,
-      "sense_id": 447,
-      "distractor_lemma": "Wearing flashy clothes to attract the gaze of passersby.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "gemini"
-    },
-    {
-      "id": 2108,
-      "sense_id": 447,
-      "distractor_lemma": "Demanding immediate praise for minor tasks.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "gemini"
-    },
-    {
-      "id": 2109,
-      "sense_id": 447,
-      "distractor_lemma": "Eager to lead every public demonstration.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "gemini"
-    },
-    {
       "id": 2216,
       "sense_id": 471,
       "distractor_lemma": "Lacking proper manners or social etiquette.",
@@ -77878,46 +77665,6 @@
       "id": 2219,
       "sense_id": 471,
       "distractor_lemma": "Possessing a bright and cheerful disposition.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "gemini"
-    },
-    {
-      "id": 2263,
-      "sense_id": 481,
-      "distractor_lemma": "Inspiring intense fear and dread in onlookers.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "gemini"
-    },
-    {
-      "id": 2264,
-      "sense_id": 481,
-      "distractor_lemma": "Marked by petty selfishness and greed.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "gemini"
-    },
-    {
-      "id": 2265,
-      "sense_id": 481,
-      "distractor_lemma": "Relating to underground subterranean structures.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "gemini"
-    },
-    {
-      "id": 2266,
-      "sense_id": 481,
-      "distractor_lemma": "Describing a sound that is barely audible.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "gemini"
-    },
-    {
-      "id": 2267,
-      "sense_id": 481,
-      "distractor_lemma": "Pertaining to common everyday tasks.",
       "kind": "mc",
       "difficulty": 1,
       "source": "gemini"
@@ -82045,46 +81792,6 @@
       "lookalike": "commodious"
     },
     {
-      "id": 5116,
-      "sense_id": 856,
-      "distractor_lemma": "Hint at an extra shade of meaning beyond the dictionary sense.",
-      "kind": "mc",
-      "difficulty": 5,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "connote"
-    },
-    {
-      "id": 5117,
-      "sense_id": 856,
-      "distractor_lemma": "Open up about private worries to a listener one trusts.",
-      "kind": "mc",
-      "difficulty": 5,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "confide"
-    },
-    {
-      "id": 5118,
-      "sense_id": 856,
-      "distractor_lemma": "Send goods to an agent who will store them or sell them.",
-      "kind": "mc",
-      "difficulty": 5,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "consign"
-    },
-    {
-      "id": 5119,
-      "sense_id": 856,
-      "distractor_lemma": "Shake with sudden jerks that cannot be controlled.",
-      "kind": "mc",
-      "difficulty": 5,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "convulse"
-    },
-    {
       "id": 5120,
       "sense_id": 858,
       "distractor_lemma": "Done at once, skipping the usual formal steps.",
@@ -84963,56 +84670,6 @@
       "source": "claude",
       "revision": 3,
       "lookalike": "uptake"
-    },
-    {
-      "id": 5408,
-      "sense_id": 1184,
-      "distractor_lemma": "Beat a rival or top one's own earlier best.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "surpass"
-    },
-    {
-      "id": 5409,
-      "sense_id": 1184,
-      "distractor_lemma": "Get the better of a problem or hurdle that stands in the way.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "surmount"
-    },
-    {
-      "id": 5410,
-      "sense_id": 1184,
-      "distractor_lemma": "Walk with visitors and show them into a room or to their seats.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "usher"
-    },
-    {
-      "id": 5411,
-      "sense_id": 1184,
-      "distractor_lemma": "Interfere with a meeting, service or routine so badly that it stalls.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "disrupt"
-    },
-    {
-      "id": 5412,
-      "sense_id": 1184,
-      "distractor_lemma": "Treat a hunch as likely on the strength of a few hints.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "surmise"
     },
     {
       "id": 5413,
@@ -88255,46 +87912,6 @@
       "lookalike": "chronicle"
     },
     {
-      "id": 5737,
-      "sense_id": 48,
-      "distractor_lemma": "Talk someone out of a plan or course of action.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "dissuade"
-    },
-    {
-      "id": 5738,
-      "sense_id": 48,
-      "distractor_lemma": "Rush at an enemy and strike at them again and again.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "assail"
-    },
-    {
-      "id": 5739,
-      "sense_id": 48,
-      "distractor_lemma": "Size up a person, plan or problem and reach a verdict on its merits.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "assess"
-    },
-    {
-      "id": 5740,
-      "sense_id": 48,
-      "distractor_lemma": "Treat something as a fact before anyone has shown it to be one.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "assume"
-    },
-    {
       "id": 5741,
       "sense_id": 51,
       "distractor_lemma": "Possible to hear, even if only faintly.",
@@ -88783,46 +88400,6 @@
       "source": "claude",
       "revision": 3,
       "lookalike": "sanctimony"
-    },
-    {
-      "id": 5790,
-      "sense_id": 445,
-      "distractor_lemma": "Feeling remorse for a misdeed and wanting to make amends.",
-      "kind": "mc",
-      "difficulty": 2,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "repentant"
-    },
-    {
-      "id": 5791,
-      "sense_id": 445,
-      "distractor_lemma": "Tough enough to come through hardship and return to normal.",
-      "kind": "mc",
-      "difficulty": 2,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "resilient"
-    },
-    {
-      "id": 5792,
-      "sense_id": 445,
-      "distractor_lemma": "Full of awe and humility before something held sacred.",
-      "kind": "mc",
-      "difficulty": 2,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "reverent"
-    },
-    {
-      "id": 5793,
-      "sense_id": 445,
-      "distractor_lemma": "Openly defiant of those in charge and hard to bring under control.",
-      "kind": "mc",
-      "difficulty": 2,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "recalcitrant"
     },
     {
       "id": 5794,
@@ -90403,46 +89980,6 @@
       "source": "claude",
       "revision": 3,
       "lookalike": "indifferent"
-    },
-    {
-      "id": 5952,
-      "sense_id": 136,
-      "distractor_lemma": "A small, catchy tune with homespun words, easy to pick up by ear.",
-      "kind": "mc",
-      "difficulty": 4,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "ditty"
-    },
-    {
-      "id": 5953,
-      "sense_id": 136,
-      "distractor_lemma": "An ecstatic choral chant first performed at ancient Greek wine festivals.",
-      "kind": "mc",
-      "difficulty": 4,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "dithyramb"
-    },
-    {
-      "id": 5954,
-      "sense_id": 136,
-      "distractor_lemma": "A high harmony part that a few voices add over everyone else's melody.",
-      "kind": "mc",
-      "difficulty": 4,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "descant"
-    },
-    {
-      "id": 5955,
-      "sense_id": 136,
-      "distractor_lemma": "A short burst of praise to God that a congregation sings together.",
-      "kind": "mc",
-      "difficulty": 4,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "doxology"
     },
     {
       "id": 5956,
@@ -93143,46 +92680,6 @@
       "source": "claude",
       "revision": 3,
       "lookalike": "concrete"
-    },
-    {
-      "id": 6226,
-      "sense_id": 100,
-      "distractor_lemma": "A mineral that ranks just below diamond on the hardness scale and gives us rubies and sapphires.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "corundum"
-    },
-    {
-      "id": 6227,
-      "sense_id": 100,
-      "distractor_lemma": "A team made of separate organizations that agree to fund and run an undertaking together.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "consortium"
-    },
-    {
-      "id": 6228,
-      "sense_id": 100,
-      "distractor_lemma": "A sliding scale running from one extreme to its opposite through endless in-between steps.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "continuum"
-    },
-    {
-      "id": 6229,
-      "sense_id": 100,
-      "distractor_lemma": "A hunch put forward as possibly true before anyone has the facts to check it.",
-      "kind": "mc",
-      "difficulty": 3,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "conjecture"
     },
     {
       "id": 6230,
@@ -96043,56 +95540,6 @@
       "source": "claude",
       "revision": 3,
       "lookalike": "mortified"
-    },
-    {
-      "id": 6516,
-      "sense_id": 314,
-      "distractor_lemma": "Gracious and assured in company, never awkward or crude.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "urbane"
-    },
-    {
-      "id": 6517,
-      "sense_id": 314,
-      "distractor_lemma": "Worth raising because it speaks directly to the issue at stake.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "germane"
-    },
-    {
-      "id": 6518,
-      "sense_id": 314,
-      "distractor_lemma": "Guided by compassion in dealing with those who cannot defend themselves.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "humane"
-    },
-    {
-      "id": 6519,
-      "sense_id": 314,
-      "distractor_lemma": "Said or done without a shred of thought behind it.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "inane"
-    },
-    {
-      "id": 6520,
-      "sense_id": 314,
-      "distractor_lemma": "Dishonest by habit, with stories that seldom match the facts.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "mendacious"
     },
     {
       "id": 6521,
@@ -99115,46 +98562,6 @@
       "lookalike": "stipulate"
     },
     {
-      "id": 6823,
-      "sense_id": 480,
-      "distractor_lemma": "Acting on a person from beneath the level of what they consciously notice.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "subliminal"
-    },
-    {
-      "id": 6824,
-      "sense_id": 480,
-      "distractor_lemma": "Finely shaded and understated, easy to overlook at a glance.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "subtle"
-    },
-    {
-      "id": 6825,
-      "sense_id": 480,
-      "distractor_lemma": "Free of stiffness in the joints and muscles.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "supple"
-    },
-    {
-      "id": 6826,
-      "sense_id": 480,
-      "distractor_lemma": "Meek toward those in power and slow to object to their commands.",
-      "kind": "mc",
-      "difficulty": 1,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "submissive"
-    },
-    {
       "id": 6827,
       "sense_id": 483,
       "distractor_lemma": "Use one item where another was meant to go.",
@@ -99723,46 +99130,6 @@
       "source": "claude",
       "revision": 3,
       "lookalike": "reflect"
-    },
-    {
-      "id": 6884,
-      "sense_id": 434,
-      "distractor_lemma": "Oversee an activity through rules that keep it within limits.",
-      "kind": "mc",
-      "difficulty": 4,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "regulate"
-    },
-    {
-      "id": 6885,
-      "sense_id": 434,
-      "distractor_lemma": "Hold a table's attention with one lively tale after another.",
-      "kind": "mc",
-      "difficulty": 4,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "regale"
-    },
-    {
-      "id": 6886,
-      "sense_id": 434,
-      "distractor_lemma": "Ease up on a hard stance and let the other side have its way.",
-      "kind": "mc",
-      "difficulty": 4,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "relent"
-    },
-    {
-      "id": 6887,
-      "sense_id": 434,
-      "distractor_lemma": "Turn a proposal into law by formal vote.",
-      "kind": "mc",
-      "difficulty": 4,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "legislate"
     },
     {
       "id": 6888,
@@ -103775,46 +103142,6 @@
       "lookalike": "temptation"
     },
     {
-      "id": 7289,
-      "sense_id": 749,
-      "distractor_lemma": "Hurt someone's body, leaving them cut, bruised or broken.",
-      "kind": "mc",
-      "difficulty": 5,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "injure"
-    },
-    {
-      "id": 7290,
-      "sense_id": 749,
-      "distractor_lemma": "Take out a policy so that a company will pay for a future loss.",
-      "kind": "mc",
-      "difficulty": 5,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "insure"
-    },
-    {
-      "id": 7291,
-      "sense_id": 749,
-      "distractor_lemma": "Wall someone in or lock them away from the world.",
-      "kind": "mc",
-      "difficulty": 5,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "immure"
-    },
-    {
-      "id": 7292,
-      "sense_id": 749,
-      "distractor_lemma": "Plant a feeling or outlook in someone so deeply that it runs through all they do.",
-      "kind": "mc",
-      "difficulty": 5,
-      "source": "claude",
-      "revision": 3,
-      "lookalike": "imbue"
-    },
-    {
       "id": 7293,
       "sense_id": 750,
       "distractor_lemma": "A spoken request for divine help or blessing.",
@@ -105223,6 +104550,426 @@
       "source": "claude",
       "revision": 3,
       "lookalike": "palatial"
+    },
+    {
+      "id": 7434,
+      "sense_id": 48,
+      "distractor_lemma": "Argue someone into dropping a step they had planned to take.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "dissuade"
+    },
+    {
+      "id": 7435,
+      "sense_id": 48,
+      "distractor_lemma": "Rush at an enemy and strike at them again and again.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "assail"
+    },
+    {
+      "id": 7436,
+      "sense_id": 48,
+      "distractor_lemma": "Size up a person, plan or problem and reach a verdict on its merits.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "assess"
+    },
+    {
+      "id": 7437,
+      "sense_id": 48,
+      "distractor_lemma": "Treat something as a fact before anyone has shown it to be one.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "assume"
+    },
+    {
+      "id": 7438,
+      "sense_id": 1184,
+      "distractor_lemma": "Leave a rival or an old record behind by doing better.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "surpass"
+    },
+    {
+      "id": 7439,
+      "sense_id": 1184,
+      "distractor_lemma": "Win through a difficulty and put it behind one.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "surmount"
+    },
+    {
+      "id": 7440,
+      "sense_id": 1184,
+      "distractor_lemma": "Lead guests through a door and point them to their places.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "usher"
+    },
+    {
+      "id": 7441,
+      "sense_id": 1184,
+      "distractor_lemma": "Break in on something that is running smoothly and knock it off course.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "disrupt"
+    },
+    {
+      "id": 7442,
+      "sense_id": 1184,
+      "distractor_lemma": "Guess at the truth with little to go on.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "surmise"
+    },
+    {
+      "id": 7443,
+      "sense_id": 445,
+      "distractor_lemma": "Feeling remorse for a misdeed and wanting to make amends.",
+      "kind": "mc",
+      "difficulty": 2,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "repentant"
+    },
+    {
+      "id": 7444,
+      "sense_id": 445,
+      "distractor_lemma": "Able to take a hard knock and soon be back on one's feet.",
+      "kind": "mc",
+      "difficulty": 2,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "resilient"
+    },
+    {
+      "id": 7445,
+      "sense_id": 445,
+      "distractor_lemma": "Full of awe and humility before something held sacred.",
+      "kind": "mc",
+      "difficulty": 2,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "reverent"
+    },
+    {
+      "id": 7446,
+      "sense_id": 445,
+      "distractor_lemma": "Quick to absorb what it is taught and slow to forget it.",
+      "kind": "mc",
+      "difficulty": 2,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "retentive"
+    },
+    {
+      "id": 7447,
+      "sense_id": 100,
+      "distractor_lemma": "An awkward hitch or spat that strikes at just the wrong moment.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "contretemps"
+    },
+    {
+      "id": 7448,
+      "sense_id": 100,
+      "distractor_lemma": "A team made of separate organizations that agree to fund and run an undertaking together.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "consortium"
+    },
+    {
+      "id": 7449,
+      "sense_id": 100,
+      "distractor_lemma": "A sliding scale running from one extreme to its opposite through endless in-between steps.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "continuum"
+    },
+    {
+      "id": 7450,
+      "sense_id": 100,
+      "distractor_lemma": "A hunch put forward as possibly true before anyone has the facts to check it.",
+      "kind": "mc",
+      "difficulty": 3,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "conjecture"
+    },
+    {
+      "id": 7451,
+      "sense_id": 136,
+      "distractor_lemma": "A short, light song of the kind people hum without thinking.",
+      "kind": "mc",
+      "difficulty": 4,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "ditty"
+    },
+    {
+      "id": 7452,
+      "sense_id": 136,
+      "distractor_lemma": "A rowdy festival song for the Greek god of wine, sung by a large chorus.",
+      "kind": "mc",
+      "difficulty": 4,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "dithyramb"
+    },
+    {
+      "id": 7453,
+      "sense_id": 136,
+      "distractor_lemma": "A high harmony part that a few voices add over everyone else's melody.",
+      "kind": "mc",
+      "difficulty": 4,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "descant"
+    },
+    {
+      "id": 7454,
+      "sense_id": 136,
+      "distractor_lemma": "A short burst of praise to God that a congregation sings together.",
+      "kind": "mc",
+      "difficulty": 4,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "doxology"
+    },
+    {
+      "id": 7455,
+      "sense_id": 314,
+      "distractor_lemma": "Gracious and assured in company, never awkward or crude.",
+      "kind": "mc",
+      "difficulty": 1,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "urbane"
+    },
+    {
+      "id": 7456,
+      "sense_id": 314,
+      "distractor_lemma": "Free-handed with gifts and money to an unusual degree.",
+      "kind": "mc",
+      "difficulty": 1,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "munificent"
+    },
+    {
+      "id": 7457,
+      "sense_id": 314,
+      "distractor_lemma": "Ordered by those in charge, so that skipping it is not allowed.",
+      "kind": "mc",
+      "difficulty": 1,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "mandatory"
+    },
+    {
+      "id": 7458,
+      "sense_id": 314,
+      "distractor_lemma": "Getting by through begging, sometimes under a vow of poverty.",
+      "kind": "mc",
+      "difficulty": 1,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "mendicant"
+    },
+    {
+      "id": 7459,
+      "sense_id": 314,
+      "distractor_lemma": "Dishonest by habit, with stories that seldom match the facts.",
+      "kind": "mc",
+      "difficulty": 1,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "mendacious"
+    },
+    {
+      "id": 7460,
+      "sense_id": 480,
+      "distractor_lemma": "Planted in the mind without the person ever spotting it.",
+      "kind": "mc",
+      "difficulty": 1,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "subliminal"
+    },
+    {
+      "id": 7461,
+      "sense_id": 480,
+      "distractor_lemma": "Light of touch and finely shaded, never heavy-handed.",
+      "kind": "mc",
+      "difficulty": 1,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "subtle"
+    },
+    {
+      "id": 7462,
+      "sense_id": 480,
+      "distractor_lemma": "Free of stiffness in the joints and muscles.",
+      "kind": "mc",
+      "difficulty": 1,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "supple"
+    },
+    {
+      "id": 7463,
+      "sense_id": 480,
+      "distractor_lemma": "Meek toward those in power and slow to object to their commands.",
+      "kind": "mc",
+      "difficulty": 1,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "submissive"
+    },
+    {
+      "id": 7464,
+      "sense_id": 749,
+      "distractor_lemma": "Hurt someone's body, leaving them cut, bruised or broken.",
+      "kind": "mc",
+      "difficulty": 5,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "injure"
+    },
+    {
+      "id": 7465,
+      "sense_id": 749,
+      "distractor_lemma": "Buy cover against a possible loss from a company that bears the risk.",
+      "kind": "mc",
+      "difficulty": 5,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "insure"
+    },
+    {
+      "id": 7466,
+      "sense_id": 749,
+      "distractor_lemma": "Wall someone in or lock them away from the world.",
+      "kind": "mc",
+      "difficulty": 5,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "immure"
+    },
+    {
+      "id": 7467,
+      "sense_id": 749,
+      "distractor_lemma": "Lend a person or a work a strong flavor of some ideal or passion.",
+      "kind": "mc",
+      "difficulty": 5,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "imbue"
+    },
+    {
+      "id": 7468,
+      "sense_id": 856,
+      "distractor_lemma": "Hint at an extra shade of meaning beyond the dictionary sense.",
+      "kind": "mc",
+      "difficulty": 5,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "connote"
+    },
+    {
+      "id": 7469,
+      "sense_id": 856,
+      "distractor_lemma": "Open up about private worries to a listener one trusts.",
+      "kind": "mc",
+      "difficulty": 5,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "confide"
+    },
+    {
+      "id": 7470,
+      "sense_id": 856,
+      "distractor_lemma": "Ship merchandise to a dealer, who pays the owner once it sells.",
+      "kind": "mc",
+      "difficulty": 5,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "consign"
+    },
+    {
+      "id": 7471,
+      "sense_id": 856,
+      "distractor_lemma": "Twitch and heave all over in a fit, as during a seizure.",
+      "kind": "mc",
+      "difficulty": 5,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "convulse"
+    },
+    {
+      "id": 7472,
+      "sense_id": 434,
+      "distractor_lemma": "Set and enforce rules for how a trade or activity may be carried on.",
+      "kind": "mc",
+      "difficulty": 4,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "regulate"
+    },
+    {
+      "id": 7473,
+      "sense_id": 434,
+      "distractor_lemma": "Hold a table's attention with one lively tale after another.",
+      "kind": "mc",
+      "difficulty": 4,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "regale"
+    },
+    {
+      "id": 7474,
+      "sense_id": 434,
+      "distractor_lemma": "Ease up on a hard stance and let the other side have its way.",
+      "kind": "mc",
+      "difficulty": 4,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "relent"
+    },
+    {
+      "id": 7475,
+      "sense_id": 434,
+      "distractor_lemma": "Turn a proposal into law by formal vote.",
+      "kind": "mc",
+      "difficulty": 4,
+      "source": "claude",
+      "revision": 3,
+      "lookalike": "legislate"
     }
   ],
   "audio_objects": [
@@ -109308,34 +109055,6 @@
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
-      "path": "sentences/2851.mp3",
-      "bytes": 27794,
-      "key": "87d82184c132bd1e",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2852.mp3",
-      "bytes": 25600,
-      "key": "af293dfeadfcf24a",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2853.mp3",
-      "bytes": 25182,
-      "key": "522ab023d1e077a7",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2854.mp3",
-      "bytes": 21525,
-      "key": "266fff392c6cb55a",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
       "path": "sentences/2855.mp3",
       "bytes": 23719,
       "key": "7614063bbbb8e81d",
@@ -109878,34 +109597,6 @@
       "path": "sentences/5137.mp3",
       "bytes": 32705,
       "key": "52566a89c7c2076a",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/3002.mp3",
-      "bytes": 24137,
-      "key": "cdb47124cd1680c0",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/3003.mp3",
-      "bytes": 23197,
-      "key": "d08516a84366dd2c",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/3004.mp3",
-      "bytes": 19435,
-      "key": "3bb4529d1eb923e1",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/3005.mp3",
-      "bytes": 23510,
-      "key": "01c92cdad8f77a1e",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -110750,90 +110441,6 @@
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
-      "path": "sentences/2058.mp3",
-      "bytes": 28839,
-      "key": "992bb194a191fd7f",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2059.mp3",
-      "bytes": 25496,
-      "key": "e29b17b94ba1be89",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2060.mp3",
-      "bytes": 22256,
-      "key": "00b9f484303d402b",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2061.mp3",
-      "bytes": 24555,
-      "key": "982081a12408c340",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2062.mp3",
-      "bytes": 26436,
-      "key": "f624f197a5f6064c",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2063.mp3",
-      "bytes": 23824,
-      "key": "c47a7120aea5eab4",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2064.mp3",
-      "bytes": 21734,
-      "key": "7af465f7b0412c19",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2065.mp3",
-      "bytes": 21734,
-      "key": "528a23538f96d5c2",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2066.mp3",
-      "bytes": 26122,
-      "key": "21f0feb0684ebbcf",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2067.mp3",
-      "bytes": 20793,
-      "key": "962fc442e95515a7",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2068.mp3",
-      "bytes": 21316,
-      "key": "b08543542a020a4e",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2069.mp3",
-      "bytes": 21211,
-      "key": "47ac3f54ff1072c9",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
       "path": "sentences/3447.mp3",
       "bytes": 18913,
       "key": "8d0055b886b891d8",
@@ -110921,34 +110528,6 @@
       "path": "sentences/2161.mp3",
       "bytes": 23510,
       "key": "8a098de59e2f664e",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2198.mp3",
-      "bytes": 23197,
-      "key": "691b82b4390a0076",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2199.mp3",
-      "bytes": 16927,
-      "key": "2ef229c913d7e0e4",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2200.mp3",
-      "bytes": 20271,
-      "key": "8ec31515990fa353",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/2201.mp3",
-      "bytes": 18495,
-      "key": "dfb059abe37d394c",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -111894,34 +111473,6 @@
       "path": "sentences/4527.mp3",
       "bytes": 25913,
       "key": "ede6cea19e432014",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/4528.mp3",
-      "bytes": 22570,
-      "key": "0840e3c045bc2b63",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/4529.mp3",
-      "bytes": 23719,
-      "key": "be511ddd833d79ab",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/4530.mp3",
-      "bytes": 18599,
-      "key": "38e86e8f1fd19fa6",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/4531.mp3",
-      "bytes": 18495,
-      "key": "ac45f05f06be4cd2",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -116434,34 +115985,6 @@
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
-      "path": "sentences/4858.mp3",
-      "bytes": 23092,
-      "key": "3a5ec77085a07d07",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/4859.mp3",
-      "bytes": 19226,
-      "key": "7f085063807b39ab",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/4860.mp3",
-      "bytes": 26331,
-      "key": "3266eb527910357d",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/4861.mp3",
-      "bytes": 19122,
-      "key": "54f58f24f2cfe592",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
       "path": "sentences/4862.mp3",
       "bytes": 23824,
       "key": "38cae0d2dd9dd321",
@@ -117904,34 +117427,6 @@
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
-      "path": "sentences/5470.mp3",
-      "bytes": 29780,
-      "key": "2746044761fb6878",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/5471.mp3",
-      "bytes": 28212,
-      "key": "5ff6729e276c3ab0",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/5472.mp3",
-      "bytes": 28108,
-      "key": "4df2be09baf88382",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/5473.mp3",
-      "bytes": 32496,
-      "key": "6ecd6f678c78c38d",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
       "path": "sentences/5474.mp3",
       "bytes": 26749,
       "key": "74727bc7b414f6ae",
@@ -118355,34 +117850,6 @@
       "path": "sentences/5232.mp3",
       "bytes": 22465,
       "key": "a66fc99758ab86c9",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/5233.mp3",
-      "bytes": 24346,
-      "key": "ddca62425bbbdc07",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/5234.mp3",
-      "bytes": 26122,
-      "key": "445ce3971568d3af",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/5235.mp3",
-      "bytes": 24242,
-      "key": "51abb862491aae37",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/5236.mp3",
-      "bytes": 28421,
-      "key": "a972d2c955f061f1",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -120564,34 +120031,6 @@
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
-      "path": "sentences/5721.mp3",
-      "bytes": 36153,
-      "key": "79c443a9c38ada2e",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/5722.mp3",
-      "bytes": 20689,
-      "key": "45dae8c48cfd9bde",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/5723.mp3",
-      "bytes": 33541,
-      "key": "484d6fdd2278acee",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/5724.mp3",
-      "bytes": 25809,
-      "key": "b1e28a5bf4a7ff36",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
       "path": "sentences/5725.mp3",
       "bytes": 28212,
       "key": "63c4ff3a15ad4bc4",
@@ -122569,34 +122008,6 @@
       "path": "sentences/6009.mp3",
       "bytes": 25287,
       "key": "fb3fd994dbada6b5",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/6010.mp3",
-      "bytes": 26436,
-      "key": "c1ddfa97560a04ba",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/6011.mp3",
-      "bytes": 30824,
-      "key": "d1dc59d46bedc8f8",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/6012.mp3",
-      "bytes": 29153,
-      "key": "4d3cb2f0cebdef05",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "sentences/6013.mp3",
-      "bytes": 32392,
-      "key": "5ee63e6209530899",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -126283,20 +125694,6 @@
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
-      "path": "definitions/579.mp3",
-      "bytes": 16614,
-      "key": "bac096eb773223aa",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "definitions/580.mp3",
-      "bytes": 11598,
-      "key": "50389c8badc569a2",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
       "path": "definitions/51.mp3",
       "bytes": 12852,
       "key": "79c5d79f6349f612",
@@ -126620,8 +126017,8 @@
     },
     {
       "path": "definitions/100.mp3",
-      "bytes": 15464,
-      "key": "7eeb203947d08c2e",
+      "bytes": 15256,
+      "key": "ef830d67f994ba58",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -127147,13 +126544,6 @@
       "path": "definitions/202.mp3",
       "bytes": 13897,
       "key": "68777315de7bb2d0",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "definitions/598.mp3",
-      "bytes": 9613,
-      "key": "b61c1910c3878aec",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -128418,20 +127808,6 @@
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
-      "path": "definitions/1325.mp3",
-      "bytes": 16509,
-      "key": "2fd991b94b1c0a45",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "definitions/1326.mp3",
-      "bytes": 9509,
-      "key": "17624a4b8b3f58df",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
       "path": "definitions/437.mp3",
       "bytes": 18286,
       "key": "f01449ef7baaa7d6",
@@ -128470,20 +127846,6 @@
       "path": "definitions/445.mp3",
       "bytes": 14942,
       "key": "232e376024af833e",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "definitions/446.mp3",
-      "bytes": 14733,
-      "key": "8740b2bdfbddeb98",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "definitions/447.mp3",
-      "bytes": 13688,
-      "key": "e8f1e635d46768f1",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -128629,15 +127991,8 @@
     },
     {
       "path": "definitions/480.mp3",
-      "bytes": 19644,
-      "key": "f9f33b9000d98bfd",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "definitions/481.mp3",
-      "bytes": 12643,
-      "key": "6d75f44fbec09469",
+      "bytes": 13897,
+      "key": "4ba64b0b7d933290",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -131858,13 +131213,6 @@
       "path": "definitions/1184.mp3",
       "bytes": 15987,
       "key": "ac8d5fbf6b0be22e",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
-      "path": "definitions/1205.mp3",
-      "bytes": 12330,
-      "key": "d59e006f30774459",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     },
@@ -137122,6 +136470,307 @@
       "path": "hooks/628.mp3",
       "bytes": 30407,
       "key": "7e4e258dfe6068a3",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6616.mp3",
+      "bytes": 27794,
+      "key": "87d82184c132bd1e",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6617.mp3",
+      "bytes": 25600,
+      "key": "af293dfeadfcf24a",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6618.mp3",
+      "bytes": 30198,
+      "key": "ce678e3346fe0385",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6619.mp3",
+      "bytes": 24973,
+      "key": "418a6a42ff11f43b",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6632.mp3",
+      "bytes": 30720,
+      "key": "38e65122bdf065f5",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6633.mp3",
+      "bytes": 28212,
+      "key": "5ff6729e276c3ab0",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6634.mp3",
+      "bytes": 28108,
+      "key": "4df2be09baf88382",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6635.mp3",
+      "bytes": 32496,
+      "key": "6ecd6f678c78c38d",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6636.mp3",
+      "bytes": 24346,
+      "key": "ddca62425bbbdc07",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6637.mp3",
+      "bytes": 26122,
+      "key": "445ce3971568d3af",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6638.mp3",
+      "bytes": 26958,
+      "key": "91d66c1c15ef4342",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6639.mp3",
+      "bytes": 28421,
+      "key": "a972d2c955f061f1",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6624.mp3",
+      "bytes": 35213,
+      "key": "81bcf262cd1da4af",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6625.mp3",
+      "bytes": 33646,
+      "key": "7381d6a0b555cb34",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6626.mp3",
+      "bytes": 31974,
+      "key": "ca7eecc50267ecc7",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6627.mp3",
+      "bytes": 24242,
+      "key": "d14aded8652cea12",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6640.mp3",
+      "bytes": 36153,
+      "key": "79c443a9c38ada2e",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6641.mp3",
+      "bytes": 30511,
+      "key": "537d45e220133fe5",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6642.mp3",
+      "bytes": 32287,
+      "key": "696f0ccf2d860307",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6643.mp3",
+      "bytes": 33332,
+      "key": "a7d2db048bb9d8f9",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6628.mp3",
+      "bytes": 26749,
+      "key": "c5d1f09944bc514b",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6629.mp3",
+      "bytes": 35109,
+      "key": "78b03061da86f54d",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6630.mp3",
+      "bytes": 32914,
+      "key": "473a3386ca56998d",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6631.mp3",
+      "bytes": 29153,
+      "key": "5693948f8c13f166",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6644.mp3",
+      "bytes": 26436,
+      "key": "c1ddfa97560a04ba",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6645.mp3",
+      "bytes": 30824,
+      "key": "d1dc59d46bedc8f8",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6646.mp3",
+      "bytes": 30198,
+      "key": "f22df1cd2d152b9f",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6647.mp3",
+      "bytes": 32392,
+      "key": "5ee63e6209530899",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6648.mp3",
+      "bytes": 23301,
+      "key": "b7dd2d343da8fcf3",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6649.mp3",
+      "bytes": 23719,
+      "key": "be511ddd833d79ab",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6650.mp3",
+      "bytes": 18599,
+      "key": "38e86e8f1fd19fa6",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6651.mp3",
+      "bytes": 18495,
+      "key": "ac45f05f06be4cd2",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6620.mp3",
+      "bytes": 29571,
+      "key": "c40244e209216861",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6621.mp3",
+      "bytes": 19226,
+      "key": "7f085063807b39ab",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6622.mp3",
+      "bytes": 28421,
+      "key": "d984c74b5a47b111",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/6623.mp3",
+      "bytes": 27899,
+      "key": "ee07e4e641b0fc5c",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "definitions/1404.mp3",
+      "bytes": 15673,
+      "key": "6ca704d6ecf7e582",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "definitions/1405.mp3",
+      "bytes": 19017,
+      "key": "9e685000ee0bb121",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "definitions/1406.mp3",
+      "bytes": 21629,
+      "key": "87ea89568c4a2913",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "definitions/1407.mp3",
+      "bytes": 22256,
+      "key": "39059d985ca3aeee",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "definitions/1410.mp3",
+      "bytes": 16509,
+      "key": "96c305fc095e4064",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "definitions/1408.mp3",
+      "bytes": 23301,
+      "key": "499a3e0b4ee68ffa",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "definitions/1409.mp3",
+      "bytes": 20062,
+      "key": "507272e7de558ec3",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     }
@@ -190377,6 +190026,362 @@
         "related": 4
       },
       "checker_notes": "Round 2: all 4 or more. The new palatial option ('Built and fitted out on a royal scale, with sweeping rooms and costly finishes') no longer follows Cambridge's 'large and highly decorated'. Its size-and-splendour pair is the meaning Cambridge, Longman and AHD ('spaciousness or ornateness') all give, so 4. Still noted from round 1: palliative ('Easing a sick person's suffering while doing nothing to cure the disease itself') runs in the order of WordUp's 'eases pain or other severe symptoms without curing the illness itself' (relieving without curing is in all five dictionaries); palatable echoes WordUp's 'easy enough for people to agree to'. All four examples use '[someone's feeling] was palpable'; tangible fits the physical other sense better."
+    },
+    {
+      "id": 1593,
+      "word_id": 24,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses",
+        "definition",
+        "examples",
+        "wrongAnswers"
+      ],
+      "notes": "Before: sense 2 (other sense 'Cause to be more favorably inclined; gain the good will of' is conciliate's/appease's meaning, and appease is in the list), definition 3 (three-item feeling list close to vocabulary.com's list), examples 3 ('Nothing ... could assuage' and 'did little to assuage' follow Longman's and Oxford's examples), wrongAnswers 3 (dissuade's 'plan or course of action' follows AHD and Collins). Dropped the conciliate sense; rewrote the bodily-need sense in my own words (AHD and Collins say 'satisfy ... hunger or thirst'). Cut the definition's list to a pair. Rewrote examples 3 and 4 with new frames. New dissuade option. assail, assess and assume options checked against all seven dictionaries and WordUp; kept. Hook root (Latin suavis) is true.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "checker_notes": "Weakest: definition keeps the shared frame of Oxford, Longman and WordUp (an unpleasant feeling made less painful or severe), with 'unwelcome' for 'unpleasant'; shared by 3+, so 4. assess and assume share only 'ass-' and tempt little. The hook's suavis-sweet-sweeten image is the angle Vocabulary.com uses ('adding a bit of honey'); the etymology is true. Note for later: the other sense (hunger or thirst) sits near satiate's first sense and appease's other sense, both in the word list, if it is ever pulled as a fallback wrong answer."
+    },
+    {
+      "id": 1594,
+      "word_id": 612,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses",
+        "examples",
+        "wrongAnswers"
+      ],
+      "notes": "Before: sense 2 (other sense was supplant's meaning, and supplant is in the list), examples 3 (example 1 blended WordUp's 'usurped the throne while the young king was abroad' and 'general tried to usurp power'; example 3 retold Cambridge's 'Local control is being usurped by central government'), wrongAnswers 3 (surmount followed WordUp's 'overcome a difficulty, problem, or obstacle ... blocking progress'; surmise followed WordUp's 'putting together a few small signs'; disrupt kept Cambridge's three-item list; surpass echoed AHD's 'surpass oneself'). Dropped the other sense and added none: AHD's 'occupy land without right' is close to expropriate (in the list), so no distinct usurp sense is safe. Rewrote examples 1, 3, 4 (Macbeth kept) and all five options; surpass also reworded away from surmise's surpass option.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "checker_notes": "Weakest: 'Install oneself in a post or power' reads awkwardly ('in a power'). Two of four examples are throne seizures (Macbeth, the rebel lord); a third use outside politics or courts would vary them. disrupt shares only '-r(u)p' and usher only 'us-'. Synonyms appropriate and commandeer fit seizing property more than taking an office."
+    },
+    {
+      "id": 1595,
+      "word_id": 116,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses",
+        "examples"
+      ],
+      "notes": "Before: sense 3 (other sense 'Intended to deceive or trick' claims intent and follows WordUp's 'designed or crafted to trick'), examples 3 (an ad/diet claim and a correlation-causation line retold WordUp's vitamin-ad and weight-loss examples; 'fallacious reasoning behind the witness testimony' echoed Cambridge and AHD; weak clues). Dropped the other sense: the first sense already says 'and so likely to mislead', so a separate 'misleading' sense would repeat it, and specious and spurious in the list sit close. Wrote four new examples, each naming the flaw in the reasoning so the blank has a clue. Options checked against the dictionaries; facetious's 'jokes when gravity is called for' frame is shared by Oxford, Cambridge, Collins and WordUp (4).",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "Weakest: definition joins Oxford/Longman's 'based on a false idea' with AHD/Collins 'tending to mislead'; shared by 3+, so 4. plain nearly repeats the definition. fallow describes land, so it is easy to rule out for an argument."
+    },
+    {
+      "id": 1596,
+      "word_id": 257,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses",
+        "examples",
+        "wrongAnswers"
+      ],
+      "notes": "Before: sense 2 (both other senses repeat the first and follow vocabulary.com's 'restrained and formal' and 'doesn't want to draw attention to herself'), examples 3 (the party-corner example showed shyness and echoed vocabulary.com's 'quiet in rowdy groups'; the students example had a weak clue), wrongAnswers 3 (resilient followed WordUp's 'return to a normal'; recalcitrant joined AHD's 'defiant of authority' and Oxford's 'difficult to control'). Dropped both other senses; did not add the disputed 'reluctant' usage. Rewrote examples 2 and 4 to show keeping private matters back. New resilient and recalcitrant options. Round 2: the reviewer failed recalcitrant (Longman's punishment detail, Cambridge's orders). After two rewrites I swapped the look-alike for retentive (shares ret- and the 'hold back' root of retain, so it tempts), described as memory from an angle Oxford, Longman, Cambridge, AHD and Dictionary.com do not use. Rewrote example 1 (new neighbor who talks only about the weather) and made example 3's clue explicit. Checked that retentive fits none of the blanks.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "Round 2. Weakest: retentive's option 'Quick to absorb what it is taught and slow to forget it' uses 'it' with no clear referent (it describes a mind, not a person), so it reads oddly beside the other options. The wording is original; Oxford, Cambridge and Longman all frame it as remembering facts easily. Its memory sense is clear of reticent's meaning. Both new examples give a clear clue (the neighbor who talks only about the weather, the diplomat opening up as the contrast), and no wrong answer fits a blank."
+    },
+    {
+      "id": 1597,
+      "word_id": 55,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses",
+        "definition",
+        "plain",
+        "examples",
+        "wrongAnswers",
+        "synonyms"
+      ],
+      "notes": "Added the riddle sense in my own words ('A joke question whose answer turns on a pun'); Oxford, Cambridge, Longman, AHD, Collins and WordUp list it as current, though Merriam-Webster marks it archaic. Checked that no example, option or the hook clashes with it. Before: definition 4 but the shortest option by several words, corundum option 19 words; lengthened the definition slightly and shortened corundum (ruby and sapphire are a fact every source gives). Examples checked against Oxford, Cambridge and WordUp scenes (childcare, work-family, promotion); none shared. Round 2: corundum (a mineral, wrong kind for an abstract noun, and WordUp-like) swapped for contretemps (con-, abstract noun), written around bad timing, a sense Dictionary.com, AHD and vocabulary.com share. Riddle sense reworded from the solver's angle, away from the 'riddle whose answer involves a pun' frame. Definition and plain softened so they no longer say it cannot be solved. Weak bridge example replaced (library roof). brain-teaser replaced by quandary in synonyms.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "checker_notes": "Round 2. Weakest: contretemps 'An awkward hitch or spat that strikes at just the wrong moment' joins the mishap and the argument senses with 'inopportune' timing, which Oxford, Cambridge, AHD and Dictionary.com share, so 4. A 'hitch' is a kind of problem, so it sits a little near 'problem' in the definition, but it is a mishap rather than something hard to solve, and it fits no blank ('stumped', 'crack', 'explain' need a puzzle). The new riddle sense is in its own words and distinct from the first sense. quandary fits the dilemma-type examples. Definition: 'puzzle or problem ... struggle to work it out' is the plain meaning that several dictionaries share."
+    },
+    {
+      "id": 1598,
+      "word_id": 76,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses",
+        "definition",
+        "examples",
+        "wrongAnswers"
+      ],
+      "notes": "Added the extended sense ('Any music or noise so drawn-out and gloomy that it sounds fit for a funeral'); Oxford, Longman and Dictionary.com give it separately. Kept it to music and sound, not poems, because elegy (a mournful poem) is in the list. Example 3 (a band single that sounds like a dirge) used that extended sense under the first, so I replaced it with a keening scene. Before: wrongAnswers 3 (ditty's 'tune with homespun words' was WordUp's 'tune with simple words' with one word changed; dithyramb's 'choral chant' followed Dictionary.com's 'choral song or chant'). New ditty and dithyramb options. Examples avoid WordUp's coffin-carrying and lone-piper scenes. Round 2: other sense rewritten away from Oxford's 'any song or piece of music that is too slow and sad' frame (now about music that plods and dampens a mood). Definition now says 'sung by mourners or played by musicians', which matches the band example and the plain definition, and drops the stilted 'give voice'.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "Round 2. Weakest: the definition's 'A lament for the dead' is Dictionary.com's phrase (Random House 'lament for the dead', Collins 'lamentation for the dead'; WordNet 'funeral lament'). It is the plain meaning and short, so 4. It now covers played music, which matches example 1. The new other sense ('plods so mournfully it dampens everyone's mood') is in its own words and is a distinct current meaning (Oxford, Longman). descant and doxology still share only the letter d with dirge (they tempt by being songs)."
+    },
+    {
+      "id": 1599,
+      "word_id": 181,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses",
+        "definition",
+        "examples",
+        "wrongAnswers"
+      ],
+      "notes": "Added the sense 'of this world, not the spiritual one' in my own words; Longman, Dictionary.com, AHD and WordUp give it. temporal, secular and worldly are not in the list. Before: definition 3 ('Part of the routine of daily life, and so dull' kept Cambridge's 'ordinary and therefore not interesting' frame), examples 3 (the 'escape his mundane routine' example was generic, like WordUp's 'tired of his mundane job'). New definition and example 2. Options rechecked against all dictionaries; kept. Round 2: swapped germane, humane and inane (shared only -ane) for munificent, mandatory and mendicant (share mun-/man-/men-), kept urbane and mendacious. Read every sense of each new look-alike in all seven dictionaries and wrote the options from other angles; mendicant's religious-order sense is about begging, not the earthly-vs-spiritual sense. Replaced the rock-star and lighthouse examples (same 'most of X was mundane: A, B, C' frame) with a painter's ideas and a trekker missing small comforts; checked mandatory fits none of the blanks.",
+      "checker_scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "Round 2. munificent, mandatory, mendicant and mendacious now share 'm-n-d' sounds; urbane alone shares only '-ane', which is fine as one of five. mendicant as an adjective is fair: Oxford, AHD and Dictionary.com give the adjective 'living by begging', and the vow-of-poverty detail is shared by Longman, Cambridge, AHD and WordUp. No option fits a blank. Weakest: example 4 ('missing mundane comforts such as her own kettle and a dry pair of socks') uses mundane for ordinary things she values, which strains a definition built on 'of no interest'. Other sense still echoes WordUp/MW 'practical' (shared, 4)."
+    },
+    {
+      "id": 1600,
+      "word_id": 276,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses",
+        "definition",
+        "plain",
+        "examples",
+        "wrongAnswers"
+      ],
+      "notes": "Dropped 'Worthy of adoration or reverence' (a WordNet gloss; no learner's dictionary gives it as a current sense, and it is close to revere). Added the 'utter, extreme' sense ('sublime indifference') in my own words, avoiding Oxford's and Longman's 'not aware' frame and WordUp's list. Before: definition 3 ('Grand or excellent' was vocabulary.com's 'grand, excellent' pair), wrongAnswers 3 (subliminal followed AHD's 'below the threshold of conscious perception'; subtle echoed WordUp's 'easy to overlook'). New definition and subliminal and subtle options; my first subliminal draft nearly repeated seminal's option and was replaced. Round 2: rewrote the 'utter' other sense as 'Boundless, of a state of mind such as self-belief or disdain that knows no limits', with no calm, so it no longer reads as insouciant or sanguine; tied to a state of mind so it stays apart from consummate's and unmitigated's 'total and utter' senses, and avoids WordUp's confidence/ignorance/indifference list. Replaced the goalkeeper example (supple half-fit a full-stretch dive) with a forty-yard volley goal. New subtle option away from AHD's 'So slight as to'. Plain toned down from 'Amazingly good'.",
+      "checker_scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "checker_notes": "Round 2. The other sense 'Boundless, of a state of mind such as self-belief or disdain that knows no limits' is accurate (Oxford, Longman, WordUp: extreme or utter, as in sublime confidence or indifference). It drops the 'not aware' shade but no longer sounds like insouciant or sanguine. It is distinct from consummate's 'Total and utter, often of someone who fits a bad type' and unmitigated's 'Utter and total, with no saving feature', which describe a type or a bad thing rather than a state of mind; close, but a learner could tell them apart. hubris ('arrogant self-confidence ... overstep their limits') is a noun, so grammar rules out a mix-up. The new subtle option is original and fits no blank. The volley example gives a clear clue. Weakest: subliminal's 'without the person ever spotting it' shares WordUp's 'without the person being aware', which every dictionary frames the same way (4)."
+    },
+    {
+      "id": 1601,
+      "word_id": 380,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses",
+        "wrongAnswers"
+      ],
+      "notes": "Added the legal sense ('inure to the benefit of') as 'Come to serve someone's interests, a use found mostly in legal documents', avoiding WordUp's 'benefit ... passes ... as a result of an agreement or law'. accrue is not in the list. Hook ('in ure', in use) fits both senses. Before: wrongAnswers 3 (insure's 'so that a company will pay' followed WordUp's 'so that ... the company gives you'; imbue's 'so deeply' followed WordUp's 'very deeply'). New insure and imbue options. Examples rechecked against WordUp's airport, emergency-room and prison-guard scenes; none shared.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "checker_notes": "Weakest: insure's 'Buy cover against a possible loss from a company that bears the risk' is close to Cambridge ('protect yourself against risk by buying insurance from a company that ...'); Oxford, Longman and WordUp share buy-from-a-company, so 4. imbue's 'a person or a work' follows WordUp's list ('a person, place, or piece of work'). Definition's repeated-exposure, no-longer-affected frame is shared by WordUp, AHD and Cambridge. Hook: the 'in ure' etymology is true, but 'put to use on you' is a stretch."
+    },
+    {
+      "id": 1602,
+      "word_id": 435,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples",
+        "wrongAnswers"
+      ],
+      "notes": "Added 'connive at' as 'Turn a blind eye to wrongdoing, becoming a quiet party to it', avoiding Oxford's 'secretly allow something wrong to happen' and AHD's 'tacit ... consent'. FLAG for the main session: condone (in the list) means 'Look past a wrong in a way that amounts to accepting it', which is close; my wording stresses complicity, but if this sense is ever a fallback option for condone it could read as right. The task asked for the sense, so I added it. Before: examples 3 (two clerks skimming money retold WordUp's 'Hassan and the cashier connived to skim money'), wrongAnswers 3 (convulse's 'Shake with sudden jerks that cannot be controlled' was Cambridge's 'shake violently with sudden uncontrolled movements' reworded; consign's 'store them or sell them' followed WordUp's 'sell, store'). New example 1 (bid rigging), new convulse and consign options. Main session dropped the added \"connive at\" sense: it is close to condone's definition, and every sense of a session word goes into the fallback wrong-answer pool, so it could be shown as a wrong option for condone when it is nearly right.",
+      "checker_scores": {
+        "sense": 4,
+        "definition": 5,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "checker_notes": "Weakest: the 'connive at' sense (to turn a blind eye to a wrong), which Oxford and Longman give first, is missing, yet the hook's 'or shut their eyes to the crime' points to it. Leaving it out is defensible because it sits close to condone, which is in the list. convulse, a bodily fit, is easy to rule out. confide's 'private worries ... one trusts' is the plain meaning several dictionaries share."
+    },
+    {
+      "id": 1603,
+      "word_id": 252,
+      "rubric_version": 1,
+      "reviewed_at": "2026-11-30",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "otherSenses",
+        "wrongAnswers"
+      ],
+      "notes": "Added the sports sense ('Send a club down to a lower league at the end of a bad season'). Dropped 'Hand a matter over to someone else to settle' (rare, and it is delegate's or refer's meaning) and the banishment sense (old, and it is banish's meaning). Before: wrongAnswers 3 (regulate joined Oxford's 'by means of rules' with Dictionary.com's 'within reasonable limits'). New regulate option, kept apart from regale's regulate option. Other options and examples rechecked against Oxford, Cambridge and Longman; kept.",
+      "checker_scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "checker_notes": "Weakest: other sense 'Send a club down to a lower league' shares 'down to a lower division' with Cambridge, Oxford and Longman; shared by 3+, so 4. legislate shares only 'leg' and '-ate' in spelling, from a different root. The hook is true but plain. Leaving out delegate is right, since relegate's own minor sense is to assign a task."
     }
   ]
 }

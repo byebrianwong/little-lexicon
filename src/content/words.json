@@ -2735,7 +2735,7 @@
       "senses": [
         {
           "senseId": 48,
-          "definition": "Ease a painful or unwelcome feeling, such as guilt, fear or grief, so that it troubles someone less.",
+          "definition": "Ease a painful or unwelcome feeling, such as guilt or fear, so that it troubles someone less.",
           "plainLanguageDefinition": "To ease a bad feeling, such as worry or guilt.",
           "senseOrder": 1,
           "register": null,
@@ -2743,33 +2743,33 @@
           "audioUrl": "audio/definitions/48.mp3?v=9bab47843994",
           "examples": [
             {
-              "exampleId": 2851,
+              "exampleId": 6616,
               "text": "The surgeon's calm, step-by-step explanation did much to assuage the parents' fears about the operation.",
-              "audioUrl": "audio/sentences/2851.mp3?v=f29efa02a73e",
+              "audioUrl": "audio/sentences/6616.mp3?v=35dbcfefbace",
               "clozeTarget": "assuage"
             },
             {
-              "exampleId": 2852,
+              "exampleId": 6617,
               "text": "He sent flowers and a long apology, hoping to assuage his guilt over forgetting her birthday.",
-              "audioUrl": "audio/sentences/2852.mp3?v=1374de61eb65",
+              "audioUrl": "audio/sentences/6617.mp3?v=8c341c29abb8",
               "clozeTarget": "assuage"
             },
             {
-              "exampleId": 2853,
-              "text": "Nothing the coach said could assuage the team's disappointment after losing the final in overtime.",
-              "audioUrl": "audio/sentences/2853.mp3?v=eb7ad6623dd9",
+              "exampleId": 6618,
+              "text": "Even a pizza party and a pep talk could not assuage the team's disappointment after losing the final in overtime.",
+              "audioUrl": "audio/sentences/6618.mp3?v=63ca5758dbb1",
               "clozeTarget": "assuage"
             },
             {
-              "exampleId": 2854,
-              "text": "Years went by, but time did little to assuage her grief over the loss of her brother.",
-              "audioUrl": "audio/sentences/2854.mp3?v=0a15f0b94d5e",
+              "exampleId": 6619,
+              "text": "Years went by, but the passing time never managed to assuage her grief over her brother's death.",
+              "audioUrl": "audio/sentences/6619.mp3?v=2f4df4dbb14d",
               "clozeTarget": "assuage"
             }
           ],
           "distractors": [
             {
-              "lemma": "Talk someone out of a plan or course of action.",
+              "lemma": "Argue someone into dropping a step they had planned to take.",
               "kind": "mc",
               "difficulty": 3
             },
@@ -2791,24 +2791,13 @@
           ]
         },
         {
-          "senseId": 579,
-          "definition": "Satisfy a need of the body, such as thirst or hunger.",
-          "plainLanguageDefinition": "To satisfy hunger, thirst or a similar need of the body.",
+          "senseId": 1404,
+          "definition": "Quiet a hunger or thirst by giving the body what it wants.",
+          "plainLanguageDefinition": null,
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": true,
-          "audioUrl": "audio/definitions/579.mp3?v=b5d8c30c4cdf",
-          "examples": [],
-          "distractors": []
-        },
-        {
-          "senseId": 580,
-          "definition": "Cause to be more favorably inclined; gain the good will of.",
-          "plainLanguageDefinition": "To calm someone and win their goodwill.",
-          "senseOrder": 3,
-          "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/580.mp3?v=b231c746beb6",
+          "audioUrl": "audio/definitions/1404.mp3?v=e4703eb375c0",
           "examples": [],
           "distractors": []
         }
@@ -6557,41 +6546,41 @@
       "senses": [
         {
           "senseId": 100,
-          "definition": "A puzzle or problem that resists every attempt to work it out.",
-          "plainLanguageDefinition": "A question that keeps you stuck no matter how you turn it over.",
+          "definition": "A puzzle or problem so tangled that people struggle to work it out.",
+          "plainLanguageDefinition": "A question that keeps you stuck as you turn it over and over.",
           "senseOrder": 1,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/100.mp3?v=c88a5dd4ae2f",
+          "audioUrl": "audio/definitions/100.mp3?v=703512fd75ee",
           "examples": [
             {
-              "exampleId": 5470,
-              "text": "Keeping the old bridge open while building a new one beside it was a conundrum that stumped three engineering firms.",
-              "audioUrl": "audio/sentences/5470.mp3?v=cf7ecb8b3caf",
+              "exampleId": 6632,
+              "text": "How to pay for the new roof without closing the library for a year was a conundrum that stumped the town council for months.",
+              "audioUrl": "audio/sentences/6632.mp3?v=3cad33d73d3e",
               "clozeTarget": "conundrum"
             },
             {
-              "exampleId": 5471,
+              "exampleId": 6633,
               "text": "Nobody on the team could crack the conundrum of why the app ran fine on every phone except the boss's.",
-              "audioUrl": "audio/sentences/5471.mp3?v=aef6950b8b4d",
+              "audioUrl": "audio/sentences/6633.mp3?v=d05860871167",
               "clozeTarget": "conundrum"
             },
             {
-              "exampleId": 5472,
+              "exampleId": 6634,
               "text": "Why the bees abandoned a healthy hive remained a conundrum that nobody in the beekeeping club could explain.",
-              "audioUrl": "audio/sentences/5472.mp3?v=54c0e047b6a4",
+              "audioUrl": "audio/sentences/6634.mp3?v=81fadfefe57e",
               "clozeTarget": "conundrum"
             },
             {
-              "exampleId": 5473,
+              "exampleId": 6635,
               "text": "Fitting six people, two dogs and a piano into a two-bedroom flat posed a conundrum the family argued about for weeks.",
-              "audioUrl": "audio/sentences/5473.mp3?v=1454368d1cd9",
+              "audioUrl": "audio/sentences/6635.mp3?v=f58ea2d0d536",
               "clozeTarget": "conundrum"
             }
           ],
           "distractors": [
             {
-              "lemma": "A mineral that ranks just below diamond on the hardness scale and gives us rubies and sapphires.",
+              "lemma": "An awkward hitch or spat that strikes at just the wrong moment.",
               "kind": "mc",
               "difficulty": 3
             },
@@ -6611,6 +6600,17 @@
               "difficulty": 3
             }
           ]
+        },
+        {
+          "senseId": 1405,
+          "definition": "A playful word puzzle that is solved by spotting a hidden double meaning.",
+          "plainLanguageDefinition": null,
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1405.mp3?v=f29dabc8dd96",
+          "examples": [],
+          "distractors": []
         }
       ],
       "relations": [
@@ -6631,7 +6631,7 @@
           "relationType": "synonym"
         },
         {
-          "relatedLemma": "brain-teaser",
+          "relatedLemma": "quandary",
           "relationType": "synonym"
         }
       ],
@@ -8915,7 +8915,7 @@
       "senses": [
         {
           "senseId": 136,
-          "definition": "A lament in song, by which mourners give voice to their grief for the dead.",
+          "definition": "A lament for the dead, whether sung by mourners or played by musicians.",
           "plainLanguageDefinition": "A sorrowful song that people sing or play to grieve a death.",
           "senseOrder": 1,
           "register": null,
@@ -8923,38 +8923,38 @@
           "audioUrl": "audio/definitions/136.mp3?v=a6f3523ca61c",
           "examples": [
             {
-              "exampleId": 5233,
+              "exampleId": 6636,
               "text": "The village band marched ahead of the hearse, playing a dirge so slow that each step took two beats.",
-              "audioUrl": "audio/sentences/5233.mp3?v=c9457f6d9ecf",
+              "audioUrl": "audio/sentences/6636.mp3?v=7367b59f4eac",
               "clozeTarget": "dirge"
             },
             {
-              "exampleId": 5234,
+              "exampleId": 6637,
               "text": "Sailors sang a dirge on deck as their shipmate's body, sewn into canvas, was lowered into the sea.",
-              "audioUrl": "audio/sentences/5234.mp3?v=7c856cef704f",
+              "audioUrl": "audio/sentences/6637.mp3?v=2954b49dbe49",
               "clozeTarget": "dirge"
             },
             {
-              "exampleId": 5235,
-              "text": "With its slow, gloomy chords, the band's new single sounds more like a dirge than a dance track.",
-              "audioUrl": "audio/sentences/5235.mp3?v=9a6bb0a72760",
+              "exampleId": 6638,
+              "text": "In many Irish villages, women once gathered beside the body of the dead and sang a dirge through the night.",
+              "audioUrl": "audio/sentences/6638.mp3?v=7a7d274d8085",
               "clozeTarget": "dirge"
             },
             {
-              "exampleId": 5236,
+              "exampleId": 6639,
               "text": "Every year on the anniversary of the mine collapse, the town choir sings a dirge for the miners who never came home.",
-              "audioUrl": "audio/sentences/5236.mp3?v=285e0fc1679c",
+              "audioUrl": "audio/sentences/6639.mp3?v=d245c0f73ba0",
               "clozeTarget": "dirge"
             }
           ],
           "distractors": [
             {
-              "lemma": "A small, catchy tune with homespun words, easy to pick up by ear.",
+              "lemma": "A short, light song of the kind people hum without thinking.",
               "kind": "mc",
               "difficulty": 4
             },
             {
-              "lemma": "An ecstatic choral chant first performed at ancient Greek wine festivals.",
+              "lemma": "A rowdy festival song for the Greek god of wine, sung by a large chorus.",
               "kind": "mc",
               "difficulty": 4
             },
@@ -8969,6 +8969,17 @@
               "difficulty": 4
             }
           ]
+        },
+        {
+          "senseId": 1406,
+          "definition": "Music, or a sound like it, that plods so mournfully it dampens everyone's mood.",
+          "plainLanguageDefinition": null,
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1406.mp3?v=a38a361646aa",
+          "examples": [],
+          "distractors": []
         }
       ],
       "relations": [
@@ -13272,27 +13283,27 @@
           "audioUrl": "audio/definitions/202.mp3?v=0ea6a593a7aa",
           "examples": [
             {
-              "exampleId": 3002,
-              "text": "The economic proposal rested on fallacious assumptions about consumer behavior.",
-              "audioUrl": "audio/sentences/3002.mp3?v=409c03a7a4f3",
+              "exampleId": 6624,
+              "text": "His argument that the bridge must be safe because it has never fallen down is fallacious, since plenty of old bridges collapse without warning.",
+              "audioUrl": "audio/sentences/6624.mp3?v=daaf2356aede",
               "clozeTarget": "fallacious"
             },
             {
-              "exampleId": 3003,
-              "text": "The ad's claim that one celebrity's success proves the diet works is plainly fallacious.",
-              "audioUrl": "audio/sentences/3003.mp3?v=6d2f795721e4",
+              "exampleId": 6625,
+              "text": "Calling a policy wrong just because a disliked politician supports it is fallacious: it attacks the person instead of the idea.",
+              "audioUrl": "audio/sentences/6625.mp3?v=cdd37ab7d201",
               "clozeTarget": "fallacious"
             },
             {
-              "exampleId": 3004,
-              "text": "The lawyer exposed the fallacious reasoning behind the witness testimony.",
-              "audioUrl": "audio/sentences/3004.mp3?v=f0e5cc666c07",
+              "exampleId": 6626,
+              "text": "The pamphlet's case against the new highway was fallacious from start to finish, resting on a single anecdote and a misread chart.",
+              "audioUrl": "audio/sentences/6626.mp3?v=24f52f556fb8",
               "clozeTarget": "fallacious"
             },
             {
-              "exampleId": 3005,
-              "text": "It is fallacious to assume that because two events happened together, one must have caused the other.",
-              "audioUrl": "audio/sentences/3005.mp3?v=68b97b463799",
+              "exampleId": 6627,
+              "text": "Her conclusion that the whole class had cheated, drawn from one copied answer, was fallacious.",
+              "audioUrl": "audio/sentences/6627.mp3?v=255b4d8c2519",
               "clozeTarget": "fallacious"
             }
           ],
@@ -13318,17 +13329,6 @@
               "difficulty": 2
             }
           ]
-        },
-        {
-          "senseId": 598,
-          "definition": "Intended to deceive or trick.",
-          "plainLanguageDefinition": null,
-          "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/598.mp3?v=aa03ef2d2b22",
-          "examples": [],
-          "distractors": []
         }
       ],
       "relations": [
@@ -20785,7 +20785,7 @@
       "senses": [
         {
           "senseId": 314,
-          "definition": "Part of the routine of daily life, and so dull rather than remarkable.",
+          "definition": "Too much a part of everyday routine to be of any interest.",
           "plainLanguageDefinition": "Plain and everyday, the kind of thing nobody would bother to talk about.",
           "senseOrder": 1,
           "register": null,
@@ -20793,27 +20793,27 @@
           "audioUrl": "audio/definitions/314.mp3?v=aa79f9de8497",
           "examples": [
             {
-              "exampleId": 5721,
+              "exampleId": 6640,
               "text": "The astronaut's video diary surprised viewers by dwelling on the mundane side of orbit: brushing teeth, fixing a fan and logging meals.",
-              "audioUrl": "audio/sentences/5721.mp3?v=3d24a2a01efc",
+              "audioUrl": "audio/sentences/6640.mp3?v=e80d572817cf",
               "clozeTarget": "mundane"
             },
             {
-              "exampleId": 5722,
-              "text": "He sought to escape his mundane routine by planning an adventurous trip abroad.",
-              "audioUrl": "audio/sentences/5722.mp3?v=a9386c95d857",
+              "exampleId": 6641,
+              "text": "To keep the novel from feeling mundane, the author cut every scene of the hero buying groceries or waiting for buses.",
+              "audioUrl": "audio/sentences/6641.mp3?v=4ce87b464021",
               "clozeTarget": "mundane"
             },
             {
-              "exampleId": 5723,
-              "text": "Fans picture rock stars partying every night, but most of a tour is mundane: long drives, sound checks and hotel laundry.",
-              "audioUrl": "audio/sentences/5723.mp3?v=a7c3fb152a45",
+              "exampleId": 6642,
+              "text": "The painter liked to say that his best ideas came during mundane moments, like peeling potatoes or waiting at a red light.",
+              "audioUrl": "audio/sentences/6642.mp3?v=759e278180b9",
               "clozeTarget": "mundane"
             },
             {
-              "exampleId": 5724,
-              "text": "Most of a lighthouse keeper's life was mundane: polishing brass, logging the weather and trimming wicks.",
-              "audioUrl": "audio/sentences/5724.mp3?v=e7e16951113a",
+              "exampleId": 6643,
+              "text": "After a month of trekking in the mountains, she found herself missing mundane comforts such as her own kettle and a dry pair of socks.",
+              "audioUrl": "audio/sentences/6643.mp3?v=099965130f20",
               "clozeTarget": "mundane"
             }
           ],
@@ -20824,17 +20824,17 @@
               "difficulty": 1
             },
             {
-              "lemma": "Worth raising because it speaks directly to the issue at stake.",
+              "lemma": "Free-handed with gifts and money to an unusual degree.",
               "kind": "mc",
               "difficulty": 1
             },
             {
-              "lemma": "Guided by compassion in dealing with those who cannot defend themselves.",
+              "lemma": "Ordered by those in charge, so that skipping it is not allowed.",
               "kind": "mc",
               "difficulty": 1
             },
             {
-              "lemma": "Said or done without a shred of thought behind it.",
+              "lemma": "Getting by through begging, sometimes under a vow of poverty.",
               "kind": "mc",
               "difficulty": 1
             },
@@ -20844,6 +20844,17 @@
               "difficulty": 1
             }
           ]
+        },
+        {
+          "senseId": 1407,
+          "definition": "Belonging to earthly life and its practical affairs, as against matters of the soul.",
+          "plainLanguageDefinition": null,
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1407.mp3?v=848defe3e3e9",
+          "examples": [],
+          "distractors": []
         }
       ],
       "relations": [
@@ -28521,7 +28532,7 @@
           ],
           "distractors": [
             {
-              "lemma": "Oversee an activity through rules that keep it within limits.",
+              "lemma": "Set and enforce rules for how a trade or activity may be carried on.",
               "kind": "mc",
               "difficulty": 4
             },
@@ -28543,24 +28554,13 @@
           ]
         },
         {
-          "senseId": 1325,
-          "definition": "Hand a matter over to someone else to settle.",
-          "plainLanguageDefinition": "To pass a question to another person or body to decide.",
+          "senseId": 1410,
+          "definition": "Send a club down to a lower league at the end of a bad season.",
+          "plainLanguageDefinition": null,
           "senseOrder": 2,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1325.mp3?v=bc7875e212c4",
-          "examples": [],
-          "distractors": []
-        },
-        {
-          "senseId": 1326,
-          "definition": "Order someone to leave the country and stay away.",
-          "plainLanguageDefinition": "To send a person into exile.",
-          "senseOrder": 3,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1326.mp3?v=a6f270849ea7",
+          "audioUrl": "audio/definitions/1410.mp3?v=0c31835e21f0",
           "examples": [],
           "distractors": []
         }
@@ -29065,27 +29065,27 @@
           "audioUrl": "audio/definitions/445.mp3?v=d4009db1f7f2",
           "examples": [
             {
-              "exampleId": 2058,
-              "text": "Despite persistent questioning by the reporters, the author remained notably reticent about her upcoming novel.",
-              "audioUrl": "audio/sentences/2058.mp3?v=08908628404c",
+              "exampleId": 6628,
+              "text": "The new neighbor was pleasant but reticent, chatting about the weather while saying nothing of where she had come from.",
+              "audioUrl": "audio/sentences/6628.mp3?v=5567672c41e9",
               "clozeTarget": "reticent"
             },
             {
-              "exampleId": 2059,
-              "text": "He was naturally reticent in large social gatherings, preferring to observe from a quiet corner.",
-              "audioUrl": "audio/sentences/2059.mp3?v=b34d0f8dccd6",
+              "exampleId": 6629,
+              "text": "Asked about his divorce, the normally chatty actor became reticent, giving one-word answers and steering the interview back to his new film.",
+              "audioUrl": "audio/sentences/6629.mp3?v=e55c1e9836a8",
               "clozeTarget": "reticent"
             },
             {
-              "exampleId": 2060,
-              "text": "The usually reticent diplomat surprised everyone with a passionate speech at the summit.",
-              "audioUrl": "audio/sentences/2060.mp3?v=2fc191483d30",
+              "exampleId": 6630,
+              "text": "The usually reticent diplomat surprised everyone at the summit by speaking openly about her own childhood as a refugee.",
+              "audioUrl": "audio/sentences/6630.mp3?v=126fd4b39aee",
               "clozeTarget": "reticent"
             },
             {
-              "exampleId": 2061,
-              "text": "Teachers often find it difficult to draw out answers from students who are exceptionally reticent.",
-              "audioUrl": "audio/sentences/2061.mp3?v=10493944531c",
+              "exampleId": 6631,
+              "text": "My grandfather was reticent about the war; in fifty years he told us only that he had been cold and hungry.",
+              "audioUrl": "audio/sentences/6631.mp3?v=49b5124da31d",
               "clozeTarget": "reticent"
             }
           ],
@@ -29096,7 +29096,7 @@
               "difficulty": 2
             },
             {
-              "lemma": "Tough enough to come through hardship and return to normal.",
+              "lemma": "Able to take a hard knock and soon be back on one's feet.",
               "kind": "mc",
               "difficulty": 2
             },
@@ -29106,133 +29106,9 @@
               "difficulty": 2
             },
             {
-              "lemma": "Openly defiant of those in charge and hard to bring under control.",
+              "lemma": "Quick to absorb what it is taught and slow to forget it.",
               "kind": "mc",
               "difficulty": 2
-            }
-          ]
-        },
-        {
-          "senseId": 446,
-          "definition": "Cool and formal in manner.",
-          "plainLanguageDefinition": "Distant and stiff in the way one behaves with others.",
-          "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/446.mp3?v=c22f59d6cfdf",
-          "examples": [
-            {
-              "exampleId": 2062,
-              "text": "Her reticent demeanor during the negotiation prevented the other party from gauging her true intentions.",
-              "audioUrl": "audio/sentences/2062.mp3?v=b598076f2c25",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2063,
-              "text": "The aristocrat maintained a cool and reticent posture throughout the entire formal banquet.",
-              "audioUrl": "audio/sentences/2063.mp3?v=deab3e8c47b7",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2064,
-              "text": "His reticent response to the compliment left the guests feeling slightly uncomfortable.",
-              "audioUrl": "audio/sentences/2064.mp3?v=3d6c5dece753",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2065,
-              "text": "She adopted a distinctly reticent approach when dealing with unfamiliar colleagues.",
-              "audioUrl": "audio/sentences/2065.mp3?v=606b9bfd1231",
-              "clozeTarget": "reticent"
-            }
-          ],
-          "distractors": [
-            {
-              "lemma": "Excessively warm and enthusiastic in greeting others.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Lacking proper manners or social etiquette.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Prone to emotional outbursts in public.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Displaying vibrant and colorful personal style.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Quick to form close personal attachments.",
-              "kind": "mc",
-              "difficulty": 3
-            }
-          ]
-        },
-        {
-          "senseId": 447,
-          "definition": "Reluctant to draw attention to yourself.",
-          "plainLanguageDefinition": "Shy about standing out or being noticed by others.",
-          "senseOrder": 3,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/447.mp3?v=88e23cb35f92",
-          "examples": [
-            {
-              "exampleId": 2066,
-              "text": "He was a reticent scholar who preferred dusty archives to the spotlight of academic conferences.",
-              "audioUrl": "audio/sentences/2066.mp3?v=4a39fc7b20ea",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2067,
-              "text": "Her reticent nature ensured that she slipped out of the crowded party unnoticed.",
-              "audioUrl": "audio/sentences/2067.mp3?v=bd8bd5181441",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2068,
-              "text": "Despite her immense talent, she remained reticent and rarely sought public applause.",
-              "audioUrl": "audio/sentences/2068.mp3?v=23a385529da1",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2069,
-              "text": "The reticent artist avoided giving interviews about her award-winning paintings.",
-              "audioUrl": "audio/sentences/2069.mp3?v=f3d71c11f7b4",
-              "clozeTarget": "reticent"
-            }
-          ],
-          "distractors": [
-            {
-              "lemma": "Constantly seeking the center of attention in every room.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Boasting loudly about personal achievements.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Wearing flashy clothes to attract the gaze of passersby.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Demanding immediate praise for minor tasks.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Eager to lead every public demonstration.",
-              "kind": "mc",
-              "difficulty": 3
             }
           ]
         }
@@ -30986,46 +30862,46 @@
       "senses": [
         {
           "senseId": 480,
-          "definition": "Grand or excellent far beyond the ordinary, enough to stir awe or rapt delight.",
-          "plainLanguageDefinition": "Amazingly good or grand, the kind of thing that leaves you lost for words.",
+          "definition": "Magnificent enough to stir awe, far beyond the merely good.",
+          "plainLanguageDefinition": "Grand or beautiful enough to leave you lost for words.",
           "senseOrder": 1,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/480.mp3?v=ebd6f0603d04",
+          "audioUrl": "audio/definitions/480.mp3?v=63bbb4de13ff",
           "examples": [
             {
-              "exampleId": 6010,
+              "exampleId": 6644,
               "text": "Standing beneath the roaring falls, soaked in spray, she found the scene sublime rather than merely pretty.",
-              "audioUrl": "audio/sentences/6010.mp3?v=c596805c60d2",
+              "audioUrl": "audio/sentences/6644.mp3?v=feb8fd58d5ac",
               "clozeTarget": "sublime"
             },
             {
-              "exampleId": 6011,
+              "exampleId": 6645,
               "text": "After a week of camp food, the plain bowl of noodles tasted sublime, better than any restaurant meal she could remember.",
-              "audioUrl": "audio/sentences/6011.mp3?v=6c9b97538dfd",
+              "audioUrl": "audio/sentences/6645.mp3?v=74894eccc891",
               "clozeTarget": "sublime"
             },
             {
-              "exampleId": 6012,
-              "text": "The goalkeeper's sublime save, a full-stretch dive to tip the ball over the bar, is still replayed on television.",
-              "audioUrl": "audio/sentences/6012.mp3?v=2e8b300da33e",
+              "exampleId": 6646,
+              "text": "Fans still call it the most sublime goal in the club's history: a forty-yard volley that left the whole stadium speechless.",
+              "audioUrl": "audio/sentences/6646.mp3?v=53358ff53703",
               "clozeTarget": "sublime"
             },
             {
-              "exampleId": 6013,
+              "exampleId": 6647,
               "text": "Astronauts often describe the view of Earth from orbit as sublime, a beauty so vast that it makes their own worries seem tiny.",
-              "audioUrl": "audio/sentences/6013.mp3?v=56a23c23cee6",
+              "audioUrl": "audio/sentences/6647.mp3?v=8a7778ae93d3",
               "clozeTarget": "sublime"
             }
           ],
           "distractors": [
             {
-              "lemma": "Acting on a person from beneath the level of what they consciously notice.",
+              "lemma": "Planted in the mind without the person ever spotting it.",
               "kind": "mc",
               "difficulty": 1
             },
             {
-              "lemma": "Finely shaded and understated, easy to overlook at a glance.",
+              "lemma": "Light of touch and finely shaded, never heavy-handed.",
               "kind": "mc",
               "difficulty": 1
             },
@@ -31042,66 +30918,15 @@
           ]
         },
         {
-          "senseId": 481,
-          "definition": "Worthy of adoration or reverence.",
-          "plainLanguageDefinition": "Extremely worthy of deep respect and honor.",
+          "senseId": 1408,
+          "definition": "Boundless, of a state of mind such as self-belief or disdain that knows no limits.",
+          "plainLanguageDefinition": null,
           "senseOrder": 2,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/481.mp3?v=7c1cc1e637da",
-          "examples": [
-            {
-              "exampleId": 2198,
-              "text": "Generations of scholars have studied the sublime teachings of the ancient philosopher.",
-              "audioUrl": "audio/sentences/2198.mp3?v=b2b1c428c655",
-              "clozeTarget": "sublime"
-            },
-            {
-              "exampleId": 2199,
-              "text": "She approached the sacred altar with a sense of sublime reverence.",
-              "audioUrl": "audio/sentences/2199.mp3?v=7ada540ed1e9",
-              "clozeTarget": "sublime"
-            },
-            {
-              "exampleId": 2200,
-              "text": "The saintly leader exhibited a sublime dedication to helping the poor.",
-              "audioUrl": "audio/sentences/2200.mp3?v=b8bbbeb04885",
-              "clozeTarget": "sublime"
-            },
-            {
-              "exampleId": 2201,
-              "text": "Historians marveled at the sublime integrity of the whistle blower.",
-              "audioUrl": "audio/sentences/2201.mp3?v=5ef5537f8456",
-              "clozeTarget": "sublime"
-            }
-          ],
-          "distractors": [
-            {
-              "lemma": "Inspiring intense fear and dread in onlookers.",
-              "kind": "mc",
-              "difficulty": 1
-            },
-            {
-              "lemma": "Marked by petty selfishness and greed.",
-              "kind": "mc",
-              "difficulty": 1
-            },
-            {
-              "lemma": "Relating to underground subterranean structures.",
-              "kind": "mc",
-              "difficulty": 1
-            },
-            {
-              "lemma": "Describing a sound that is barely audible.",
-              "kind": "mc",
-              "difficulty": 1
-            },
-            {
-              "lemma": "Pertaining to common everyday tasks.",
-              "kind": "mc",
-              "difficulty": 1
-            }
-          ]
+          "audioUrl": "audio/definitions/1408.mp3?v=1b83f34b9ebd",
+          "examples": [],
+          "distractors": []
         }
       ],
       "relations": [
@@ -42929,7 +42754,7 @@
               "difficulty": 5
             },
             {
-              "lemma": "Take out a policy so that a company will pay for a future loss.",
+              "lemma": "Buy cover against a possible loss from a company that bears the risk.",
               "kind": "mc",
               "difficulty": 5
             },
@@ -42939,11 +42764,22 @@
               "difficulty": 5
             },
             {
-              "lemma": "Plant a feeling or outlook in someone so deeply that it runs through all they do.",
+              "lemma": "Lend a person or a work a strong flavor of some ideal or passion.",
               "kind": "mc",
               "difficulty": 5
             }
           ]
+        },
+        {
+          "senseId": 1409,
+          "definition": "Come to serve someone's interests, a use found mostly in legal documents.",
+          "plainLanguageDefinition": null,
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1409.mp3?v=e281fe4a2dae",
+          "examples": [],
+          "distractors": []
         }
       ],
       "relations": [
@@ -49296,27 +49132,27 @@
           "audioUrl": "audio/definitions/856.mp3?v=e419f536ca90",
           "examples": [
             {
-              "exampleId": 4528,
-              "text": "The two clerks connived to move small sums into a hidden account over several years.",
-              "audioUrl": "audio/sentences/4528.mp3?v=caa84115d4aa",
+              "exampleId": 6648,
+              "text": "The two bidders connived to keep their offers low, splitting the contracts between them in secret.",
+              "audioUrl": "audio/sentences/6648.mp3?v=debac37567c2",
               "clozeTarget": "connived"
             },
             {
-              "exampleId": 4529,
+              "exampleId": 6649,
               "text": "Historians believe the king's brother connived with foreign envoys to seize the throne.",
-              "audioUrl": "audio/sentences/4529.mp3?v=ae4d7b6c5b9d",
+              "audioUrl": "audio/sentences/6649.mp3?v=e85293d25090",
               "clozeTarget": "connived"
             },
             {
-              "exampleId": 4530,
+              "exampleId": 6650,
               "text": "She suspected her siblings had connived to cut her out of their father's will.",
-              "audioUrl": "audio/sentences/4530.mp3?v=6ea9679f45dd",
+              "audioUrl": "audio/sentences/6650.mp3?v=382df1a5ba37",
               "clozeTarget": "connived"
             },
             {
-              "exampleId": 4531,
+              "exampleId": 6651,
               "text": "Several players connived with gamblers to lose matches on purpose.",
-              "audioUrl": "audio/sentences/4531.mp3?v=4876b35201ba",
+              "audioUrl": "audio/sentences/6651.mp3?v=9a6b6a420abf",
               "clozeTarget": "connived"
             }
           ],
@@ -49332,12 +49168,12 @@
               "difficulty": 5
             },
             {
-              "lemma": "Send goods to an agent who will store them or sell them.",
+              "lemma": "Ship merchandise to a dealer, who pays the owner once it sells.",
               "kind": "mc",
               "difficulty": 5
             },
             {
-              "lemma": "Shake with sudden jerks that cannot be controlled.",
+              "lemma": "Twitch and heave all over in a fit, as during a seizure.",
               "kind": "mc",
               "difficulty": 5
             }
@@ -68379,68 +68215,57 @@
           "audioUrl": "audio/definitions/1184.mp3?v=f92ece957266",
           "examples": [
             {
-              "exampleId": 4858,
-              "text": "The general used the army to usurp the presidency while the elected leader was abroad.",
-              "audioUrl": "audio/sentences/4858.mp3?v=6ba780866973",
-              "clozeTarget": "usurp"
-            },
-            {
-              "exampleId": 4859,
-              "text": "In the play, Macbeth murders the king in order to usurp the Scottish throne.",
-              "audioUrl": "audio/sentences/4859.mp3?v=8c854128488d",
-              "clozeTarget": "usurp"
-            },
-            {
-              "exampleId": 4860,
-              "text": "Local councils complained that the new state agency had usurped powers the law gave to them.",
-              "audioUrl": "audio/sentences/4860.mp3?v=4fe9270f05b1",
+              "exampleId": 6620,
+              "text": "Three colonels seized the radio station and announced that they had usurped the presidency from the elected government.",
+              "audioUrl": "audio/sentences/6620.mp3?v=b376e6126691",
               "clozeTarget": "usurped"
             },
             {
-              "exampleId": 4861,
-              "text": "The prince's uncle usurped the crown and sent the rightful heir into exile.",
-              "audioUrl": "audio/sentences/4861.mp3?v=a9d7ce9a24dd",
+              "exampleId": 6621,
+              "text": "In the play, Macbeth murders the king in order to usurp the Scottish throne.",
+              "audioUrl": "audio/sentences/6621.mp3?v=b366e577fd12",
+              "clozeTarget": "usurp"
+            },
+            {
+              "exampleId": 6622,
+              "text": "The court ruled that the mayor had usurped the city council's right to set the budget when she signed it into force on her own.",
+              "audioUrl": "audio/sentences/6622.mp3?v=5baa74b6003b",
+              "clozeTarget": "usurped"
+            },
+            {
+              "exampleId": 6623,
+              "text": "The rebel lord who usurped the crown never felt safe, since the rightful heir was still alive across the sea.",
+              "audioUrl": "audio/sentences/6623.mp3?v=40d4fa3808f8",
               "clozeTarget": "usurped"
             }
           ],
           "distractors": [
             {
-              "lemma": "Beat a rival or top one's own earlier best.",
+              "lemma": "Leave a rival or an old record behind by doing better.",
               "kind": "mc",
               "difficulty": 3
             },
             {
-              "lemma": "Get the better of a problem or hurdle that stands in the way.",
+              "lemma": "Win through a difficulty and put it behind one.",
               "kind": "mc",
               "difficulty": 3
             },
             {
-              "lemma": "Walk with visitors and show them into a room or to their seats.",
+              "lemma": "Lead guests through a door and point them to their places.",
               "kind": "mc",
               "difficulty": 3
             },
             {
-              "lemma": "Interfere with a meeting, service or routine so badly that it stalls.",
+              "lemma": "Break in on something that is running smoothly and knock it off course.",
               "kind": "mc",
               "difficulty": 3
             },
             {
-              "lemma": "Treat a hunch as likely on the strength of a few hints.",
+              "lemma": "Guess at the truth with little to go on.",
               "kind": "mc",
               "difficulty": 3
             }
           ]
-        },
-        {
-          "senseId": 1205,
-          "definition": "Push aside and take over the role or place of something else.",
-          "plainLanguageDefinition": "Take over a role that something else used to fill.",
-          "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1205.mp3?v=f564732a1651",
-          "examples": [],
-          "distractors": []
         }
       ],
       "relations": [
