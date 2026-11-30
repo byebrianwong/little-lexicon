@@ -423,6 +423,11 @@ before handing a worksheet over.
   "Move or sway in a rising and falling or wavelike pattern", which is the
   meaning of undulate. Other senses become fallback wrong answers, so this
   one could have been shown as a wrong answer for undulate when it is right.
+  The same goes for a sense you add: on 2026-11-30 "connive at" (turn a
+  blind eye to wrongdoing) was left out because it sits close to condone's
+  definition, and sublime's new "utter" sense failed while it said
+  "unruffled", which read like insouciant and sanguine. Before adding a
+  sense, look for words in the record whose definitions it could match.
 - **WordNet text is not always safe for wrong answers.** On 2026-10-12 a
   writer switched many wrong answers to WordNet's glosses to avoid copying.
   The reviewer found that several WordNet glosses themselves track Random
@@ -949,6 +954,11 @@ The `register` of the first sense, and of each other sense.
   formal. Learner's dictionaries mark most of this list formal, and a label
   on half the words tells the learner nothing. On 2026-10-29 the first
   writers set `formal` on 13 of 24 words under the two-of-three rule.
+  A cached Longman page can be a headword stub with only a cross-reference
+  ("→ within/outside the purview of ...") and no label of its own. The
+  label is on the phrase entry it points to, which the cache does not hold;
+  open that page before deciding Longman leaves the sense unmarked (purview,
+  2026-11-30).
 - `technical` is for an other sense from a specialist field (insular's
   "relating to the insula of the brain").
 - 5: the label matches the learner's dictionaries, or null rightly. 3: a
@@ -1042,7 +1052,9 @@ The writer prompt, with the paths filled in:
 > `alsoMeans`. Change `hook` only if it makes a false origin claim, with the
 > smallest change that makes it true. Score all 6 criteria, then fill in
 > `review.scores`, `review.verdict` and `review.notes` (what you checked each
-> origin against, and any hook change). Leave the `checker` block alone. Do
+> origin against, and any hook change). The verdict is `fixed` whenever you
+> filled in or changed any field, including an empty origin; `pass` only
+> when you changed nothing. Leave the `checker` block alone. Do
 > not change the read-only fields or any other sense's `definition`. Then run
 > `npx tsx src/curate.ts extras check <worksheet>` from `pipeline/` and fix
 > every problem except the missing checker scores. Do not run `apply`, and do

@@ -2735,7 +2735,7 @@
       "senses": [
         {
           "senseId": 48,
-          "definition": "Ease a painful or unwelcome feeling, such as guilt, fear or grief, so that it troubles someone less.",
+          "definition": "Ease a painful or unwelcome feeling, such as guilt or fear, so that it troubles someone less.",
           "plainLanguageDefinition": "To ease a bad feeling, such as worry or guilt.",
           "senseOrder": 1,
           "register": null,
@@ -2743,33 +2743,33 @@
           "audioUrl": "audio/definitions/48.mp3?v=9bab47843994",
           "examples": [
             {
-              "exampleId": 2851,
+              "exampleId": 6616,
               "text": "The surgeon's calm, step-by-step explanation did much to assuage the parents' fears about the operation.",
-              "audioUrl": "audio/sentences/2851.mp3?v=f29efa02a73e",
+              "audioUrl": "audio/sentences/6616.mp3?v=35dbcfefbace",
               "clozeTarget": "assuage"
             },
             {
-              "exampleId": 2852,
+              "exampleId": 6617,
               "text": "He sent flowers and a long apology, hoping to assuage his guilt over forgetting her birthday.",
-              "audioUrl": "audio/sentences/2852.mp3?v=1374de61eb65",
+              "audioUrl": "audio/sentences/6617.mp3?v=8c341c29abb8",
               "clozeTarget": "assuage"
             },
             {
-              "exampleId": 2853,
-              "text": "Nothing the coach said could assuage the team's disappointment after losing the final in overtime.",
-              "audioUrl": "audio/sentences/2853.mp3?v=eb7ad6623dd9",
+              "exampleId": 6618,
+              "text": "Even a pizza party and a pep talk could not assuage the team's disappointment after losing the final in overtime.",
+              "audioUrl": "audio/sentences/6618.mp3?v=63ca5758dbb1",
               "clozeTarget": "assuage"
             },
             {
-              "exampleId": 2854,
-              "text": "Years went by, but time did little to assuage her grief over the loss of her brother.",
-              "audioUrl": "audio/sentences/2854.mp3?v=0a15f0b94d5e",
+              "exampleId": 6619,
+              "text": "Years went by, but the passing time never managed to assuage her grief over her brother's death.",
+              "audioUrl": "audio/sentences/6619.mp3?v=2f4df4dbb14d",
               "clozeTarget": "assuage"
             }
           ],
           "distractors": [
             {
-              "lemma": "Talk someone out of a plan or course of action.",
+              "lemma": "Argue someone into dropping a step they had planned to take.",
               "kind": "mc",
               "difficulty": 3
             },
@@ -2791,24 +2791,13 @@
           ]
         },
         {
-          "senseId": 579,
-          "definition": "Satisfy a need of the body, such as thirst or hunger.",
-          "plainLanguageDefinition": "To satisfy hunger, thirst or a similar need of the body.",
+          "senseId": 1404,
+          "definition": "Quiet a hunger or thirst by giving the body what it wants.",
+          "plainLanguageDefinition": null,
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": true,
-          "audioUrl": "audio/definitions/579.mp3?v=b5d8c30c4cdf",
-          "examples": [],
-          "distractors": []
-        },
-        {
-          "senseId": 580,
-          "definition": "Cause to be more favorably inclined; gain the good will of.",
-          "plainLanguageDefinition": "To calm someone and win their goodwill.",
-          "senseOrder": 3,
-          "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/580.mp3?v=b231c746beb6",
+          "audioUrl": "audio/definitions/1404.mp3?v=e4703eb375c0",
           "examples": [],
           "distractors": []
         }
@@ -6544,7 +6533,7 @@
       "syllables": 3,
       "difficultyTier": 3,
       "frequencyRank": 481767,
-      "etymology": "Of unknown origin. One etymologist's best guess ties it to 16th-century Jesuit commentaries on Aristotle from Coimbra, whose arguments played on double meanings.",
+      "etymology": "Of unknown origin. It caught on as a joke word made to sound like scholars' Latin, as hocus-pocus did, and one scholar tentatively ties it to Jesuit teachers at Coimbra.",
       "roots": [],
       "watchOut": null,
       "pairings": [
@@ -6557,41 +6546,41 @@
       "senses": [
         {
           "senseId": 100,
-          "definition": "A puzzle or problem that resists every attempt to work it out.",
-          "plainLanguageDefinition": "A question that keeps you stuck no matter how you turn it over.",
+          "definition": "A puzzle or problem so tangled that people struggle to work it out.",
+          "plainLanguageDefinition": "A question that keeps you stuck as you turn it over and over.",
           "senseOrder": 1,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/100.mp3?v=c88a5dd4ae2f",
+          "audioUrl": "audio/definitions/100.mp3?v=703512fd75ee",
           "examples": [
             {
-              "exampleId": 5470,
-              "text": "Keeping the old bridge open while building a new one beside it was a conundrum that stumped three engineering firms.",
-              "audioUrl": "audio/sentences/5470.mp3?v=cf7ecb8b3caf",
+              "exampleId": 6632,
+              "text": "How to pay for the new roof without closing the library for a year was a conundrum that stumped the town council for months.",
+              "audioUrl": "audio/sentences/6632.mp3?v=3cad33d73d3e",
               "clozeTarget": "conundrum"
             },
             {
-              "exampleId": 5471,
+              "exampleId": 6633,
               "text": "Nobody on the team could crack the conundrum of why the app ran fine on every phone except the boss's.",
-              "audioUrl": "audio/sentences/5471.mp3?v=aef6950b8b4d",
+              "audioUrl": "audio/sentences/6633.mp3?v=d05860871167",
               "clozeTarget": "conundrum"
             },
             {
-              "exampleId": 5472,
+              "exampleId": 6634,
               "text": "Why the bees abandoned a healthy hive remained a conundrum that nobody in the beekeeping club could explain.",
-              "audioUrl": "audio/sentences/5472.mp3?v=54c0e047b6a4",
+              "audioUrl": "audio/sentences/6634.mp3?v=81fadfefe57e",
               "clozeTarget": "conundrum"
             },
             {
-              "exampleId": 5473,
+              "exampleId": 6635,
               "text": "Fitting six people, two dogs and a piano into a two-bedroom flat posed a conundrum the family argued about for weeks.",
-              "audioUrl": "audio/sentences/5473.mp3?v=1454368d1cd9",
+              "audioUrl": "audio/sentences/6635.mp3?v=f58ea2d0d536",
               "clozeTarget": "conundrum"
             }
           ],
           "distractors": [
             {
-              "lemma": "A mineral that ranks just below diamond on the hardness scale and gives us rubies and sapphires.",
+              "lemma": "An awkward hitch or spat that strikes at just the wrong moment.",
               "kind": "mc",
               "difficulty": 3
             },
@@ -6611,6 +6600,17 @@
               "difficulty": 3
             }
           ]
+        },
+        {
+          "senseId": 1405,
+          "definition": "A playful word puzzle that is solved by spotting a hidden double meaning.",
+          "plainLanguageDefinition": "A joke question whose answer hangs on a word with two meanings.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1405.mp3?v=802d589ab603",
+          "examples": [],
+          "distractors": []
         }
       ],
       "relations": [
@@ -6631,7 +6631,7 @@
           "relationType": "synonym"
         },
         {
-          "relatedLemma": "brain-teaser",
+          "relatedLemma": "quandary",
           "relationType": "synonym"
         }
       ],
@@ -8915,7 +8915,7 @@
       "senses": [
         {
           "senseId": 136,
-          "definition": "A lament in song, by which mourners give voice to their grief for the dead.",
+          "definition": "A lament for the dead, whether sung by mourners or played by musicians.",
           "plainLanguageDefinition": "A sorrowful song that people sing or play to grieve a death.",
           "senseOrder": 1,
           "register": null,
@@ -8923,38 +8923,38 @@
           "audioUrl": "audio/definitions/136.mp3?v=a6f3523ca61c",
           "examples": [
             {
-              "exampleId": 5233,
+              "exampleId": 6636,
               "text": "The village band marched ahead of the hearse, playing a dirge so slow that each step took two beats.",
-              "audioUrl": "audio/sentences/5233.mp3?v=c9457f6d9ecf",
+              "audioUrl": "audio/sentences/6636.mp3?v=7367b59f4eac",
               "clozeTarget": "dirge"
             },
             {
-              "exampleId": 5234,
+              "exampleId": 6637,
               "text": "Sailors sang a dirge on deck as their shipmate's body, sewn into canvas, was lowered into the sea.",
-              "audioUrl": "audio/sentences/5234.mp3?v=7c856cef704f",
+              "audioUrl": "audio/sentences/6637.mp3?v=2954b49dbe49",
               "clozeTarget": "dirge"
             },
             {
-              "exampleId": 5235,
-              "text": "With its slow, gloomy chords, the band's new single sounds more like a dirge than a dance track.",
-              "audioUrl": "audio/sentences/5235.mp3?v=9a6bb0a72760",
+              "exampleId": 6638,
+              "text": "In many Irish villages, women once gathered beside the body of the dead and sang a dirge through the night.",
+              "audioUrl": "audio/sentences/6638.mp3?v=7a7d274d8085",
               "clozeTarget": "dirge"
             },
             {
-              "exampleId": 5236,
+              "exampleId": 6639,
               "text": "Every year on the anniversary of the mine collapse, the town choir sings a dirge for the miners who never came home.",
-              "audioUrl": "audio/sentences/5236.mp3?v=285e0fc1679c",
+              "audioUrl": "audio/sentences/6639.mp3?v=d245c0f73ba0",
               "clozeTarget": "dirge"
             }
           ],
           "distractors": [
             {
-              "lemma": "A small, catchy tune with homespun words, easy to pick up by ear.",
+              "lemma": "A short, light song of the kind people hum without thinking.",
               "kind": "mc",
               "difficulty": 4
             },
             {
-              "lemma": "An ecstatic choral chant first performed at ancient Greek wine festivals.",
+              "lemma": "A rowdy festival song for the Greek god of wine, sung by a large chorus.",
               "kind": "mc",
               "difficulty": 4
             },
@@ -8969,6 +8969,17 @@
               "difficulty": 4
             }
           ]
+        },
+        {
+          "senseId": 1406,
+          "definition": "Music, or a sound like it, that plods so mournfully it dampens everyone's mood.",
+          "plainLanguageDefinition": "Any slow, gloomy music or sound, especially one that drags on and lowers the mood.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1406.mp3?v=e89be3c19237",
+          "examples": [],
+          "distractors": []
         }
       ],
       "relations": [
@@ -13272,27 +13283,27 @@
           "audioUrl": "audio/definitions/202.mp3?v=0ea6a593a7aa",
           "examples": [
             {
-              "exampleId": 3002,
-              "text": "The economic proposal rested on fallacious assumptions about consumer behavior.",
-              "audioUrl": "audio/sentences/3002.mp3?v=409c03a7a4f3",
+              "exampleId": 6624,
+              "text": "His argument that the bridge must be safe because it has never fallen down is fallacious, since plenty of old bridges collapse without warning.",
+              "audioUrl": "audio/sentences/6624.mp3?v=daaf2356aede",
               "clozeTarget": "fallacious"
             },
             {
-              "exampleId": 3003,
-              "text": "The ad's claim that one celebrity's success proves the diet works is plainly fallacious.",
-              "audioUrl": "audio/sentences/3003.mp3?v=6d2f795721e4",
+              "exampleId": 6625,
+              "text": "Calling a policy wrong just because a disliked politician supports it is fallacious: it attacks the person instead of the idea.",
+              "audioUrl": "audio/sentences/6625.mp3?v=cdd37ab7d201",
               "clozeTarget": "fallacious"
             },
             {
-              "exampleId": 3004,
-              "text": "The lawyer exposed the fallacious reasoning behind the witness testimony.",
-              "audioUrl": "audio/sentences/3004.mp3?v=f0e5cc666c07",
+              "exampleId": 6626,
+              "text": "The pamphlet's case against the new highway was fallacious from start to finish, resting on a single anecdote and a misread chart.",
+              "audioUrl": "audio/sentences/6626.mp3?v=24f52f556fb8",
               "clozeTarget": "fallacious"
             },
             {
-              "exampleId": 3005,
-              "text": "It is fallacious to assume that because two events happened together, one must have caused the other.",
-              "audioUrl": "audio/sentences/3005.mp3?v=68b97b463799",
+              "exampleId": 6627,
+              "text": "Her conclusion that the whole class had cheated, drawn from one copied answer, was fallacious.",
+              "audioUrl": "audio/sentences/6627.mp3?v=255b4d8c2519",
               "clozeTarget": "fallacious"
             }
           ],
@@ -13318,17 +13329,6 @@
               "difficulty": 2
             }
           ]
-        },
-        {
-          "senseId": 598,
-          "definition": "Intended to deceive or trick.",
-          "plainLanguageDefinition": null,
-          "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/598.mp3?v=aa03ef2d2b22",
-          "examples": [],
-          "distractors": []
         }
       ],
       "relations": [
@@ -20785,7 +20785,7 @@
       "senses": [
         {
           "senseId": 314,
-          "definition": "Part of the routine of daily life, and so dull rather than remarkable.",
+          "definition": "Too much a part of everyday routine to be of any interest.",
           "plainLanguageDefinition": "Plain and everyday, the kind of thing nobody would bother to talk about.",
           "senseOrder": 1,
           "register": null,
@@ -20793,27 +20793,27 @@
           "audioUrl": "audio/definitions/314.mp3?v=aa79f9de8497",
           "examples": [
             {
-              "exampleId": 5721,
+              "exampleId": 6640,
               "text": "The astronaut's video diary surprised viewers by dwelling on the mundane side of orbit: brushing teeth, fixing a fan and logging meals.",
-              "audioUrl": "audio/sentences/5721.mp3?v=3d24a2a01efc",
+              "audioUrl": "audio/sentences/6640.mp3?v=e80d572817cf",
               "clozeTarget": "mundane"
             },
             {
-              "exampleId": 5722,
-              "text": "He sought to escape his mundane routine by planning an adventurous trip abroad.",
-              "audioUrl": "audio/sentences/5722.mp3?v=a9386c95d857",
+              "exampleId": 6641,
+              "text": "To keep the novel from feeling mundane, the author cut every scene of the hero buying groceries or waiting for buses.",
+              "audioUrl": "audio/sentences/6641.mp3?v=4ce87b464021",
               "clozeTarget": "mundane"
             },
             {
-              "exampleId": 5723,
-              "text": "Fans picture rock stars partying every night, but most of a tour is mundane: long drives, sound checks and hotel laundry.",
-              "audioUrl": "audio/sentences/5723.mp3?v=a7c3fb152a45",
+              "exampleId": 6642,
+              "text": "The painter liked to say that his best ideas came during mundane moments, like peeling potatoes or waiting at a red light.",
+              "audioUrl": "audio/sentences/6642.mp3?v=759e278180b9",
               "clozeTarget": "mundane"
             },
             {
-              "exampleId": 5724,
-              "text": "Most of a lighthouse keeper's life was mundane: polishing brass, logging the weather and trimming wicks.",
-              "audioUrl": "audio/sentences/5724.mp3?v=e7e16951113a",
+              "exampleId": 6643,
+              "text": "After a month of trekking in the mountains, she found herself missing mundane comforts such as her own kettle and a dry pair of socks.",
+              "audioUrl": "audio/sentences/6643.mp3?v=099965130f20",
               "clozeTarget": "mundane"
             }
           ],
@@ -20824,17 +20824,17 @@
               "difficulty": 1
             },
             {
-              "lemma": "Worth raising because it speaks directly to the issue at stake.",
+              "lemma": "Free-handed with gifts and money to an unusual degree.",
               "kind": "mc",
               "difficulty": 1
             },
             {
-              "lemma": "Guided by compassion in dealing with those who cannot defend themselves.",
+              "lemma": "Ordered by those in charge, so that skipping it is not allowed.",
               "kind": "mc",
               "difficulty": 1
             },
             {
-              "lemma": "Said or done without a shred of thought behind it.",
+              "lemma": "Getting by through begging, sometimes under a vow of poverty.",
               "kind": "mc",
               "difficulty": 1
             },
@@ -20844,6 +20844,17 @@
               "difficulty": 1
             }
           ]
+        },
+        {
+          "senseId": 1407,
+          "definition": "Belonging to earthly life and its practical affairs, as against matters of the soul.",
+          "plainLanguageDefinition": "Part of life on earth, as opposed to the spiritual world or what comes after death.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1407.mp3?v=14e8c4f4b0ac",
+          "examples": [],
+          "distractors": []
         }
       ],
       "relations": [
@@ -28521,7 +28532,7 @@
           ],
           "distractors": [
             {
-              "lemma": "Oversee an activity through rules that keep it within limits.",
+              "lemma": "Set and enforce rules for how a trade or activity may be carried on.",
               "kind": "mc",
               "difficulty": 4
             },
@@ -28543,24 +28554,13 @@
           ]
         },
         {
-          "senseId": 1325,
-          "definition": "Hand a matter over to someone else to settle.",
-          "plainLanguageDefinition": "To pass a question to another person or body to decide.",
+          "senseId": 1410,
+          "definition": "Send a club down to a lower league at the end of a bad season.",
+          "plainLanguageDefinition": "To make a sports team play in a lower league next season because it finished near the bottom.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1325.mp3?v=bc7875e212c4",
-          "examples": [],
-          "distractors": []
-        },
-        {
-          "senseId": 1326,
-          "definition": "Order someone to leave the country and stay away.",
-          "plainLanguageDefinition": "To send a person into exile.",
-          "senseOrder": 3,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1326.mp3?v=a6f270849ea7",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1410.mp3?v=e684aa7b4882",
           "examples": [],
           "distractors": []
         }
@@ -29065,27 +29065,27 @@
           "audioUrl": "audio/definitions/445.mp3?v=d4009db1f7f2",
           "examples": [
             {
-              "exampleId": 2058,
-              "text": "Despite persistent questioning by the reporters, the author remained notably reticent about her upcoming novel.",
-              "audioUrl": "audio/sentences/2058.mp3?v=08908628404c",
+              "exampleId": 6628,
+              "text": "The new neighbor was pleasant but reticent, chatting about the weather while saying nothing of where she had come from.",
+              "audioUrl": "audio/sentences/6628.mp3?v=5567672c41e9",
               "clozeTarget": "reticent"
             },
             {
-              "exampleId": 2059,
-              "text": "He was naturally reticent in large social gatherings, preferring to observe from a quiet corner.",
-              "audioUrl": "audio/sentences/2059.mp3?v=b34d0f8dccd6",
+              "exampleId": 6629,
+              "text": "Asked about his divorce, the normally chatty actor became reticent, giving one-word answers and steering the interview back to his new film.",
+              "audioUrl": "audio/sentences/6629.mp3?v=e55c1e9836a8",
               "clozeTarget": "reticent"
             },
             {
-              "exampleId": 2060,
-              "text": "The usually reticent diplomat surprised everyone with a passionate speech at the summit.",
-              "audioUrl": "audio/sentences/2060.mp3?v=2fc191483d30",
+              "exampleId": 6630,
+              "text": "The usually reticent diplomat surprised everyone at the summit by speaking openly about her own childhood as a refugee.",
+              "audioUrl": "audio/sentences/6630.mp3?v=126fd4b39aee",
               "clozeTarget": "reticent"
             },
             {
-              "exampleId": 2061,
-              "text": "Teachers often find it difficult to draw out answers from students who are exceptionally reticent.",
-              "audioUrl": "audio/sentences/2061.mp3?v=10493944531c",
+              "exampleId": 6631,
+              "text": "My grandfather was reticent about the war; in fifty years he told us only that he had been cold and hungry.",
+              "audioUrl": "audio/sentences/6631.mp3?v=49b5124da31d",
               "clozeTarget": "reticent"
             }
           ],
@@ -29096,7 +29096,7 @@
               "difficulty": 2
             },
             {
-              "lemma": "Tough enough to come through hardship and return to normal.",
+              "lemma": "Able to take a hard knock and soon be back on one's feet.",
               "kind": "mc",
               "difficulty": 2
             },
@@ -29106,133 +29106,9 @@
               "difficulty": 2
             },
             {
-              "lemma": "Openly defiant of those in charge and hard to bring under control.",
+              "lemma": "Quick to absorb what it is taught and slow to forget it.",
               "kind": "mc",
               "difficulty": 2
-            }
-          ]
-        },
-        {
-          "senseId": 446,
-          "definition": "Cool and formal in manner.",
-          "plainLanguageDefinition": "Distant and stiff in the way one behaves with others.",
-          "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/446.mp3?v=c22f59d6cfdf",
-          "examples": [
-            {
-              "exampleId": 2062,
-              "text": "Her reticent demeanor during the negotiation prevented the other party from gauging her true intentions.",
-              "audioUrl": "audio/sentences/2062.mp3?v=b598076f2c25",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2063,
-              "text": "The aristocrat maintained a cool and reticent posture throughout the entire formal banquet.",
-              "audioUrl": "audio/sentences/2063.mp3?v=deab3e8c47b7",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2064,
-              "text": "His reticent response to the compliment left the guests feeling slightly uncomfortable.",
-              "audioUrl": "audio/sentences/2064.mp3?v=3d6c5dece753",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2065,
-              "text": "She adopted a distinctly reticent approach when dealing with unfamiliar colleagues.",
-              "audioUrl": "audio/sentences/2065.mp3?v=606b9bfd1231",
-              "clozeTarget": "reticent"
-            }
-          ],
-          "distractors": [
-            {
-              "lemma": "Excessively warm and enthusiastic in greeting others.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Lacking proper manners or social etiquette.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Prone to emotional outbursts in public.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Displaying vibrant and colorful personal style.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Quick to form close personal attachments.",
-              "kind": "mc",
-              "difficulty": 3
-            }
-          ]
-        },
-        {
-          "senseId": 447,
-          "definition": "Reluctant to draw attention to yourself.",
-          "plainLanguageDefinition": "Shy about standing out or being noticed by others.",
-          "senseOrder": 3,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/447.mp3?v=88e23cb35f92",
-          "examples": [
-            {
-              "exampleId": 2066,
-              "text": "He was a reticent scholar who preferred dusty archives to the spotlight of academic conferences.",
-              "audioUrl": "audio/sentences/2066.mp3?v=4a39fc7b20ea",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2067,
-              "text": "Her reticent nature ensured that she slipped out of the crowded party unnoticed.",
-              "audioUrl": "audio/sentences/2067.mp3?v=bd8bd5181441",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2068,
-              "text": "Despite her immense talent, she remained reticent and rarely sought public applause.",
-              "audioUrl": "audio/sentences/2068.mp3?v=23a385529da1",
-              "clozeTarget": "reticent"
-            },
-            {
-              "exampleId": 2069,
-              "text": "The reticent artist avoided giving interviews about her award-winning paintings.",
-              "audioUrl": "audio/sentences/2069.mp3?v=f3d71c11f7b4",
-              "clozeTarget": "reticent"
-            }
-          ],
-          "distractors": [
-            {
-              "lemma": "Constantly seeking the center of attention in every room.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Boasting loudly about personal achievements.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Wearing flashy clothes to attract the gaze of passersby.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Demanding immediate praise for minor tasks.",
-              "kind": "mc",
-              "difficulty": 3
-            },
-            {
-              "lemma": "Eager to lead every public demonstration.",
-              "kind": "mc",
-              "difficulty": 3
             }
           ]
         }
@@ -30986,46 +30862,46 @@
       "senses": [
         {
           "senseId": 480,
-          "definition": "Grand or excellent far beyond the ordinary, enough to stir awe or rapt delight.",
-          "plainLanguageDefinition": "Amazingly good or grand, the kind of thing that leaves you lost for words.",
+          "definition": "Magnificent enough to stir awe, far beyond the merely good.",
+          "plainLanguageDefinition": "Grand or beautiful enough to leave you lost for words.",
           "senseOrder": 1,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/480.mp3?v=ebd6f0603d04",
+          "audioUrl": "audio/definitions/480.mp3?v=63bbb4de13ff",
           "examples": [
             {
-              "exampleId": 6010,
+              "exampleId": 6644,
               "text": "Standing beneath the roaring falls, soaked in spray, she found the scene sublime rather than merely pretty.",
-              "audioUrl": "audio/sentences/6010.mp3?v=c596805c60d2",
+              "audioUrl": "audio/sentences/6644.mp3?v=feb8fd58d5ac",
               "clozeTarget": "sublime"
             },
             {
-              "exampleId": 6011,
+              "exampleId": 6645,
               "text": "After a week of camp food, the plain bowl of noodles tasted sublime, better than any restaurant meal she could remember.",
-              "audioUrl": "audio/sentences/6011.mp3?v=6c9b97538dfd",
+              "audioUrl": "audio/sentences/6645.mp3?v=74894eccc891",
               "clozeTarget": "sublime"
             },
             {
-              "exampleId": 6012,
-              "text": "The goalkeeper's sublime save, a full-stretch dive to tip the ball over the bar, is still replayed on television.",
-              "audioUrl": "audio/sentences/6012.mp3?v=2e8b300da33e",
+              "exampleId": 6646,
+              "text": "Fans still call it the most sublime goal in the club's history: a forty-yard volley that left the whole stadium speechless.",
+              "audioUrl": "audio/sentences/6646.mp3?v=53358ff53703",
               "clozeTarget": "sublime"
             },
             {
-              "exampleId": 6013,
+              "exampleId": 6647,
               "text": "Astronauts often describe the view of Earth from orbit as sublime, a beauty so vast that it makes their own worries seem tiny.",
-              "audioUrl": "audio/sentences/6013.mp3?v=56a23c23cee6",
+              "audioUrl": "audio/sentences/6647.mp3?v=8a7778ae93d3",
               "clozeTarget": "sublime"
             }
           ],
           "distractors": [
             {
-              "lemma": "Acting on a person from beneath the level of what they consciously notice.",
+              "lemma": "Planted in the mind without the person ever spotting it.",
               "kind": "mc",
               "difficulty": 1
             },
             {
-              "lemma": "Finely shaded and understated, easy to overlook at a glance.",
+              "lemma": "Light of touch and finely shaded, never heavy-handed.",
               "kind": "mc",
               "difficulty": 1
             },
@@ -31042,66 +30918,15 @@
           ]
         },
         {
-          "senseId": 481,
-          "definition": "Worthy of adoration or reverence.",
-          "plainLanguageDefinition": "Extremely worthy of deep respect and honor.",
+          "senseId": 1408,
+          "definition": "Boundless, of a state of mind such as self-belief or disdain that knows no limits.",
+          "plainLanguageDefinition": "Of a feeling such as confidence or indifference, so total that nothing seems to shake it.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/481.mp3?v=7c1cc1e637da",
-          "examples": [
-            {
-              "exampleId": 2198,
-              "text": "Generations of scholars have studied the sublime teachings of the ancient philosopher.",
-              "audioUrl": "audio/sentences/2198.mp3?v=b2b1c428c655",
-              "clozeTarget": "sublime"
-            },
-            {
-              "exampleId": 2199,
-              "text": "She approached the sacred altar with a sense of sublime reverence.",
-              "audioUrl": "audio/sentences/2199.mp3?v=7ada540ed1e9",
-              "clozeTarget": "sublime"
-            },
-            {
-              "exampleId": 2200,
-              "text": "The saintly leader exhibited a sublime dedication to helping the poor.",
-              "audioUrl": "audio/sentences/2200.mp3?v=b8bbbeb04885",
-              "clozeTarget": "sublime"
-            },
-            {
-              "exampleId": 2201,
-              "text": "Historians marveled at the sublime integrity of the whistle blower.",
-              "audioUrl": "audio/sentences/2201.mp3?v=5ef5537f8456",
-              "clozeTarget": "sublime"
-            }
-          ],
-          "distractors": [
-            {
-              "lemma": "Inspiring intense fear and dread in onlookers.",
-              "kind": "mc",
-              "difficulty": 1
-            },
-            {
-              "lemma": "Marked by petty selfishness and greed.",
-              "kind": "mc",
-              "difficulty": 1
-            },
-            {
-              "lemma": "Relating to underground subterranean structures.",
-              "kind": "mc",
-              "difficulty": 1
-            },
-            {
-              "lemma": "Describing a sound that is barely audible.",
-              "kind": "mc",
-              "difficulty": 1
-            },
-            {
-              "lemma": "Pertaining to common everyday tasks.",
-              "kind": "mc",
-              "difficulty": 1
-            }
-          ]
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1408.mp3?v=bb2f7ec6f24a",
+          "examples": [],
+          "distractors": []
         }
       ],
       "relations": [
@@ -35485,10 +35310,14 @@
       "syllables": 2,
       "difficultyTier": 1,
       "frequencyRank": 166455,
-      "etymology": null,
+      "etymology": "From Arabic samt ar-ra's, \"the direction of the head,\" cut down to samt and taken into Medieval Latin as cenit; the n may come from a misread m. The point straight overhead later stood for any highest point.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "reached its zenith",
+        "zenith of his career",
+        "zenith of his power"
+      ],
       "audioUrl": "audio/words/316.mp3?v=f90c71e9a599",
       "hookAudioUrl": "audio/hooks/316.mp3?v=b3e8ee7c6a68",
       "senses": [
@@ -35552,11 +35381,11 @@
         {
           "senseId": 1316,
           "definition": "The point overhead where a plumb line, extended upward, would meet the sky.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "The point in the sky that lies straight over an observer's head.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1316.mp3?v=bb6426fb347b",
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1316.mp3?v=ee55da0d26ac",
           "examples": [],
           "distractors": []
         }
@@ -35738,9 +35567,11 @@
       "syllables": 2,
       "difficultyTier": 5,
       "frequencyRank": 1397163,
-      "etymology": null,
-      "roots": [],
-      "watchOut": null,
+      "etymology": "Latin abjurare, to deny something on oath, joined ab (\"away\") and jurare (\"to swear\"), a verb also found in perjure. It came into late Middle English through Old French.",
+      "roots": [
+        "jurare"
+      ],
+      "watchOut": "Do not confuse abjure with adjure, which means to urge or command someone solemnly; to abjure is to renounce a belief or loyalty.",
       "pairings": [],
       "audioUrl": "audio/words/318.mp3?v=6db5c0d87c27",
       "hookAudioUrl": "audio/hooks/318.mp3?v=8ce59b99a1bd",
@@ -35750,7 +35581,7 @@
           "definition": "Formally reject or disavow a formerly held belief or allegiance.",
           "plainLanguageDefinition": "To swear off a cause or belief you once held and promise to be done with it.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/664.mp3?v=538398398968",
           "examples": [
@@ -37735,10 +37566,13 @@
       "syllables": 2,
       "difficultyTier": 4,
       "frequencyRank": 975275,
-      "etymology": null,
+      "etymology": "A callow youth is, at root, a bald one: Old English calu meant \"bald,\" and English applied it to nestlings without feathers before it applied it to the untried young.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "callow youth",
+        "callow young man"
+      ],
       "audioUrl": "audio/words/335.mp3?v=7bc77fa66580",
       "hookAudioUrl": "audio/hooks/335.mp3?v=66b1e6989766",
       "senses": [
@@ -37747,7 +37581,7 @@
           "definition": "Naive and unworldly, as someone young who has not yet been tested by life.",
           "plainLanguageDefinition": "Young and still new to how the world works.",
           "senseOrder": 1,
-          "register": null,
+          "register": "disapproving",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/688.mp3?v=f1d3957496a0",
           "examples": [
@@ -37854,10 +37688,13 @@
       "syllables": 2,
       "difficultyTier": 5,
       "frequencyRank": 1320020,
-      "etymology": null,
+      "etymology": "From French canard, \"duck,\" which French also uses for a hoax. The hoax sense comes from an old saying, vendre un canard à moitié, \"to half-sell a duck\"; the story behind the saying is only guessed at.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "old canard",
+        "the canard that"
+      ],
       "audioUrl": "audio/words/336.mp3?v=0b6781a7c023",
       "hookAudioUrl": "audio/hooks/336.mp3?v=280dcb32a60f",
       "senses": [
@@ -37965,10 +37802,16 @@
       "syllables": 4,
       "difficultyTier": 4,
       "frequencyRank": 740348,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin caput (\"head\") gave capitulum, a little heading or chapter, and Medieval Latin capitulare, to list under headings. In English it first meant drawing up terms, and from the late 1600s surrendering.",
+      "roots": [
+        "caput"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "forced to capitulate",
+        "refused to capitulate",
+        "garrison capitulated"
+      ],
       "audioUrl": "audio/words/337.mp3?v=2172c27d2844",
       "hookAudioUrl": "audio/hooks/337.mp3?v=babcf6dadc31",
       "senses": [
@@ -38319,10 +38162,13 @@
       "syllables": 3,
       "difficultyTier": 3,
       "frequencyRank": 578257,
-      "etymology": null,
+      "etymology": "From Ancient Greek Chimaira, the fire-breathing monster of myth, a name that meant \"she-goat\"; it came to English through Latin and French. English later used the name for any wild fancy that cannot come true.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "mere chimera",
+        "the chimera of"
+      ],
       "audioUrl": "audio/words/340.mp3?v=35f535f7b50e",
       "hookAudioUrl": "audio/hooks/340.mp3?v=a95d30f10597",
       "senses": [
@@ -38331,7 +38177,7 @@
           "definition": "Something longed for or pursued that exists only in the imagination and cannot actually be had.",
           "plainLanguageDefinition": "Something people chase or wish for that is only a fantasy.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/694.mp3?v=5f5e516fb540",
           "examples": [
@@ -40237,10 +40083,16 @@
       "syllables": 5,
       "difficultyTier": 2,
       "frequencyRank": 291320,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Through French from Latin aequanimitas, built on aequus (\"level, fair\"), the stem behind equal, and animus (\"mind\"): a mind kept level.",
+      "roots": [
+        "aequus",
+        "animus"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "perfect equanimity",
+        "accept with equanimity"
+      ],
       "audioUrl": "audio/words/357.mp3?v=78a1481f7e8e",
       "hookAudioUrl": "audio/hooks/357.mp3?v=47a742be671e",
       "senses": [
@@ -40249,7 +40101,7 @@
           "definition": "A settled calm that lets a person meet trouble without losing balance.",
           "plainLanguageDefinition": "The ability to keep a cool, steady head when things go badly.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/714.mp3?v=db3cadea06ea",
           "examples": [
@@ -42929,7 +42781,7 @@
               "difficulty": 5
             },
             {
-              "lemma": "Take out a policy so that a company will pay for a future loss.",
+              "lemma": "Buy cover against a possible loss from a company that bears the risk.",
               "kind": "mc",
               "difficulty": 5
             },
@@ -42939,11 +42791,22 @@
               "difficulty": 5
             },
             {
-              "lemma": "Plant a feeling or outlook in someone so deeply that it runs through all they do.",
+              "lemma": "Lend a person or a work a strong flavor of some ideal or passion.",
               "kind": "mc",
               "difficulty": 5
             }
           ]
+        },
+        {
+          "senseId": 1409,
+          "definition": "Come to serve someone's interests, a use found mostly in legal documents.",
+          "plainLanguageDefinition": "In legal writing, to end up as a gain or advantage for someone.",
+          "senseOrder": 2,
+          "register": "technical",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1409.mp3?v=c268bf771d73",
+          "examples": [],
+          "distractors": []
         }
       ],
       "relations": [
@@ -44765,7 +44628,7 @@
       "syllables": 3,
       "difficultyTier": 5,
       "frequencyRank": 3005928,
-      "etymology": null,
+      "etymology": "Built on Latin os, ossis (\"bone\"); English may have copied French ossifier or shortened its own ossification. Turning to bone gave the later sense of ideas or systems going stiff.",
       "roots": [],
       "watchOut": null,
       "pairings": [],
@@ -44777,7 +44640,7 @@
           "definition": "Stiffen over time into set habits or forms that resist reform.",
           "plainLanguageDefinition": "To get stuck in old ways and stop changing or growing.",
           "senseOrder": 1,
-          "register": null,
+          "register": "disapproving",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/770.mp3?v=7cf6583bb4df",
           "examples": [
@@ -44832,11 +44695,11 @@
         {
           "senseId": 1336,
           "definition": "Of cartilage or other soft tissue, slowly turn to bone.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To slowly harden and change into bone.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1336.mp3?v=36e4b60c2bab",
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1336.mp3?v=5dc3ef0f2989",
           "examples": [],
           "distractors": []
         }
@@ -45306,10 +45169,15 @@
       "syllables": 3,
       "difficultyTier": 4,
       "frequencyRank": 948932,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Ancient Greek phlegmatikos, through Latin and Old French, built on phlegma, which also gave English phlegm. Ancient doctors counted phlegm among the four humors and tied it to a calm, sluggish temper.",
+      "roots": [
+        "phlegma"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "phlegmatic temperament",
+        "phlegmatic disposition"
+      ],
       "audioUrl": "audio/words/402.mp3?v=70461cd0b9fe",
       "hookAudioUrl": "audio/hooks/402.mp3?v=65079cca9b11",
       "senses": [
@@ -46018,8 +45886,10 @@
       "syllables": 3,
       "difficultyTier": 4,
       "frequencyRank": 742746,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Latin redolere (\"to give off a smell\"), built on olere (\"to smell\"), as in olfactory, and taken into English through Old French. Its sense of calling something to mind grew out of the smell sense.",
+      "roots": [
+        "olere"
+      ],
       "watchOut": null,
       "pairings": [],
       "audioUrl": "audio/words/408.mp3?v=4954c52847a1",
@@ -46030,7 +45900,7 @@
           "definition": "Strongly suggesting something else, so that it calls that thing to mind.",
           "plainLanguageDefinition": "Strongly reminding you of something, the way a scent can bring back a place or time.",
           "senseOrder": 1,
-          "register": null,
+          "register": "literary",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/786.mp3?v=34c6ec80c6b9",
           "examples": [
@@ -46085,11 +45955,11 @@
         {
           "senseId": 824,
           "definition": "Heavy with the odor of a particular thing.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Filled with a strong smell of one particular thing.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/824.mp3?v=4342fb9318ea",
+          "register": "literary",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/824.mp3?v=229fb55acbf8",
           "examples": [],
           "distractors": []
         },
@@ -49296,27 +49166,27 @@
           "audioUrl": "audio/definitions/856.mp3?v=e419f536ca90",
           "examples": [
             {
-              "exampleId": 4528,
-              "text": "The two clerks connived to move small sums into a hidden account over several years.",
-              "audioUrl": "audio/sentences/4528.mp3?v=caa84115d4aa",
+              "exampleId": 6648,
+              "text": "The two bidders connived to keep their offers low, splitting the contracts between them in secret.",
+              "audioUrl": "audio/sentences/6648.mp3?v=debac37567c2",
               "clozeTarget": "connived"
             },
             {
-              "exampleId": 4529,
+              "exampleId": 6649,
               "text": "Historians believe the king's brother connived with foreign envoys to seize the throne.",
-              "audioUrl": "audio/sentences/4529.mp3?v=ae4d7b6c5b9d",
+              "audioUrl": "audio/sentences/6649.mp3?v=e85293d25090",
               "clozeTarget": "connived"
             },
             {
-              "exampleId": 4530,
+              "exampleId": 6650,
               "text": "She suspected her siblings had connived to cut her out of their father's will.",
-              "audioUrl": "audio/sentences/4530.mp3?v=6ea9679f45dd",
+              "audioUrl": "audio/sentences/6650.mp3?v=382df1a5ba37",
               "clozeTarget": "connived"
             },
             {
-              "exampleId": 4531,
+              "exampleId": 6651,
               "text": "Several players connived with gamblers to lose matches on purpose.",
-              "audioUrl": "audio/sentences/4531.mp3?v=4876b35201ba",
+              "audioUrl": "audio/sentences/6651.mp3?v=9a6b6a420abf",
               "clozeTarget": "connived"
             }
           ],
@@ -49332,12 +49202,12 @@
               "difficulty": 5
             },
             {
-              "lemma": "Send goods to an agent who will store them or sell them.",
+              "lemma": "Ship merchandise to a dealer, who pays the owner once it sells.",
               "kind": "mc",
               "difficulty": 5
             },
             {
-              "lemma": "Shake with sudden jerks that cannot be controlled.",
+              "lemma": "Twitch and heave all over in a fit, as during a seizure.",
               "kind": "mc",
               "difficulty": 5
             }
@@ -50424,12 +50294,15 @@
       "syllables": 1,
       "difficultyTier": 4,
       "frequencyRank": 611902,
-      "etymology": null,
+      "etymology": "Of uncertain origin, perhaps from Latin durus (\"hard\"), and first found in Scots.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "dour expression",
+        "dour face"
+      ],
       "audioUrl": "audio/words/445.mp3?v=103098977f88",
-      "hookAudioUrl": "audio/hooks/445.mp3?v=0116b3a816fb",
+      "hookAudioUrl": "audio/hooks/445.mp3?v=0b20a62089ea",
       "senses": [
         {
           "senseId": 873,
@@ -50548,7 +50421,7 @@
         }
       ],
       "mnemonics": [
-        "Dour probably comes from Latin durus, hard: picture a dour face as hard as stone, never softening into a smile."
+        "Dour may come from Latin durus, hard: picture a dour face as hard as stone, never softening into a smile."
       ]
     },
     {
@@ -50674,10 +50547,16 @@
       "syllables": 4,
       "difficultyTier": 1,
       "frequencyRank": 174631,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Late Latin elucidare meant to throw light on something; it joins e- (\"out\") with lucidus (\"bright, clear\"), the adjective behind lucid.",
+      "roots": [
+        "lucidus"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "elucidate the meaning",
+        "elucidate the nature",
+        "elucidate the mechanism"
+      ],
       "audioUrl": "audio/words/447.mp3?v=eba41928c868",
       "hookAudioUrl": "audio/hooks/447.mp3?v=77b73c96d8bb",
       "senses": [
@@ -50686,7 +50565,7 @@
           "definition": "Explain a puzzling point or idea in enough detail that others can understand it.",
           "plainLanguageDefinition": "To explain a hard idea so that other people can finally follow it.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/877.mp3?v=9a699b1bbe76",
           "examples": [
@@ -51922,10 +51801,14 @@
       "syllables": 4,
       "difficultyTier": 4,
       "frequencyRank": 675703,
-      "etymology": null,
+      "etymology": "Latin histrio meant a stage actor, and histrionicus described anything to do with acting; English took the adjective from Late Latin. Calling behavior histrionic likens it to a showy stage performance.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "histrionic display",
+        "histrionic gestures",
+        "histrionic behavior"
+      ],
       "audioUrl": "audio/words/458.mp3?v=311fd7fc6993",
       "hookAudioUrl": "audio/hooks/458.mp3?v=9f0e3279ee03",
       "senses": [
@@ -51934,7 +51817,7 @@
           "definition": "Theatrical in a way that blows feelings far out of proportion, as if playing to a crowd.",
           "plainLanguageDefinition": "Making a big, showy fuss about your feelings, more than the situation calls for.",
           "senseOrder": 1,
-          "register": null,
+          "register": "disapproving",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/894.mp3?v=4b35ef443c00",
           "examples": [
@@ -51989,11 +51872,11 @@
         {
           "senseId": 1025,
           "definition": "Having to do with the theater and the craft of performing in plays.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To do with the stage and the skills that actors use.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1025.mp3?v=3ac76a8f484b",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1025.mp3?v=9771937eecb8",
           "examples": [],
           "distractors": []
         }
@@ -53513,10 +53396,14 @@
       "syllables": 3,
       "difficultyTier": 4,
       "frequencyRank": 681500,
-      "etymology": null,
+      "etymology": "Through Italian from Latin patina, a shallow dish or pan, which Latin borrowed from Ancient Greek patane. How a word for a dish came to mean the film on old metal is not clear.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "green patina",
+        "patina of age",
+        "rich patina"
+      ],
       "audioUrl": "audio/words/484.mp3?v=2779b9842366",
       "hookAudioUrl": "audio/hooks/484.mp3?v=5c407bcac26e",
       "senses": [
@@ -53580,11 +53467,11 @@
         {
           "senseId": 1003,
           "definition": "A surface look or air that something has gained over time, which may hide what lies beneath.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "An outward look of a quality, such as respectability or success, that can cover up the reality.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1003.mp3?v=8ec5e6d27924",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1003.mp3?v=57eb5e080019",
           "examples": [],
           "distractors": []
         }
@@ -55803,10 +55690,16 @@
       "syllables": 2,
       "difficultyTier": 4,
       "frequencyRank": 856194,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Medieval Latin subsumere, joining sub- (under) and sumere (to take), the verb also behind consume and presume: to take one thing in under a wider heading.",
+      "roots": [
+        "sumere"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "subsumed under the heading",
+        "subsumed under the category",
+        "subsumed into"
+      ],
       "audioUrl": "audio/words/505.mp3?v=1e6f811d15a8",
       "hookAudioUrl": "audio/hooks/505.mp3?v=0ce490773e6c",
       "senses": [
@@ -55815,7 +55708,7 @@
           "definition": "Fold something into a broader group or system as one of its parts.",
           "plainLanguageDefinition": "To take something in as a part of something bigger.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/968.mp3?v=eb521727ee27",
           "examples": [
@@ -57659,10 +57552,14 @@
       "syllables": 2,
       "difficultyTier": 5,
       "frequencyRank": 1080576,
-      "etymology": null,
+      "etymology": "Probably from French bander, a word used in tennis. In English bandy first meant to hit a ball back and forth, and talk that is bandied about gets knocked from one speaker to the next.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "bandied about",
+        "bandied around",
+        "name bandied about"
+      ],
       "audioUrl": "audio/words/521.mp3?v=53371ff6403f",
       "hookAudioUrl": "audio/hooks/521.mp3?v=76b30e21e60b",
       "senses": [
@@ -57731,11 +57628,11 @@
         {
           "senseId": 1237,
           "definition": "Swap sharp words or insults with someone during an argument.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To trade heated or rude remarks with someone in a quarrel.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1237.mp3?v=0fb63e400012",
+          "register": "old-fashioned",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1237.mp3?v=e8218c06b31f",
           "examples": [],
           "distractors": []
         }
@@ -58353,10 +58250,14 @@
       "syllables": 2,
       "difficultyTier": 5,
       "frequencyRank": 1829532,
-      "etymology": null,
+      "etymology": "Latin carina, a ship's keel, reached English through Italian and French. Tipping a ship onto its side was careening it; the later sense of rushing along unsteadily was shaped partly by the verb career.",
       "roots": [],
-      "watchOut": null,
-      "pairings": [],
+      "watchOut": "In British English the usual verb for a wild, headlong rush is career; careen in this sense is mainly American.",
+      "pairings": [
+        "car careened",
+        "careened out of control",
+        "careened around the corner"
+      ],
       "audioUrl": "audio/words/527.mp3?v=a8f75fa0a9bf",
       "hookAudioUrl": "audio/hooks/527.mp3?v=b18179ab1a1e",
       "senses": [
@@ -59441,12 +59342,16 @@
       "syllables": 4,
       "difficultyTier": 3,
       "frequencyRank": 398676,
-      "etymology": null,
+      "etymology": "Formed in the 1600s from disaffect, dis- added to affect, meaning to turn someone's goodwill or loyalty away. Sources differ on which old sense of affect lies behind it.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "disaffected youth",
+        "disaffected members",
+        "disaffected voters"
+      ],
       "audioUrl": "audio/words/536.mp3?v=1a4a776a1d06",
-      "hookAudioUrl": "audio/hooks/536.mp3?v=05bee4498ea6",
+      "hookAudioUrl": "audio/hooks/536.mp3?v=954c1c4110ab",
       "senses": [
         {
           "senseId": 1062,
@@ -59554,7 +59459,7 @@
         }
       ],
       "mnemonics": [
-        "Disaffected is dis- ('not') plus affected in its old sense of 'fond of': disaffected people have lost their fondness for those in charge."
+        "Disaffected is dis- ('undo') plus affect: to disaffect people is to turn their loyalty away, so disaffected people have lost their fondness for those in charge."
       ]
     },
     {
@@ -59678,19 +59583,25 @@
       "syllables": 2,
       "difficultyTier": 4,
       "frequencyRank": 786042,
-      "etymology": null,
-      "roots": [],
-      "watchOut": null,
-      "pairings": [],
+      "etymology": "From French effacer, earlier esfacier, made of es-, from Latin ex- (out, away), and face, from Latin facies, as in facial: to take the face off something, leaving it blank.",
+      "roots": [
+        "facies"
+      ],
+      "watchOut": "It is not deface, which means to spoil the look of something; to efface is to wipe it out until it can no longer be seen.",
+      "pairings": [
+        "efface the memory",
+        "efface the traces",
+        "effaced by time"
+      ],
       "audioUrl": "audio/words/538.mp3?v=52b151f884a4",
-      "hookAudioUrl": "audio/hooks/538.mp3?v=b1450f32fc1d",
+      "hookAudioUrl": "audio/hooks/538.mp3?v=d45c9b7deea7",
       "senses": [
         {
           "senseId": 1064,
           "definition": "Rub out or wear away a mark or memory until it can no longer be made out.",
           "plainLanguageDefinition": "To wipe something out, such as writing or a memory, until it is gone.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1064.mp3?v=f50a982bdf18",
           "examples": [
@@ -59750,11 +59661,11 @@
         {
           "senseId": 1216,
           "definition": "Play down one's own part so that others get the attention.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To act so modestly that others take the attention and the credit.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1216.mp3?v=d02d9ce6c173",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1216.mp3?v=b3c2fa32cd82",
           "examples": [],
           "distractors": []
         }
@@ -59786,7 +59697,7 @@
         }
       ],
       "mnemonics": [
-        "Efface is e- ('out') plus face: to efface something is to wipe its face away until nothing shows."
+        "Efface is ef- (from Latin ex-, 'out') plus face: to efface something is to wipe its face away until nothing shows."
       ]
     },
     {
@@ -62872,10 +62783,16 @@
       "syllables": 4,
       "difficultyTier": 5,
       "frequencyRank": 4551247,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Latin machinatio, partly by way of French, from machinari, to devise or contrive, which is built on machina, a device or contrivance, the source of English machine.",
+      "roots": [
+        "machina"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "political machinations",
+        "secret machinations",
+        "machinations of power"
+      ],
       "audioUrl": "audio/words/565.mp3?v=91029ac0ef46",
       "hookAudioUrl": "audio/hooks/565.mp3?v=48e25acc463f",
       "senses": [
@@ -62884,7 +62801,7 @@
           "definition": "A sly, secret scheme to get one's way, often at someone else's expense.",
           "plainLanguageDefinition": "A sneaky scheme, hatched out of sight, to get the upper hand.",
           "senseOrder": 1,
-          "register": null,
+          "register": "disapproving",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1108.mp3?v=d6ee7b3fa4be",
           "examples": [
@@ -65388,19 +65305,25 @@
       "syllables": 2,
       "difficultyTier": 2,
       "frequencyRank": 290559,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Anglo-Norman purveu est, it is provided, a phrase used in old statutes, going back to Latin providere, from videre, to see. English first used it for the body of a law, and the word view also shaped it.",
+      "roots": [
+        "videre"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "within the purview",
+        "outside the purview",
+        "beyond the purview"
+      ],
       "audioUrl": "audio/words/587.mp3?v=74c8ae4cc380",
-      "hookAudioUrl": "audio/hooks/587.mp3?v=3a341cbfb0c6",
+      "hookAudioUrl": "audio/hooks/587.mp3?v=c188a719bcf8",
       "senses": [
         {
           "senseId": 1140,
           "definition": "The field of questions or tasks that an official, office or court has the power to decide.",
           "plainLanguageDefinition": "The set of things someone is in charge of or allowed to deal with.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1140.mp3?v=d1327f33b39a",
           "examples": [
@@ -65496,7 +65419,7 @@
         }
       ],
       "mnemonics": [
-        "Purview comes from Anglo-French purveu, provided, a word that opened old laws. It also ends in view: matters within your purview are in view of your authority."
+        "Purview comes from Anglo-French purveu, provided, a word used in old laws. It also ends in view: matters within your purview are in view of your authority."
       ]
     },
     {
@@ -66513,10 +66436,14 @@
       "syllables": 1,
       "difficultyTier": 3,
       "frequencyRank": 382960,
-      "etymology": null,
+      "etymology": "Of uncertain origin. Middle English and Scots spate meant a flood, perhaps related to spatter, and a spate of events comes on like a river in sudden flood.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "spate of attacks",
+        "recent spate",
+        "sudden spate"
+      ],
       "audioUrl": "audio/words/597.mp3?v=13a59c5156b0",
       "hookAudioUrl": "audio/hooks/597.mp3?v=1c50286113aa",
       "senses": [
@@ -66580,11 +66507,11 @@
         {
           "senseId": 1225,
           "definition": "A river running high and fast after a storm or a quick thaw.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "A sudden rush of floodwater, as when a stream swells after a storm.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1225.mp3?v=5d5cfa4ee8e7",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1225.mp3?v=435f95d50d10",
           "examples": [],
           "distractors": []
         }
@@ -67019,10 +66946,14 @@
       "syllables": 2,
       "difficultyTier": 3,
       "frequencyRank": 363773,
-      "etymology": null,
+      "etymology": "From Latin supplantare, to trip someone up, made of sub (under) and planta (the sole of the foot), by way of Old French. The image is of tripping a rival to take their place.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "supplant traditional",
+        "supplant existing",
+        "largely supplanted"
+      ],
       "audioUrl": "audio/words/601.mp3?v=c1b7c6d2774b",
       "hookAudioUrl": "audio/hooks/601.mp3?v=217cd7caac7f",
       "senses": [
@@ -68379,68 +68310,57 @@
           "audioUrl": "audio/definitions/1184.mp3?v=f92ece957266",
           "examples": [
             {
-              "exampleId": 4858,
-              "text": "The general used the army to usurp the presidency while the elected leader was abroad.",
-              "audioUrl": "audio/sentences/4858.mp3?v=6ba780866973",
-              "clozeTarget": "usurp"
-            },
-            {
-              "exampleId": 4859,
-              "text": "In the play, Macbeth murders the king in order to usurp the Scottish throne.",
-              "audioUrl": "audio/sentences/4859.mp3?v=8c854128488d",
-              "clozeTarget": "usurp"
-            },
-            {
-              "exampleId": 4860,
-              "text": "Local councils complained that the new state agency had usurped powers the law gave to them.",
-              "audioUrl": "audio/sentences/4860.mp3?v=4fe9270f05b1",
+              "exampleId": 6620,
+              "text": "Three colonels seized the radio station and announced that they had usurped the presidency from the elected government.",
+              "audioUrl": "audio/sentences/6620.mp3?v=b376e6126691",
               "clozeTarget": "usurped"
             },
             {
-              "exampleId": 4861,
-              "text": "The prince's uncle usurped the crown and sent the rightful heir into exile.",
-              "audioUrl": "audio/sentences/4861.mp3?v=a9d7ce9a24dd",
+              "exampleId": 6621,
+              "text": "In the play, Macbeth murders the king in order to usurp the Scottish throne.",
+              "audioUrl": "audio/sentences/6621.mp3?v=b366e577fd12",
+              "clozeTarget": "usurp"
+            },
+            {
+              "exampleId": 6622,
+              "text": "The court ruled that the mayor had usurped the city council's right to set the budget when she signed it into force on her own.",
+              "audioUrl": "audio/sentences/6622.mp3?v=5baa74b6003b",
+              "clozeTarget": "usurped"
+            },
+            {
+              "exampleId": 6623,
+              "text": "The rebel lord who usurped the crown never felt safe, since the rightful heir was still alive across the sea.",
+              "audioUrl": "audio/sentences/6623.mp3?v=40d4fa3808f8",
               "clozeTarget": "usurped"
             }
           ],
           "distractors": [
             {
-              "lemma": "Beat a rival or top one's own earlier best.",
+              "lemma": "Leave a rival or an old record behind by doing better.",
               "kind": "mc",
               "difficulty": 3
             },
             {
-              "lemma": "Get the better of a problem or hurdle that stands in the way.",
+              "lemma": "Win through a difficulty and put it behind one.",
               "kind": "mc",
               "difficulty": 3
             },
             {
-              "lemma": "Walk with visitors and show them into a room or to their seats.",
+              "lemma": "Lead guests through a door and point them to their places.",
               "kind": "mc",
               "difficulty": 3
             },
             {
-              "lemma": "Interfere with a meeting, service or routine so badly that it stalls.",
+              "lemma": "Break in on something that is running smoothly and knock it off course.",
               "kind": "mc",
               "difficulty": 3
             },
             {
-              "lemma": "Treat a hunch as likely on the strength of a few hints.",
+              "lemma": "Guess at the truth with little to go on.",
               "kind": "mc",
               "difficulty": 3
             }
           ]
-        },
-        {
-          "senseId": 1205,
-          "definition": "Push aside and take over the role or place of something else.",
-          "plainLanguageDefinition": "Take over a role that something else used to fill.",
-          "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1205.mp3?v=f564732a1651",
-          "examples": [],
-          "distractors": []
         }
       ],
       "relations": [
@@ -68867,10 +68787,13 @@
       "syllables": 1,
       "difficultyTier": 4,
       "frequencyRank": 981894,
-      "etymology": null,
+      "etymology": "Old English hwettan meant to sharpen a blade and could also mean to urge someone on. German wetzen, to sharpen, is a relative.",
       "roots": [],
-      "watchOut": null,
-      "pairings": [],
+      "watchOut": "It is often misspelled wet: you whet, or sharpen, an appetite or interest, you do not wet it.",
+      "pairings": [
+        "whet the appetite",
+        "whetted his appetite"
+      ],
       "audioUrl": "audio/words/616.mp3?v=a9c5b5cec3dd",
       "hookAudioUrl": "audio/hooks/616.mp3?v=7feea9e84f7a",
       "senses": [
@@ -69120,10 +69043,16 @@
       "syllables": 3,
       "difficultyTier": 1,
       "frequencyRank": 153505,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin attritio was a rubbing against something, from atterere, to wear away, built on terere, to rub. A group thinned by attrition is worn down bit by bit, like stone under water.",
+      "roots": [
+        "terere"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "war of attrition",
+        "attrition rate",
+        "student attrition"
+      ],
       "audioUrl": "audio/words/618.mp3?v=307fe8106de6",
       "hookAudioUrl": "audio/hooks/618.mp3?v=92b26c814417",
       "senses": [
@@ -69132,7 +69061,7 @@
           "definition": "The slow thinning of a group or force as members drop out or are lost over time and not replaced.",
           "plainLanguageDefinition": "A slow loss of people or strength over time, often because those who leave are not replaced.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1346.mp3?v=551f47a13de3",
           "examples": [
@@ -69194,7 +69123,7 @@
           "definition": "The grinding down of rock or tooth enamel by repeated rubbing.",
           "plainLanguageDefinition": null,
           "senseOrder": 2,
-          "register": null,
+          "register": "technical",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1399.mp3?v=c35a93bcfe34",
           "examples": [],
@@ -69239,10 +69168,14 @@
       "syllables": 3,
       "difficultyTier": 5,
       "frequencyRank": 1990588,
-      "etymology": null,
+      "etymology": "From Medieval Latin bifurcatus, forked in two, made of bi-, two, and Latin furca, a fork.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "artery bifurcates",
+        "trachea bifurcates",
+        "bifurcates into two"
+      ],
       "audioUrl": "audio/words/619.mp3?v=718c3d49599c",
       "hookAudioUrl": "audio/hooks/619.mp3?v=345e28c669e2",
       "senses": [
@@ -69251,7 +69184,7 @@
           "definition": "Split into two diverging branches or paths, or make something split that way.",
           "plainLanguageDefinition": "To split in two, the way a single road forks to the left and the right.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1349.mp3?v=3bcac11d65dc",
           "examples": [
@@ -69342,10 +69275,16 @@
       "syllables": 4,
       "difficultyTier": 5,
       "frequencyRank": 1636040,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Medieval Latin expropriatus, made of ex-, out of, and Latin proprius, one's own, which is also behind proper and appropriate. Expropriated property is taken out of its owner's hands.",
+      "roots": [
+        "proprius"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "expropriate land",
+        "expropriated property",
+        "the government expropriated"
+      ],
       "audioUrl": "audio/words/620.mp3?v=13ebc65569de",
       "hookAudioUrl": "audio/hooks/620.mp3?v=459f19ac8cee",
       "senses": [
@@ -69354,7 +69293,7 @@
           "definition": "Use official power to take private land or assets from their owners, often for public projects.",
           "plainLanguageDefinition": "For a government to seize people's land, homes or businesses, often to put them to public use.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1351.mp3?v=222551dd1a01",
           "examples": [
@@ -69442,10 +69381,14 @@
       "syllables": 4,
       "difficultyTier": 3,
       "frequencyRank": 459768,
-      "etymology": null,
+      "etymology": "Formed in English in the late 1800s by joining extra-, outside, to the end of interpolate, to estimate between known values. To extrapolate is to estimate beyond them.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "extrapolate from",
+        "extrapolate the results",
+        "extrapolate beyond"
+      ],
       "audioUrl": "audio/words/621.mp3?v=c7f9e435b397",
       "hookAudioUrl": "audio/hooks/621.mp3?v=01f0e7f852ee",
       "senses": [
@@ -69538,10 +69481,16 @@
       "syllables": 2,
       "difficultyTier": 2,
       "frequencyRank": 229611,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From French gentil, well-born, which goes back to Latin gens, a clan or family, also the source of gentle and gentile. The mocking sense of prim or put-on grew in the 1800s.",
+      "roots": [
+        "gens"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "genteel poverty",
+        "shabby genteel",
+        "genteel manners"
+      ],
       "audioUrl": "audio/words/622.mp3?v=dcb2d5e6afaa",
       "hookAudioUrl": "audio/hooks/622.mp3?v=60c75f90a7ee",
       "senses": [
@@ -69550,7 +69499,7 @@
           "definition": "Polished in an upper-class way, sometimes so carefully that it seems prim or put on.",
           "plainLanguageDefinition": "Very proper and refined, in a fussy or upper-class way.",
           "senseOrder": 1,
-          "register": null,
+          "register": "old-fashioned",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1355.mp3?v=0e55fb6cb84d",
           "examples": [
@@ -69645,10 +69594,16 @@
       "syllables": 3,
       "difficultyTier": 1,
       "frequencyRank": 100927,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Ancient Greek heuriskein, to find, the verb behind eureka, I have found. The English form is irregular, since the Greek adjective was heuretikos.",
+      "roots": [
+        "heuriskein"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "availability heuristic",
+        "heuristics and biases",
+        "rely on heuristics"
+      ],
       "audioUrl": "audio/words/623.mp3?v=01ccfa9ef42b",
       "hookAudioUrl": "audio/hooks/623.mp3?v=10c71473fa60",
       "senses": [
@@ -69745,10 +69700,16 @@
       "syllables": 5,
       "difficultyTier": 3,
       "frequencyRank": 445749,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Latin incendiarius, fire-raising, from incendere, to set on fire, built on candere, to glow or be hot. Incense, burned for its scent, comes from the same verb.",
+      "roots": [
+        "candere"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "incendiary rhetoric",
+        "incendiary language",
+        "incendiary speeches"
+      ],
       "audioUrl": "audio/words/624.mp3?v=5cddc527a02b",
       "hookAudioUrl": "audio/hooks/624.mp3?v=94aff6c82a76",
       "senses": [
@@ -69817,11 +69778,11 @@
         {
           "senseId": 1400,
           "definition": "Filled with fuel or chemicals meant to set its target ablaze.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Meant to burn whatever it hits, like certain bombs, shells and bullets.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1400.mp3?v=88fae1eaca17",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1400.mp3?v=19c249fb9c7f",
           "examples": [],
           "distractors": []
         }
@@ -69864,12 +69825,16 @@
       "syllables": 4,
       "difficultyTier": 5,
       "frequencyRank": 1298870,
-      "etymology": null,
+      "etymology": "It first meant, spelled enterloper, a trader who poached on a chartered company's monopoly. It joins inter-, between, with loper, a runner, as in the old word landloper, a vagabond.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "unwelcome interloper",
+        "felt like an interloper",
+        "foreign interlopers"
+      ],
       "audioUrl": "audio/words/625.mp3?v=066244d7fffb",
-      "hookAudioUrl": "audio/hooks/625.mp3?v=bfb1e226800e",
+      "hookAudioUrl": "audio/hooks/625.mp3?v=711d7c4d572a",
       "senses": [
         {
           "senseId": 1360,
@@ -69952,7 +69917,7 @@
         }
       ],
       "mnemonics": [
-        "Interloper joins inter-, 'between', with -loper, from Dutch loper, 'runner': an interloper runs in among people who never invited them."
+        "Interloper joins inter-, 'between', with -loper, 'runner': an interloper runs in among people who never invited them."
       ]
     },
     {
@@ -69963,10 +69928,16 @@
       "syllables": 2,
       "difficultyTier": 1,
       "frequencyRank": 106596,
-      "etymology": null,
-      "roots": [],
+      "etymology": "From Latin junctura, a joint, from jungere, to join, the verb behind junction. It first meant a joining and later a point in the course of events.",
+      "roots": [
+        "jungere"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "critical juncture",
+        "at this juncture",
+        "crucial juncture"
+      ],
       "audioUrl": "audio/words/626.mp3?v=e567a6fa2e0c",
       "hookAudioUrl": "audio/hooks/626.mp3?v=1616be2528f0",
       "senses": [
@@ -69975,7 +69946,7 @@
           "definition": "A moment in the course of events, often one where much depends on what happens next.",
           "plainLanguageDefinition": "A moment in how things unfold, often one where a big choice has to be made.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1361.mp3?v=83fe4e7e3158",
           "examples": [
@@ -70030,11 +70001,11 @@
         {
           "senseId": 1401,
           "definition": "The spot where two pieces are fastened or fitted together.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "The spot where one part is joined to another, such as two boards or two lengths of pipe.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1401.mp3?v=7ba9decb1a41",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1401.mp3?v=6bea15c2dd83",
           "examples": [],
           "distractors": []
         }
@@ -70073,10 +70044,16 @@
       "syllables": 5,
       "difficultyTier": 2,
       "frequencyRank": 287027,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Built on Latin morari, to delay (from mora, a delay): Late Latin moratorius meant delaying, and modern Latin made its neuter form a noun.",
+      "roots": [
+        "morari"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "a moratorium on",
+        "declared a moratorium",
+        "temporary moratorium"
+      ],
       "audioUrl": "audio/words/627.mp3?v=b4aed5b57a0e",
       "hookAudioUrl": "audio/hooks/627.mp3?v=c23a8858d3c3",
       "senses": [
@@ -70145,11 +70122,11 @@
         {
           "senseId": 1402,
           "definition": "A legal grace period that lets debtors put off their payments for a time.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "An officially allowed pause in paying back debts, such as mortgage or loan payments.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1402.mp3?v=6471e8f1fd2c",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1402.mp3?v=fa2974feaa37",
           "examples": [],
           "distractors": []
         }
@@ -70188,10 +70165,16 @@
       "syllables": 3,
       "difficultyTier": 3,
       "frequencyRank": null,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin palpare meant \"to touch gently\"; its adjective palpabilis, \"able to be touched\", reached English through Middle French. A palpable mood feels solid enough to touch.",
+      "roots": [
+        "palpare"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "palpable tension",
+        "almost palpable",
+        "palpable excitement"
+      ],
       "audioUrl": "audio/words/628.mp3?v=c42f8290b3a2",
       "hookAudioUrl": "audio/hooks/628.mp3?v=17f3fe6b7c81",
       "senses": [
@@ -70260,11 +70243,11 @@
         {
           "senseId": 1403,
           "definition": "Physically present in a way that a hand could feel.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Solid or real enough that a hand could feel it, as a doctor feels a lump.",
           "senseOrder": 2,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1403.mp3?v=510fd8fddc01",
+          "audioUrl": "audio/definitions/1403.mp3?v=96b238bd9629",
           "examples": [],
           "distractors": []
         }
@@ -70315,10 +70298,16 @@
       "syllables": 2,
       "difficultyTier": 1,
       "frequencyRank": 128481,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Ancient Greek prassein, \"to do\", gave the noun praxis, \"action, doing\", which English took both straight from Greek and by way of Latin. Practical comes from the same verb.",
+      "roots": [
+        "prassein"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "theory and praxis",
+        "political praxis",
+        "feminist praxis"
+      ],
       "audioUrl": "audio/words/629.mp3?v=43410ae88de6",
       "hookAudioUrl": "audio/hooks/629.mp3?v=1e3ac5d3fed0",
       "senses": [
@@ -70327,7 +70316,7 @@
           "definition": "Ideas carried out in practice, as opposed to just worked out in theory.",
           "plainLanguageDefinition": "Turning what you know or believe into things you actually do.",
           "senseOrder": 1,
-          "register": null,
+          "register": "technical",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1369.mp3?v=bcfdf3252684",
           "examples": [
@@ -70382,11 +70371,11 @@
         {
           "senseId": 1388,
           "definition": "An established way of doing things that a group follows as a matter of course.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "A custom or settled way of doing things that a group keeps to.",
           "senseOrder": 2,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1388.mp3?v=3319afa49cab",
+          "audioUrl": "audio/definitions/1388.mp3?v=91fcfc83bf19",
           "examples": [],
           "distractors": []
         }
@@ -70417,10 +70406,16 @@
       "syllables": 4,
       "difficultyTier": 1,
       "frequencyRank": 118491,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin prae (\"before\") and rogare (\"to ask\") gave praerogativus, \"voting first\", and English took the noun through Anglo-Norman. Being asked for your vote first was a privilege, so the word came to mean a special right.",
+      "roots": [
+        "rogare"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "royal prerogative",
+        "exclusive prerogative",
+        "sole prerogative"
+      ],
       "audioUrl": "audio/words/630.mp3?v=4f2f20f2e8c6",
       "hookAudioUrl": "audio/hooks/630.mp3?v=ab57459ea958",
       "senses": [
@@ -70517,10 +70512,16 @@
       "syllables": 3,
       "difficultyTier": 1,
       "frequencyRank": 100146,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin semen, \"seed\", gave seminalis, \"of seed\", which came into English through Old French. A seminal work is a seed that later work grows from.",
+      "roots": [
+        "semen"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "seminal work",
+        "seminal paper",
+        "seminal study"
+      ],
       "audioUrl": "audio/words/631.mp3?v=a9acd1d6d8cc",
       "hookAudioUrl": "audio/hooks/631.mp3?v=5430fa7ebc4e",
       "senses": [
@@ -70529,7 +70530,7 @@
           "definition": "Breaking new ground in a way that strongly shapes later work in the same field.",
           "plainLanguageDefinition": "Being an early work that many later ones learned from and followed.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1371.mp3?v=b4143f113e6d",
           "examples": [
@@ -70589,11 +70590,11 @@
         {
           "senseId": 1389,
           "definition": "Relating to semen, the fluid that carries sperm.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "In biology, to do with the sperm-carrying fluid that males release.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1389.mp3?v=49a2733e20fa",
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1389.mp3?v=1dc07a8845b5",
           "examples": [],
           "distractors": []
         }
@@ -70636,10 +70637,13 @@
       "syllables": 3,
       "difficultyTier": 5,
       "frequencyRank": 1694594,
-      "etymology": null,
+      "etymology": "In Latin a sequester was a trustee who held disputed property for both sides. Late Latin made the verb sequestrare, \"to set aside for safekeeping\", which reached English through Old French.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "sequestered himself",
+        "sequester themselves"
+      ],
       "audioUrl": "audio/words/632.mp3?v=857076716968",
       "hookAudioUrl": "audio/hooks/632.mp3?v=dec15720f8a9",
       "senses": [
@@ -70708,22 +70712,22 @@
         {
           "senseId": 1390,
           "definition": "Hold a debtor's property under a court order until a claim is settled.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "In law, for a court to take charge of someone's goods until they settle what they owe.",
           "senseOrder": 2,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1390.mp3?v=6ce4aedb13cf",
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1390.mp3?v=2ef286958e50",
           "examples": [],
           "distractors": []
         },
         {
           "senseId": 1391,
           "definition": "Capture carbon dioxide or another gas and lock it away where it cannot reach the air.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "In science, to lock carbon dioxide away in rock, soil or plants so it stays out of the air.",
           "senseOrder": 3,
-          "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1391.mp3?v=b94dbab2d119",
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1391.mp3?v=80852dbb86e8",
           "examples": [],
           "distractors": []
         }
@@ -70754,10 +70758,14 @@
       "syllables": 3,
       "difficultyTier": 3,
       "frequencyRank": 385311,
-      "etymology": null,
+      "etymology": "Latin stipulari meant \"to demand a formal promise\", and English made stipulate from its past participle, stipulatus. What you stipulate is a term the other side must promise to meet.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "law stipulates",
+        "contract stipulates",
+        "expressly stipulated"
+      ],
       "audioUrl": "audio/words/633.mp3?v=658da90c23d5",
       "hookAudioUrl": "audio/hooks/633.mp3?v=c8fb000401ce",
       "senses": [
@@ -70766,7 +70774,7 @@
           "definition": "Set down in binding terms a specific condition that must be met.",
           "plainLanguageDefinition": "To make something a firm condition of a deal or a rule.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1376.mp3?v=d875075a2530",
           "examples": [
@@ -70826,11 +70834,11 @@
         {
           "senseId": 1392,
           "definition": "Agree, in a lawsuit or debate, to treat a fact as settled so no one needs to prove it.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "In court, to accept a fact as given so neither side has to prove it.",
           "senseOrder": 2,
-          "register": null,
+          "register": "technical",
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1392.mp3?v=03dad8cac85f",
+          "audioUrl": "audio/definitions/1392.mp3?v=58beddff54da",
           "examples": [],
           "distractors": []
         }
@@ -70865,10 +70873,16 @@
       "syllables": 3,
       "difficultyTier": 4,
       "frequencyRank": 750372,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin jugum, \"yoke\", gave jugare (\"to yoke\"), and with sub (\"under\") the verb subjugare: to put a people under the yoke like cattle. Conjugate is built on the same verb jugare.",
+      "roots": [
+        "jugum"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "subjugated peoples",
+        "subjugate women",
+        "completely subjugated"
+      ],
       "audioUrl": "audio/words/634.mp3?v=1c35bd960d23",
       "hookAudioUrl": "audio/hooks/634.mp3?v=888a2b643f60",
       "senses": [
@@ -70877,7 +70891,7 @@
           "definition": "Force a people or group under one's rule and keep them powerless.",
           "plainLanguageDefinition": "To take control of people by force and keep them down.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1379.mp3?v=ae0409be6228",
           "examples": [
@@ -70937,11 +70951,11 @@
         {
           "senseId": 1393,
           "definition": "Rank one goal or interest below another and let it give way.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To hold back one aim so that a more pressing one can come first.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1393.mp3?v=b2b1e132281d",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1393.mp3?v=356a5ed8bcfa",
           "examples": [],
           "distractors": []
         }
@@ -70996,10 +71010,16 @@
       "syllables": 2,
       "difficultyTier": 2,
       "frequencyRank": 287387,
-      "etymology": null,
-      "roots": [],
+      "etymology": "Latin subvertere, \"to overturn\", joins sub (\"from below\") and vertere (\"to turn\"), and English took it through Old French. Something subverted is tipped over from underneath.",
+      "roots": [
+        "vertere"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "subvert democracy",
+        "subvert the constitution",
+        "subvert the government"
+      ],
       "audioUrl": "audio/words/635.mp3?v=f89fac3eebca",
       "hookAudioUrl": "audio/hooks/635.mp3?v=6802eaf15528",
       "senses": [
@@ -71008,7 +71028,7 @@
           "definition": "Undercut the power of an established order, often by stealth.",
           "plainLanguageDefinition": "To work against a system or idea in hidden ways, trying to bring it down.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1381.mp3?v=ad2b8dfed6aa",
           "examples": [
@@ -71068,22 +71088,22 @@
         {
           "senseId": 1394,
           "definition": "Turn someone against their own loyalties or principles.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To lead a person away from their loyalty or beliefs.",
           "senseOrder": 2,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1394.mp3?v=9ec6f8520440",
+          "audioUrl": "audio/definitions/1394.mp3?v=186a16014949",
           "examples": [],
           "distractors": []
         },
         {
           "senseId": 1395,
           "definition": "Upend a familiar convention or what an audience expects to happen.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "To turn a usual pattern upside down, as a film does with a twist nobody saw coming.",
           "senseOrder": 3,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1395.mp3?v=f0f2ac27d7ed",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1395.mp3?v=69f4384d385c",
           "examples": [],
           "distractors": []
         }
@@ -71130,10 +71150,14 @@
       "syllables": 2,
       "difficultyTier": 3,
       "frequencyRank": 491410,
-      "etymology": null,
+      "etymology": "Latin tepere (\"to be warm\") gave tepidus, \"lukewarm\", which in Latin could also mean faint or listless; English borrowed it directly.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "tepid response",
+        "tepid support",
+        "tepid reception"
+      ],
       "audioUrl": "audio/words/636.mp3?v=e3b3b02bcd32",
       "hookAudioUrl": "audio/hooks/636.mp3?v=a7bd9a9aa8fa",
       "senses": [
@@ -71202,11 +71226,11 @@
         {
           "senseId": 1396,
           "definition": "Only faintly warm, as water is after standing for a while.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Barely warm, like coffee left on a desk for an hour.",
           "senseOrder": 2,
           "register": null,
-          "alsoMeans": false,
-          "audioUrl": "audio/definitions/1396.mp3?v=21d1c9991c0a",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1396.mp3?v=bc7e52b415a9",
           "examples": [],
           "distractors": []
         }
@@ -71253,10 +71277,14 @@
       "syllables": 3,
       "difficultyTier": 2,
       "frequencyRank": 314587,
-      "etymology": null,
+      "etymology": "Made in English from un- (\"not\") and fettered. A fetter, Old English feter, is a chain for the feet, and the word is related to foot.",
       "roots": [],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "unfettered access",
+        "unfettered discretion",
+        "unfettered capitalism"
+      ],
       "audioUrl": "audio/words/637.mp3?v=7199772e173b",
       "hookAudioUrl": "audio/hooks/637.mp3?v=16780f85a9a9",
       "senses": [
@@ -71265,7 +71293,7 @@
           "definition": "Free of any checks or restraints, so it can go as far as it will.",
           "plainLanguageDefinition": "Completely free, with no limits on what it can do.",
           "senseOrder": 1,
-          "register": null,
+          "register": "formal",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1386.mp3?v=744d51d5aa37",
           "examples": [
@@ -71325,11 +71353,11 @@
         {
           "senseId": 1397,
           "definition": "Not held by chains or leg irons.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Free of chains or shackles.",
           "senseOrder": 2,
           "register": null,
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1397.mp3?v=318ba48c000f",
+          "audioUrl": "audio/definitions/1397.mp3?v=790376c78b85",
           "examples": [],
           "distractors": []
         }
@@ -71384,10 +71412,16 @@
       "syllables": 2,
       "difficultyTier": 3,
       "frequencyRank": 586816,
-      "etymology": null,
-      "roots": [],
+      "etymology": "It goes back to Latin viridis (\"green\"), through Old French vert and the verb verdoier, \"to be green\", whose present participle became Middle French verdoyant.",
+      "roots": [
+        "viridis"
+      ],
       "watchOut": null,
-      "pairings": [],
+      "pairings": [
+        "verdant hills",
+        "verdant valley",
+        "verdant fields"
+      ],
       "audioUrl": "audio/words/638.mp3?v=e5ca15fc2389",
       "hookAudioUrl": "audio/hooks/638.mp3?v=2fb8cd7cc8f5",
       "senses": [
@@ -71396,7 +71430,7 @@
           "definition": "Lush and green with plants that are growing well.",
           "plainLanguageDefinition": "Bright green and full of growing grass and trees.",
           "senseOrder": 1,
-          "register": null,
+          "register": "literary",
           "alsoMeans": false,
           "audioUrl": "audio/definitions/1387.mp3?v=588a57918368",
           "examples": [
@@ -71456,11 +71490,11 @@
         {
           "senseId": 1398,
           "definition": "Having the fresh green color of young leaves.",
-          "plainLanguageDefinition": null,
+          "plainLanguageDefinition": "Bright green, the shade of spring growth.",
           "senseOrder": 2,
-          "register": null,
+          "register": "literary",
           "alsoMeans": false,
-          "audioUrl": "audio/definitions/1398.mp3?v=8f0661ed81fc",
+          "audioUrl": "audio/definitions/1398.mp3?v=a84a2025dcee",
           "examples": [],
           "distractors": []
         }
