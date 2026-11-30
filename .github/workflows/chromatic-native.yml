@@ -1,0 +1,173 @@
+# Visual tests for the native Storybook (.rnstorybook) on iOS and Android.
+#
+# This builds Storybook as a release app for each platform and uploads both to
+# the Chromatic project little-lexicon-mobile. Chromatic installs them on its
+# own iOS simulator and Android emulator and snapshots every story. The web
+# Storybook has its own workflow (chromatic.yml) and its own project.
+#
+# Turn this on by adding the CHROMATIC_MOBILE_PROJECT_TOKEN secret (the mobile
+# project's token, from Manage > Configure in Chromatic) and setting the
+# repository variable CHROMATIC_NATIVE_ENABLED to "true". Until then every job
+# is skipped, so the workflow is safe to merge early.
+#
+# Things that differ from the web workflow:
+# - TurboSnap does not work for React Native, so each run captures every story
+#   on both platforms (about 400 snapshots). The path filter below skips
+#   changes that cannot change a story, such as word content and docs.
+# - iOS needs a macOS runner. The build takes about 5 to 10 minutes.
+# - Chromatic posts its own "UI Tests: little-lexicon-mobile" status. The main
+#   ruleset does not require it, so it does not block merges.
+name: Chromatic (native)
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'src/content/**'
+      - 'pipeline/**'
+      - 'supabase/**'
+      - 'docs/**'
+      - 'tasks/**'
+      - 'public/**'
+      - '**/*.md'
+  pull_request:
+    paths-ignore:
+      - 'src/content/**'
+      - 'pipeline/**'
+      - 'supabase/**'
+      - 'docs/**'
+      - 'tasks/**'
+      - 'public/**'
+      - '**/*.md'
+
+# A new push to a pull request makes the older run's snapshots useless, so
+# cancel it. Runs on main always finish, because they set the baselines.
+concurrency:
+  group: chromatic-native-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build-ios:
+    name: Build native Storybook (iOS)
+    # A pull request from a fork cannot read repository secrets, so it could not
+    # upload what it builds.
+    if: >-
+      vars.CHROMATIC_NATIVE_ENABLED == 'true' &&
+      (github.event_name == 'push' ||
+       github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: macos-26
+    permissions:
+      contents: read
+    env:
+      # pod install fails with an encoding error without a UTF-8 locale, and the
+      # CLI then reports only that the .xcworkspace is missing.
+      LANG: en_US.UTF-8
+      LC_ALL: en_US.UTF-8
+    steps:
+      - uses: actions/checkout@v7
+      # Pinned so a change in the runner's default Xcode cannot change the build.
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_26.6.app
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      # The CLI runs expo prebuild without --clean, so ios/Pods from an earlier
+      # run is reused when the native dependencies have not changed.
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cocoapods
+            ios/Pods
+          key: pods-${{ runner.os }}-${{ hashFiles('package-lock.json', 'app.json') }}
+          restore-keys: pods-${{ runner.os }}-
+      - name: Build iOS Storybook
+        run: npx chromatic react-native-build --platform=ios --output-dir=build
+      - name: Show build log on failure
+        if: failure()
+        run: tail -n 200 build/*.log || true
+      # An artifact does not keep file modes, and the simulator will not launch
+      # an app whose executable lost its executable bit. A tar file keeps them.
+      - name: Pack the app
+        run: tar -cf build/storybook-app.tar -C build storybook.app
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ios-build
+          path: build/storybook-app.tar
+          retention-days: 1
+
+  build-android:
+    name: Build native Storybook (Android)
+    if: >-
+      vars.CHROMATIC_NATIVE_ENABLED == 'true' &&
+      (github.event_name == 'push' ||
+       github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      # React Native 0.81 builds with JDK 17. The runner's default JDK is newer.
+      - name: Use JDK 17
+        run: echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - uses: actions/cache@v6
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ runner.os }}-${{ hashFiles('package-lock.json', 'app.json') }}
+          restore-keys: gradle-${{ runner.os }}-
+      # Chromatic's emulators run x86_64, which the CLI always builds.
+      - name: Build Android Storybook
+        run: npx chromatic react-native-build --platform=android --output-dir=build
+      - name: Show build log on failure
+        if: failure()
+        run: tail -n 200 build/*.log || true
+      - uses: actions/upload-artifact@v7
+        with:
+          name: android-build
+          path: build/storybook.apk
+          retention-days: 1
+
+  chromatic:
+    name: Visual tests (native)
+    needs: [build-ios, build-android]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Chromatic picks a baseline from git history. A shallow clone leaves
+          # it with nothing to compare against, so every story reads as new.
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v8
+        with:
+          name: ios-build
+          path: artifacts
+      - uses: actions/download-artifact@v8
+        with:
+          name: android-build
+          path: storybook-static
+      # The CLI looks for storybook.app and storybook.apk side by side.
+      - name: Unpack the app
+        run: tar -xf artifacts/storybook-app.tar -C storybook-static
+      - name: Publish to Chromatic
+        # The project token alone picks the project. The projectId in
+        # chromatic.config.json (the web project) is used only with a user token.
+        env:
+          CHROMATIC_PROJECT_TOKEN: ${{ secrets.CHROMATIC_MOBILE_PROJECT_TOKEN }}
+        # Visual changes wait for review in Chromatic and do not fail this job.
+        # A story that fails to render still fails it.
+        run: npx chromatic --storybook-build-dir=storybook-static --exit-zero-on-changes

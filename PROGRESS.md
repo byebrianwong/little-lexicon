@@ -5056,3 +5056,59 @@ search icon on every Words story (on the Discover, Saved and Learning
 samples checked, the icon was the only change), the new notes and links on
 the All words stories, and the 4 new stories. Brian accepted all 44 on
 2026-11-17.
+
+## Native visual tests on Chromatic (2026-11-30)
+
+Added `.github/workflows/chromatic-native.yml`. It builds the native Storybook
+(`.rnstorybook`) as a release app for iOS and for Android, then uploads both to
+the Chromatic project `little-lexicon-mobile`
+(`Project:6af0397eb3555c8f5f0cec1e`). Chromatic runs the apps on its own iOS
+simulator and Android emulator and snapshots every story. The web Storybook
+workflow and its project are unchanged.
+
+### How it runs
+
+- Three jobs: `Build native Storybook (iOS)` on `macos-26` with Xcode 26.6,
+  `Build native Storybook (Android)` on `ubuntu-latest` with JDK 17, and
+  `Visual tests (native)`, which uploads both with
+  `npx chromatic --storybook-build-dir=storybook-static --exit-zero-on-changes`.
+  This follows Chromatic's React Native CI guide.
+- The build commands are the ones the spike ran on this Mac
+  (`npx chromatic react-native-build --platform=...`). The CLI sets the
+  Storybook environment variables itself, including the capture host, so
+  `metro.config.js` did not change.
+- The iOS app is packed as a tar file between jobs, because an artifact drops
+  file modes and the app's executable would lose its executable bit.
+- The project token picks the project. The CLI uses the `projectId` in
+  `chromatic.config.json` (the web project) only together with a user token, so
+  no second config file is needed.
+- It is off until the repository has the `CHROMATIC_MOBILE_PROJECT_TOKEN` secret
+  and the variable `CHROMATIC_NATIVE_ENABLED` set to `true`. Fork pull requests
+  are skipped, as on the web workflow.
+- Changes only to word content, the pipeline, Supabase, docs, tasks, `public/`
+  or Markdown do not start it. Stories use fixed fixtures
+  (`src/stories/sampleCorpus.ts`), not `src/content/words.json`.
+- Older runs on the same pull request are cancelled. Runs on main always
+  finish, because they set the baselines.
+- Visual changes do not fail the job. A story that fails to render does.
+
+### Not checked yet
+
+- No run has happened. The workflow passed actionlint 1.7.12 and shellcheck,
+  and every action input was checked by hand against that tag's `action.yml`
+  (actionlint has no input data for the v6, v7 and v8 actions).
+- Whether the mobile project has React Native turned on. The public API does
+  not show it. If it is off, the upload fails because the CLI treats the
+  project as a web Storybook and looks for `iframe.html`. Chromatic's guide says
+  to contact support if the React Native option is missing.
+- The builds have run only on this Mac, not on GitHub's runners.
+- Play functions do not run on a device, so the 66 stories that have one are
+  captured in their starting state. About a quarter of the native snapshots
+  repeat another story exactly (see the spike notes above).
+
+### For the next step
+
+- Each run is about 400 snapshots (201 stories on 2 platforms), with no
+  TurboSnap. Watch the account's usage after the first week.
+- Chromatic will post `UI Tests: little-lexicon-mobile` on each commit. The
+  main ruleset does not require it. Making it required is a separate decision.
