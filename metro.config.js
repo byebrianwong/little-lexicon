@@ -39,6 +39,15 @@ if (process.env.EXPO_PUBLIC_STORYBOOK_ENABLED === 'true') {
       '.rnstorybook/mocks/ActivityIndicator.tsx',
     ),
   };
+  // Only in a capture build: text fields hide the cursor and do not open the
+  // keyboard, both of which changed from one Chromatic build to the next.
+  // Browsing Storybook on a phone keeps the real TextInput.
+  if (process.env.STORYBOOK_DISABLE_UI === 'true') {
+    stubs['./Libraries/Components/TextInput/TextInput'] = path.resolve(
+      __dirname,
+      '.rnstorybook/mocks/TextInput.tsx',
+    );
+  }
   const resolveRequest = appConfig.resolver.resolveRequest;
   appConfig.resolver.resolveRequest = (context, moduleName, platform) =>
     stubs[moduleName]

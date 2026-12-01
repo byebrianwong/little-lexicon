@@ -5129,6 +5129,33 @@ Times with nothing cached: Android 9.5 minutes, iOS 20 to 24 minutes, upload
 and capture about 3 minutes. Chromatic's CLI 18.9.4 asks for Node 22 or later
 and warns on Node 20, which these jobs use like the rest of CI. It worked.
 
+Build 2 showed 9 changed snapshots with no story changes. All were noise
+between two captures of the same screen:
+
+- 6 were the blinking text cursor in a focused field.
+- 2 were the iOS keyboard. In build 1 the simulator showed its one-time
+  "slide to type" tip instead of the keys.
+- 2 were Android Home stories where build 1 drew the right-hand hints cut off
+  ("no" instead of "no timer", "Regular to" instead of "Regular to Expert").
+  Build 2 drew them in full. Not fixed and not explained. Watch for it: it
+  could be a real first-launch layout bug on Android.
+
+For the first two, a capture build (the CLI sets `STORYBOOK_DISABLE_UI`) now
+swaps React Native's TextInput, through `metro.config.js`, for
+`.rnstorybook/mocks/TextInput.tsx`. That renders the real TextInput with
+`caretHidden` and `showSoftInputOnFocus={false}`. Fields still take focus, so
+focus styles stay. Storybook browsing on a phone and the app are unchanged.
+Checked by bundling both ways: only the capture bundle contains the stub.
+
+Build 2 was still recorded against GitHub's merge commit, because the CLI
+reads `GITHUB_SHA` whatever is checked out. The upload step now sets
+`CHROMATIC_SHA`, `CHROMATIC_BRANCH` and `CHROMATIC_SLUG`. Both of the first
+two must be set for the CLI to use either.
+
+To use fewer snapshots, the workflow now runs only when a file that can change
+a story changes (an allowlist under `on:`), instead of skipping a list of
+folders. Tests, `app/` routes and other workflows no longer start it.
+
 Still true: play functions do not run on a device, so the 66 stories that have
 one are captured in their starting state. About a quarter of the native
 snapshots repeat another story exactly (see the spike notes above).
