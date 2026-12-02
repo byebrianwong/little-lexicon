@@ -5156,14 +5156,31 @@ To use fewer snapshots, the workflow now runs only when a file that can change
 a story changes (an allowlist under `on:`), instead of skipping a list of
 folders. Tests, `app/` routes and other workflows no longer start it.
 
+Build 3 (commit 56ea58a) confirmed both fixes. The build and its
+`UI Tests: little-lexicon-mobile` status landed on the branch commit, and the
+text-field stories show no cursor and no keyboard. Its 11 changes against
+build 1 were all those fixes, plus the Android Home hint drawn in full again.
+
+Pull requests now run the native tests only while they have the
+`native-visual` label (Brian chose this on 2026-12-01). Every push to main
+still runs, so main always has baselines. Adding the label starts a run, and
+each later push to that pull request runs again. A run that will skip (no
+label, or another label was just added) gets its own concurrency group, so it
+cannot cancel a real run in progress. Without the label, a mobile-only
+regression shows up on main after merging. The web Storybook still tests
+every pull request.
+
 Still true: play functions do not run on a device, so the 66 stories that have
 one are captured in their starting state. About a quarter of the native
 snapshots repeat another story exactly (see the spike notes above).
 
 ### For the next step
 
-- Each run is about 400 snapshots (201 stories on 2 platforms), with no
+- Each run is about 410 snapshots (205 stories on 2 platforms), with no
   TurboSnap. Watch the account's usage after the first week.
+- About 100 snapshots a run repeat another story exactly (play-function
+  stories captured in their starting state). Turning those off on native only,
+  per story, is the next way to cut usage.
 - Chromatic posts `UI Tests: little-lexicon-mobile` on each commit it builds.
   The main ruleset does not require it. Making it required is a separate
   decision.
