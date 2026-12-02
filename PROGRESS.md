@@ -5056,3 +5056,134 @@ search icon on every Words story (on the Discover, Saved and Learning
 samples checked, the icon was the only change), the new notes and links on
 the All words stories, and the 4 new stories. Brian accepted all 44 on
 2026-11-17.
+
+## Native visual tests on Chromatic (2026-11-30)
+
+Added `.github/workflows/chromatic-native.yml`. It builds the native Storybook
+(`.rnstorybook`) as a release app for iOS and for Android, then uploads both to
+the Chromatic project `little-lexicon-mobile`
+(`Project:6af0397eb3555c8f5f0cec1e`). Chromatic runs the apps on its own iOS
+simulator and Android emulator and snapshots every story. The web Storybook
+workflow and its project are unchanged.
+
+### How it runs
+
+- Three jobs: `Build native Storybook (iOS)` on `macos-26` with Xcode 26.6,
+  `Build native Storybook (Android)` on `ubuntu-latest` with JDK 17, and
+  `Visual tests (native)`, which uploads both with
+  `npx chromatic --storybook-build-dir=storybook-static --exit-zero-on-changes`.
+  This follows Chromatic's React Native CI guide.
+- The build commands are the ones the spike ran on this Mac
+  (`npx chromatic react-native-build --platform=...`). The CLI sets the
+  Storybook environment variables itself, including the capture host, so
+  `metro.config.js` did not change.
+- The iOS app is packed as a tar file between jobs, because an artifact drops
+  file modes and the app's executable would lose its executable bit.
+- The project token picks the project. The CLI uses the `projectId` in
+  `chromatic.config.json` (the web project) only together with a user token, so
+  no second config file is needed.
+- It is off until the repository has the `CHROMATIC_MOBILE_PROJECT_TOKEN` secret
+  and the variable `CHROMATIC_NATIVE_ENABLED` set to `true`. Fork pull requests
+  are skipped, as on the web workflow.
+- Changes only to word content, the pipeline, Supabase, docs, tasks, `public/`
+  or Markdown do not start it. Stories use fixed fixtures
+  (`src/stories/sampleCorpus.ts`), not `src/content/words.json`.
+- Older runs on the same pull request are cancelled. Runs on main always
+  finish, because they set the baselines.
+- Visual changes do not fail the job. A story that fails to render does.
+
+### First runs
+
+Chromatic build 1 of the mobile project passed on 2026-11-30: 205 stories on
+iOS 26.5 and Android 36, none broken. Being the first build, Chromatic accepted
+every snapshot as a baseline. The Home story was looked at on both platforms:
+Newsreader, the paper background and the layout are right. So the project does
+have React Native turned on.
+
+Two problems came up on the way, both fixed in this PR:
+
+- **The Android build ran out of Gradle memory and then stalled.** The Expo
+  template gives Gradle's daemon 2 GB of heap and 512 MB of metaspace. During
+  the release lint check (`lintVitalAnalyzeRelease`), Gradle logged "running
+  out of JVM Metaspace", three lint tasks failed, and the build then made no
+  progress. The first run sat for 68 minutes before it was cancelled. The
+  workflow now writes an init script to `~/.gradle/init.d` that turns off the
+  `lintVital*` tasks, and sets `org.gradle.jvmargs=-Xmx6g
+  -XX:MaxMetaspaceSize=1g` in `~/.gradle/gradle.properties`. Both live on the
+  runner only. The app's Android project is not changed. Lint has no effect on
+  what a story looks like.
+- **The build was recorded against GitHub's merge commit.** On a pull request,
+  `actions/checkout` checks out a temporary merge commit, and the plain
+  Chromatic CLI reports that commit. So the mobile project's
+  `UI Tests: little-lexicon-mobile` status did not reach the pull request. The
+  three jobs now check out `github.event.pull_request.head.sha`. The web
+  workflow does not have this problem because `chromaui/action` handles it.
+
+The CLI sends all Xcode and Gradle output to a log file, so the job log showed
+nothing for an hour. `.github/scripts/chromatic-native-build.sh` now runs the
+CLI in the background and prints the end of that log every minute. When a
+build fails, times out or is cancelled, the log is printed and kept as an
+artifact for 7 days.
+
+Times with nothing cached: Android 9.5 minutes, iOS 20 to 24 minutes, upload
+and capture about 3 minutes. Chromatic's CLI 18.9.4 asks for Node 22 or later
+and warns on Node 20, which these jobs use like the rest of CI. It worked.
+
+Build 2 showed 9 changed snapshots with no story changes. All were noise
+between two captures of the same screen:
+
+- 6 were the blinking text cursor in a focused field.
+- 2 were the iOS keyboard. In build 1 the simulator showed its one-time
+  "slide to type" tip instead of the keys.
+- 2 were Android Home stories where build 1 drew the right-hand hints cut off
+  ("no" instead of "no timer", "Regular to" instead of "Regular to Expert").
+  Build 2 drew them in full. Not fixed and not explained. Watch for it: it
+  could be a real first-launch layout bug on Android.
+
+For the first two, a capture build (the CLI sets `STORYBOOK_DISABLE_UI`) now
+swaps React Native's TextInput, through `metro.config.js`, for
+`.rnstorybook/mocks/TextInput.tsx`. That renders the real TextInput with
+`caretHidden` and `showSoftInputOnFocus={false}`. Fields still take focus, so
+focus styles stay. Storybook browsing on a phone and the app are unchanged.
+Checked by bundling both ways: only the capture bundle contains the stub.
+
+Build 2 was still recorded against GitHub's merge commit, because the CLI
+reads `GITHUB_SHA` whatever is checked out. The upload step now sets
+`CHROMATIC_SHA`, `CHROMATIC_BRANCH` and `CHROMATIC_SLUG`. Both of the first
+two must be set for the CLI to use either.
+
+To use fewer snapshots, the workflow now runs only when a file that can change
+a story changes (an allowlist under `on:`), instead of skipping a list of
+folders. Tests, `app/` routes and other workflows no longer start it.
+
+Build 3 (commit 56ea58a) confirmed both fixes. The build and its
+`UI Tests: little-lexicon-mobile` status landed on the branch commit, and the
+text-field stories show no cursor and no keyboard. Its 11 changes against
+build 1 were all those fixes, plus the Android Home hint drawn in full again.
+
+Pull requests now run the native tests only while they have the
+`native-visual` label (Brian chose this on 2026-12-01). Every push to main
+still runs, so main always has baselines. Adding the label starts a run, and
+each later push to that pull request runs again. A run that will skip (no
+label, or another label was just added) gets its own concurrency group, so it
+cannot cancel a real run in progress. Without the label, a mobile-only
+regression shows up on main after merging. The web Storybook still tests
+every pull request.
+
+Still true: play functions do not run on a device, so the 66 stories that have
+one are captured in their starting state. About a quarter of the native
+snapshots repeat another story exactly (see the spike notes above).
+
+### For the next step
+
+- Each run is about 410 snapshots (205 stories on 2 platforms), with no
+  TurboSnap. Watch the account's usage after the first week.
+- About 100 snapshots a run repeat another story exactly (play-function
+  stories captured in their starting state). Turning those off on native only,
+  per story, is the next way to cut usage.
+- Chromatic posts `UI Tests: little-lexicon-mobile` on each commit it builds.
+  The main ruleset does not require it. Making it required is a separate
+  decision.
+- The iOS build is the slow job. If it stays near 20 minutes once CocoaPods is
+  cached, caching Xcode's derived data is the next thing to try. The CLI builds
+  into a temporary folder, which makes that harder.
