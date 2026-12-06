@@ -3,6 +3,7 @@
 
 import { create } from 'zustand';
 import { backend, type AuthSession } from '@/lib/backend';
+import { cancelWordReminders } from '@/lib/notifications';
 
 type AuthStatus = 'loading' | 'signedIn' | 'signedOut';
 
@@ -30,6 +31,10 @@ export const useAuthStore = create<AuthState>((set, get) => ({
   },
 
   signOut: async () => {
+    // The reminders show this account's words and open its saved list.
+    await cancelWordReminders().catch((e: unknown) => {
+      console.warn('auth: could not cancel the word reminders at sign-out', e);
+    });
     await backend.signOut();
     set({ session: null, status: 'signedOut' });
   },

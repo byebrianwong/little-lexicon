@@ -89,6 +89,7 @@ export default function RootLayout() {
               <Stack.Screen name="practice" options={fullScreen} />
               <Stack.Screen name="speed" options={fullScreen} />
               <Stack.Screen name="summary" options={fullScreen} />
+              <Stack.Screen name="word/[id]" options={fullScreen} />
             </Stack>
           </View>
         </QueryClientProvider>
