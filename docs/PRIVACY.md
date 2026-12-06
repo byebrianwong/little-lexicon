@@ -41,7 +41,7 @@ do not send your broader history. These calls are limited per user per day.
   your Little Lexicon data and signs you out. Your sign-in itself is kept,
   because it also works for other apps from the same developer. To have the
   sign-in removed as well, contact us.
-- **Notifications.** Daily reminders are opt-in and local to your device.
+- **Notifications.** Daily reminders are opt-in and local to your device. Each one shows a word from the app, chosen on your device from your saved and learning words; nothing about them is sent to a server.
 
 ## Data location and retention
 

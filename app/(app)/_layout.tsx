@@ -1,11 +1,14 @@
 import { Redirect, Tabs } from 'expo-router';
 import { useAuthStore } from '@/features/auth/authStore';
+import { useReminderTaps, useWordReminders } from '@/features/reminders/useWordReminders';
 import { TabBar, useIsWide } from '@/components/TabBar';
 import { colors } from '@/theme/colors';
 
 export default function AppLayout() {
   const status = useAuthStore((s) => s.status);
   const wide = useIsWide();
+  useWordReminders();
+  useReminderTaps();
   if (status === 'signedOut') return <Redirect href="/(auth)/sign-in" />;
 
   return (
