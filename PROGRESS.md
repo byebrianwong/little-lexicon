@@ -5187,3 +5187,78 @@ snapshots repeat another story exactly (see the spike notes above).
 - The iOS build is the slow job. If it stays near 20 minutes once CocoaPods is
   cached, caching Xcode's derived data is the next thing to try. The CLI builds
   into a temporary folder, which makes that harder.
+
+## Daily reminders show a word (2026-12-06)
+
+The daily reminder used to say "Time for your words" every day. Each one now
+shows a word: the word as the title, a short line above it ("From your
+words" or "New word"), then the part of speech, the definition and an
+example. Tapping it opens a new word page (`app/word/[id].tsx`). It has two
+buttons: Save adds the word to the saved list, and Hear plays its
+pronunciation. Both open the app. Brian asked for this after seeing a
+similar notification from another vocabulary app, and chose the mix of
+words, keeping the single reminder (no new setting) and all three actions.
+
+### What it does
+
+- Which word: two days in every three show a word the learner has started,
+  soonest due first, and the third shows a new word. New words are saved
+  words not yet started (oldest save first), then a draw weighted toward the
+  learner's tier (the Discover feed's `orderFeed`). A learner with nothing
+  started gets a new word every day. Known and suspended words are skipped,
+  and the last 30 reminder words are not repeated.
+- Scheduling: local notifications cannot change after they are scheduled, so
+  the app schedules one dated notification per day for the next 30 days
+  (`REMINDER_DAYS`), each with its own word, and replaces the batch when the
+  app opens, when it comes back after an hour or more, and when the reminder
+  time or level changes (`useWordReminders`, mounted in the tab layout).
+  What was scheduled is kept in AsyncStorage (`little_lexicon.reminders.v1`)
+  so the next refresh knows which words were already shown.
+- Signing out cancels the reminders, since they show that account's words.
+- Android gets a "Daily word" notification channel. Android shows the whole
+  body when the notification is expanded (expo-notifications uses
+  BigTextStyle), and iOS shows it on a long press.
+
+### Files
+
+- `src/features/reminders/wordReminders.ts` (pure, tested): word picks,
+  notification text, fire times, history and tap targets.
+- `src/features/reminders/refresh.ts`: gathers the inputs and schedules.
+- `src/features/reminders/useWordReminders.ts`: the refresh and tap hooks.
+- `src/lib/notifications.ts`: the expo-notifications calls (channel, Save and
+  Hear category, schedule, cancel, tap listener). The old repeating reminder
+  (`little-lexicon-daily-reminder`) is cancelled the first time this runs.
+- `src/features/word/WordPageView.tsx` and its stories.
+
+### Decisions
+
+- The buttons open the app rather than acting in the background. Saving
+  needs the signed-in backend, and expo-notifications cannot play audio
+  with the app closed.
+- Hear respects the Sound setting. With sound off, the page says so instead
+  of playing.
+- Reminders now follow the profile's reminder hour on any signed-in device
+  that already has notification permission. Before, only the device where
+  the hour was chosen scheduled one. Permission is still only requested from
+  Settings.
+- If the app is not opened for 30 days, the reminders stop until it is opened
+  again. A repeating trigger cannot start at a future date, so there is no
+  generic fallback after the batch.
+
+### Verified
+
+- `npx tsc --noEmit`, `npx eslint app src` and `npx jest` (45 suites, 479
+  tests, 21 of them new) pass.
+- Web (demo mode, 400 px wide): `/word/483?action=save` shows pathos with
+  "Saved for later." and the Save control turns to Saved. Loading the page
+  directly logs no console errors.
+
+### Not checked
+
+- Notifications were not run on a device or simulator from this cloud
+  session. To check: in a development build (Expo Go on Android does not
+  support expo-notifications since SDK 53), set a reminder hour a few minutes
+  ahead by temporarily editing `REMINDER_HOURS`, close the app, and tap the
+  notification and each button.
+- The new Storybook stories (Screens/Word page) were not run through
+  Chromatic.

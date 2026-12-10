@@ -9,7 +9,8 @@ import { backend } from '@/lib/backend';
 import { loadContent } from '@/lib/content';
 import { confirmDestructive, showMessage } from '@/lib/dialogs';
 import { isDemoMode } from '@/lib/env';
-import { scheduleDailyReminder, cancelDailyReminder } from '@/lib/notifications';
+import { cancelWordReminders, requestPermission } from '@/lib/notifications';
+import { refreshWordReminders } from '@/features/reminders/refresh';
 
 export default function Settings() {
   const profile = useProfile();
@@ -24,19 +25,29 @@ export default function Settings() {
   const p = profile.data;
 
   if (!p) return <SettingsLoading />;
+  const levelEstimate = p.levelEstimate;
 
   async function setReminder(hour: number | null) {
     if (hour === null) {
-      await cancelDailyReminder();
       update.mutate({ reminderHour: null });
+      try {
+        await cancelWordReminders();
+      } catch (e) {
+        console.warn('settings: could not cancel the word reminders', e);
+      }
       return;
     }
-    const ok = await scheduleDailyReminder(hour);
-    if (!ok) {
+    if (!(await requestPermission())) {
       showMessage('Reminders off', 'Enable notifications for this app to get daily reminders.');
       return;
     }
     update.mutate({ reminderHour: hour });
+    try {
+      await refreshWordReminders(hour, levelEstimate);
+    } catch (e) {
+      console.warn('settings: could not schedule the word reminders', e);
+      showMessage('Reminders not set', 'Could not schedule your daily word. Please try again.');
+    }
   }
 
   async function exportData() {

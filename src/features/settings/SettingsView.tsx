@@ -189,7 +189,7 @@ export function SettingsView({
       </Section>
 
       <Section label="Daily reminder" className="mt-10">
-        <Muted>A gentle local nudge to keep your streak.</Muted>
+        <Muted>One word a day: one you are learning, or now and then a new one.</Muted>
         <ChoiceGroup className="mt-3">
           <Choice
             label="Off"
