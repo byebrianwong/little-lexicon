@@ -128,7 +128,7 @@
       "partOfSpeech": "adjective",
       "ipa": "/əˈbɛrənt/",
       "syllables": 3,
-      "difficultyTier": 1,
+      "difficultyTier": 2,
       "frequencyRank": 200302,
       "etymology": "From Latin aberrare (\"to go astray\"), from ab (\"away\") and errare (\"to wander\"), the verb that also gives err.",
       "roots": [
@@ -349,7 +349,7 @@
       "partOfSpeech": "verb",
       "ipa": "/əbˈsteɪn/",
       "syllables": 2,
-      "difficultyTier": 1,
+      "difficultyTier": 2,
       "frequencyRank": 197583,
       "etymology": "Latin joined abs (\"away\") and tenere (\"to hold\") into abstinere, to keep yourself away from something; English took the word over through Old French.",
       "roots": [
@@ -5943,7 +5943,7 @@
       "partOfSpeech": "adjective",
       "ipa": "/kənˈsɪliəˌtɔri/",
       "syllables": 6,
-      "difficultyTier": 1,
+      "difficultyTier": 2,
       "frequencyRank": 198446,
       "etymology": "Goes back to Latin conciliare, to bring together or win over, from concilium, a council or meeting; reconcile comes from the same verb.",
       "roots": [
@@ -14637,7 +14637,7 @@
       "partOfSpeech": "verb",
       "ipa": "/ɡoʊd/",
       "syllables": 1,
-      "difficultyTier": 3,
+      "difficultyTier": 4,
       "frequencyRank": 582480,
       "etymology": "From Old English gad, a pointed stick for driving cattle. The Lombards, an early Germanic people, had a related word for a spear.",
       "roots": [],
@@ -18447,7 +18447,7 @@
       "partOfSpeech": "adjective",
       "ipa": "/aɪˈtɪnərənt/",
       "syllables": 4,
-      "difficultyTier": 1,
+      "difficultyTier": 2,
       "frequencyRank": 204684,
       "etymology": "From Late Latin itinerari (\"to travel\"), from iter (\"journey, road\"), whose stem itiner- also gives itinerary.",
       "roots": [
@@ -21012,7 +21012,7 @@
       "partOfSpeech": "adjective",
       "ipa": "/ˈneɪsənt/",
       "syllables": 2,
-      "difficultyTier": 1,
+      "difficultyTier": 2,
       "frequencyRank": 198098,
       "etymology": "From Latin nascens, \"being born\", a form of nasci (\"to be born\"), the verb behind natal and native: a nascent thing has only just come into being.",
       "roots": [
@@ -32140,7 +32140,7 @@
       "partOfSpeech": "adjective",
       "ipa": "/tɝs/",
       "syllables": 1,
-      "difficultyTier": 2,
+      "difficultyTier": 3,
       "frequencyRank": 330863,
       "etymology": "From Latin tersus (\"wiped off, tidy\"), from tergere (\"to wipe\"), the verb also behind detergent. In English it first meant polished or neat, and later brief and spare.",
       "roots": [
@@ -32781,7 +32781,7 @@
       "partOfSpeech": "adjective",
       "ipa": "/ˈtɝdʒɪd/",
       "syllables": 2,
-      "difficultyTier": 4,
+      "difficultyTier": 5,
       "frequencyRank": 1039060,
       "etymology": "From Latin turgidus (\"swollen\"), from turgere (\"to swell\"). The word moved from swollen body parts to writing that is swollen with grand, heavy language.",
       "roots": [],
@@ -38160,7 +38160,7 @@
       "partOfSpeech": "noun",
       "ipa": "/kaɪˈmɪrə/",
       "syllables": 3,
-      "difficultyTier": 3,
+      "difficultyTier": 4,
       "frequencyRank": 578257,
       "etymology": "From Ancient Greek Chimaira, the fire-breathing monster of myth, a name that meant \"she-goat\"; it came to English through Latin and French. English later used the name for any wild fancy that cannot come true.",
       "roots": [],
@@ -39739,7 +39739,7 @@
       "partOfSpeech": "adjective",
       "ipa": "/ˈdɪsəˌlut/",
       "syllables": 3,
-      "difficultyTier": 3,
+      "difficultyTier": 4,
       "frequencyRank": 584418,
       "etymology": "From Latin dissolutus, 'loose, lax', a form of dissolvere, 'to unfasten', which is built on solvere, 'to loosen'. A dissolute life has slipped its moral ties.",
       "roots": [
@@ -53716,7 +53716,7 @@
       "partOfSpeech": "noun",
       "ipa": "/pik/",
       "syllables": 1,
-      "difficultyTier": 3,
+      "difficultyTier": 4,
       "frequencyRank": 583548,
       "etymology": "From French pique (\"resentment, a quarrel\"), from the verb piquer (\"to prick, sting\"): pique is the sting a person feels when their pride is pricked.",
       "roots": [],
@@ -54292,7 +54292,7 @@
       "partOfSpeech": "noun",
       "ipa": "/ˈpriˌsɛpt/",
       "syllables": 2,
-      "difficultyTier": 1,
+      "difficultyTier": 2,
       "frequencyRank": 205382,
       "etymology": "From Latin praeceptum (\"a rule, an instruction\"), from praecipere, from prae (\"before\") and capere (\"to take\"): praecipere meant to take beforehand and also to instruct.",
       "roots": [
@@ -56034,7 +56034,7 @@
       "partOfSpeech": "adjective",
       "ipa": "/ˈtæntəˌmaʊnt/",
       "syllables": 3,
-      "difficultyTier": 1,
+      "difficultyTier": 2,
       "frequencyRank": 199330,
       "etymology": "First recorded in English in the 1600s, from Anglo-French tant amunter or from Italian tanto montare, both meaning to amount to as much; the sources do not agree on which.",
       "roots": [],
@@ -56125,7 +56125,7 @@
       "partOfSpeech": "noun",
       "ipa": "/θrɔl/",
       "syllables": 1,
-      "difficultyTier": 3,
+      "difficultyTier": 4,
       "frequencyRank": 586849,
       "etymology": "From Old English thræl, a slave, which came from Old Norse thræll. Being in thrall is being held as if enslaved, and enthrall is built on the same word.",
       "roots": [],
@@ -56251,7 +56251,7 @@
       "partOfSpeech": "noun",
       "ipa": "/troʊp/",
       "syllables": 1,
-      "difficultyTier": 2,
+      "difficultyTier": 3,
       "frequencyRank": 333038,
       "etymology": "From Latin tropus, from Ancient Greek tropos, a turn or manner, which was also used for a figure of speech. The sense of a stock theme in stories is much newer.",
       "roots": [
@@ -56706,7 +56706,7 @@
       "partOfSpeech": "noun",
       "ipa": "/voʊˈlɪʃən/",
       "syllables": 3,
-      "difficultyTier": 1,
+      "difficultyTier": 2,
       "frequencyRank": 194366,
       "etymology": "From French volition and Medieval Latin volitio, built on Latin velle, to wish, the verb behind voluntary and benevolent.",
       "roots": [
@@ -59216,7 +59216,7 @@
       "partOfSpeech": "noun",
       "ipa": "/dɪˈtraɪtəs/",
       "syllables": 3,
-      "difficultyTier": 2,
+      "difficultyTier": 3,
       "frequencyRank": 330276,
       "etymology": "From Latin detritus, worn away, a form of deterere, to rub off, made of de-, away, and terere, to rub: detritus is what is left once things are worn or broken down.",
       "roots": [
@@ -62650,7 +62650,7 @@
       "partOfSpeech": "adjective",
       "ipa": "/ˈlʊrɪd/",
       "syllables": 2,
-      "difficultyTier": 2,
+      "difficultyTier": 3,
       "frequencyRank": 334584,
       "etymology": "From Latin luridus, pale yellow or wan. In English it first described a sickly, ghastly color, and it now describes both harsh, glaring colors and stories that dwell on gruesome detail.",
       "roots": [],
@@ -64594,7 +64594,7 @@
       "partOfSpeech": "noun",
       "ipa": "/ˈpɑrləns/",
       "syllables": 2,
-      "difficultyTier": 2,
+      "difficultyTier": 3,
       "frequencyRank": 333044,
       "etymology": "From Anglo-Norman parlance, built on parler (\"to speak\"), the verb behind parley and parliament too: a field's parlance is the way its people talk.",
       "roots": [
@@ -65186,7 +65186,7 @@
       "partOfSpeech": "noun",
       "ipa": "/ˈprɑvənəns/",
       "syllables": 3,
-      "difficultyTier": 1,
+      "difficultyTier": 2,
       "frequencyRank": 196116,
       "etymology": "From French provenance, from provenir (\"to come from\"), which goes back to Latin provenire, from pro- (\"forth\") and venire (\"to come\"): a thing's provenance is where it came from.",
       "roots": [
@@ -67275,7 +67275,7 @@
       "partOfSpeech": "noun",
       "ipa": "/trəˈveɪl/",
       "syllables": 2,
-      "difficultyTier": 1,
+      "difficultyTier": 2,
       "frequencyRank": 193839,
       "etymology": "From Old French travail, suffering, from travailler, to trouble or wear out, which goes back to Late Latin tripalium, a frame of three stakes used for torture. Travel is the same word.",
       "roots": [],
@@ -68179,7 +68179,7 @@
       "partOfSpeech": "noun",
       "ipa": "/ˈʌpˌʃɑt/",
       "syllables": 2,
-      "difficultyTier": 2,
+      "difficultyTier": 3,
       "frequencyRank": 330491,
       "etymology": "Thought to be up plus shot. An upshot was once the closing shot of an archery match, and the word moved from that end of a contest to the end result of anything.",
       "roots": [],
@@ -71410,7 +71410,7 @@
       "partOfSpeech": "adjective",
       "ipa": "/ˈvɝdənt/",
       "syllables": 2,
-      "difficultyTier": 3,
+      "difficultyTier": 4,
       "frequencyRank": 586816,
       "etymology": "It goes back to Latin viridis (\"green\"), through Old French vert and the verb verdoier, \"to be green\", whose present participle became Middle French verdoyant.",
       "roots": [
@@ -71535,6 +71535,4724 @@
       ],
       "mnemonics": [
         "Verdant goes back to Old French vert, green, the same vert found in verdigris, the green film on old copper: verdant land is green from end to end."
+      ]
+    },
+    {
+      "wordId": 639,
+      "headword": "accretion",
+      "partOfSpeech": "noun",
+      "ipa": "/əˈkriʃən/",
+      "syllables": 3,
+      "difficultyTier": 2,
+      "frequencyRank": 225043,
+      "etymology": "Accretion shares its source with crescent and increase: Latin crescere, \"to grow\". With ad-, \"to\", it made accrescere, and from that came accretio, \"an increase\".",
+      "roots": [
+        "crescere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "gradual accretion",
+        "slow accretion",
+        "accretion of power"
+      ],
+      "audioUrl": "audio/words/639.mp3?v=287fd8baf95a",
+      "hookAudioUrl": "audio/hooks/639.mp3?v=7b1f3bce47b0",
+      "senses": [
+        {
+          "senseId": 1411,
+          "definition": "Slow growth that comes from many small additions settling on top of one another.",
+          "plainLanguageDefinition": "When something gets bigger bit by bit because more keeps being added to it.",
+          "senseOrder": 1,
+          "register": "formal",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1411.mp3?v=b514b41b5c29",
+          "examples": [
+            {
+              "exampleId": 6702,
+              "text": "A coral reef rises by accretion, each generation of polyps building on the skeletons of the last.",
+              "audioUrl": "audio/sentences/6702.mp3?v=5706d455ba78",
+              "clozeTarget": "accretion"
+            },
+            {
+              "exampleId": 6703,
+              "text": "Nobody planned the tax code as a whole; it grew by accretion, one patch and loophole at a time.",
+              "audioUrl": "audio/sentences/6703.mp3?v=27fb071b3edb",
+              "clozeTarget": "accretion"
+            },
+            {
+              "exampleId": 6704,
+              "text": "The slow accretion of loanwords from Norse, French and Latin gave English several words for almost everything.",
+              "audioUrl": "audio/sentences/6704.mp3?v=35126d27f6af",
+              "clozeTarget": "accretion"
+            },
+            {
+              "exampleId": 6705,
+              "text": "Her collection was built by accretion: a postcard here, a ticket stub there, until the boxes filled a closet.",
+              "audioUrl": "audio/sentences/6705.mp3?v=0fb6b20fd790",
+              "clozeTarget": "accretion"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Formal proof that a school or clinic has been inspected and meets the rules.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "A roar of praise from a crowd for someone it admires.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "The way a living thing gets rid of what its body cannot use.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "Leeway to handle a matter in whatever way seems wise at the time.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "The act of blaming a named person for a crime or misdeed.",
+              "kind": "mc",
+              "difficulty": 2
+            }
+          ]
+        },
+        {
+          "senseId": 1488,
+          "definition": "A part that has been added on to something over the years.",
+          "plainLanguageDefinition": "An extra bit or layer that has gathered on something as time passed.",
+          "senseOrder": 2,
+          "register": "formal",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1488.mp3?v=8f6ae9adb3d8",
+          "examples": [],
+          "distractors": []
+        },
+        {
+          "senseId": 1489,
+          "definition": "The way a star or planet gains mass as its gravity pulls in nearby gas and dust.",
+          "plainLanguageDefinition": "How a star or planet grows by dragging in the gas and dust around it.",
+          "senseOrder": 3,
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1489.mp3?v=bb7347d1eb68",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "accumulation",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "buildup",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "accrual",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "erosion",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "depletion",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Accretion comes from Latin crescere, to grow, which also gives us crescent: like a crescent moon, it grows a sliver at a time."
+      ]
+    },
+    {
+      "wordId": 640,
+      "headword": "antecedent",
+      "partOfSpeech": "noun",
+      "ipa": "/ˌæntəˈsidənt/",
+      "syllables": 4,
+      "difficultyTier": 1,
+      "frequencyRank": 93575,
+      "etymology": "An antecedent goes ahead of what it leads to. The word came through Old French from Latin antecedere, made of ante, \"before\", and cedere, \"to go\" or \"to yield\", the verb in precede and recede.",
+      "roots": [
+        "cedere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "historical antecedents",
+        "literary antecedents",
+        "direct antecedent"
+      ],
+      "audioUrl": "audio/words/640.mp3?v=d9154e8a27b3",
+      "hookAudioUrl": "audio/hooks/640.mp3?v=8b7acbbbed21",
+      "senses": [
+        {
+          "senseId": 1414,
+          "definition": "An earlier event or idea from which a later one developed.",
+          "plainLanguageDefinition": "Something from the past that led to what came later.",
+          "senseOrder": 1,
+          "register": "formal",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1414.mp3?v=d19109c49865",
+          "examples": [
+            {
+              "exampleId": 6706,
+              "text": "Today's emoji have a humble antecedent: the smiley that people typed with a colon, a hyphen and a parenthesis in the 1980s.",
+              "audioUrl": "audio/sentences/6706.mp3?v=bde095a426b0",
+              "clozeTarget": "antecedent"
+            },
+            {
+              "exampleId": 6707,
+              "text": "Food historians trace ketchup to a surprising antecedent, a salty fish sauce that sailors brought home from Asia.",
+              "audioUrl": "audio/sentences/6707.mp3?v=f5b342482eef",
+              "clozeTarget": "antecedent"
+            },
+            {
+              "exampleId": 6708,
+              "text": "Medieval mob football, played by whole villages in the street, is an antecedent of both soccer and rugby.",
+              "audioUrl": "audio/sentences/6708.mp3?v=b97fa055c3e2",
+              "clozeTarget": "antecedent"
+            },
+            {
+              "exampleId": 6709,
+              "text": "The therapist had him write down the antecedents of each outburst, such as a skipped meal or a poor night's sleep.",
+              "audioUrl": "audio/sentences/6709.mp3?v=0b2d2443e654",
+              "clozeTarget": "antecedents"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "A small true tale that a speaker drops in to liven up a talk.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A medicine that cancels the harm done by venom or poison.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The character who works against the hero of a story.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "An ending that lets people down after a lot of excitement.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A person or thing that differs from another in every way that matters.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1490,
+          "definition": "The noun or phrase that a pronoun stands in for.",
+          "plainLanguageDefinition": "In grammar, the name or noun that a word like \"she\" or \"it\" replaces.",
+          "senseOrder": 2,
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1490.mp3?v=8579f2037e8c",
+          "examples": [],
+          "distractors": []
+        },
+        {
+          "senseId": 1491,
+          "definition": "A person from an earlier generation of one's family.",
+          "plainLanguageDefinition": "A relative who lived long before you, such as a great-great-grandparent.",
+          "senseOrder": 3,
+          "register": "formal",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1491.mp3?v=a5905ec837a9",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "precursor",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "forerunner",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "predecessor",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "consequence",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "result",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "successor",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Antecedent is built from Latin ante, before, and cedere, to go: an antecedent is what went before."
+      ]
+    },
+    {
+      "wordId": 641,
+      "headword": "bespoke",
+      "partOfSpeech": "adjective",
+      "ipa": "/bɪˈspoʊk/",
+      "syllables": 2,
+      "difficultyTier": 4,
+      "frequencyRank": 767681,
+      "etymology": "Bespoke is an old past form of bespeak, a verb built on speak that could mean \"to arrange beforehand\". By the 1750s it described goods ordered in advance and made for the buyer.",
+      "roots": [],
+      "watchOut": null,
+      "pairings": [
+        "bespoke suit",
+        "bespoke software",
+        "bespoke furniture"
+      ],
+      "audioUrl": "audio/words/641.mp3?v=8b226bf4ee14",
+      "hookAudioUrl": "audio/hooks/641.mp3?v=b1cb7e6846a6",
+      "senses": [
+        {
+          "senseId": 1417,
+          "definition": "Made from scratch to suit the wishes of a single buyer.",
+          "plainLanguageDefinition": "Made for just one person, to fit exactly what they asked for.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1417.mp3?v=2d608536e5e2",
+          "examples": [
+            {
+              "exampleId": 6710,
+              "text": "The guitarist waited two years for a bespoke instrument, shaped around her small hands and built from wood she chose herself.",
+              "audioUrl": "audio/sentences/6710.mp3?v=dc5f01c2a05f",
+              "clozeTarget": "bespoke"
+            },
+            {
+              "exampleId": 6711,
+              "text": "The perfumer sells nothing off the shelf; each bespoke fragrance begins with an hour of questions about the client's memories.",
+              "audioUrl": "audio/sentences/6711.mp3?v=5133f0f477c3",
+              "clozeTarget": "bespoke"
+            },
+            {
+              "exampleId": 6712,
+              "text": "The museum ordered a bespoke glass case, because no standard one was long enough to hold the whale skull.",
+              "audioUrl": "audio/sentences/6712.mp3?v=218f809d1a9e",
+              "clozeTarget": "bespoke"
+            },
+            {
+              "exampleId": 6713,
+              "text": "The clinic gives every runner a bespoke training plan based on her own stride, age and injuries.",
+              "audioUrl": "audio/sentences/6713.mp3?v=d6f2ed9c617a",
+              "clozeTarget": "bespoke"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "In the habit of saying aloud the bold things that others keep to themselves.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "Charmed by someone to the point of seeing no faults in them.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "Robbed of a comfort or companion, and grieving for it.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "Cruel in a way that seems less than human.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "Wearing lenses in a frame to correct poor sight.",
+              "kind": "mc",
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "senseId": 1492,
+          "definition": "Of a shop or craftsperson, making each item to order.",
+          "plainLanguageDefinition": "Making each thing only when a customer orders it, and to that customer's wishes.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1492.mp3?v=705f43fc7573",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "custom-made",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "made-to-order",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "tailor-made",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "custom",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "ready-made",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "mass-produced",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Bespoke comes from bespeak, an old word for ordering something ahead: a bespoke item was spoken for before it was made."
+      ]
+    },
+    {
+      "wordId": 642,
+      "headword": "cadre",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈkɑdreɪ/",
+      "syllables": 2,
+      "difficultyTier": 1,
+      "frequencyRank": 154736,
+      "etymology": "A cadre is like a frame that a larger group is built on, and \"frame\" is what French cadre means. French took it from Italian quadro, a framed painting, which goes back to Latin quadrum, \"square\".",
+      "roots": [
+        "quadrum"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "small cadre",
+        "elite cadre",
+        "cadre of officers",
+        "trained cadre"
+      ],
+      "audioUrl": "audio/words/642.mp3?v=84d7e09c6025",
+      "hookAudioUrl": "audio/hooks/642.mp3?v=586f8993998f",
+      "senses": [
+        {
+          "senseId": 1418,
+          "definition": "A small band of well-prepared people on whom a bigger organization depends.",
+          "plainLanguageDefinition": "A small group of trained people at the heart of a larger group.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1418.mp3?v=8871a8d12e29",
+          "examples": [
+            {
+              "exampleId": 6714,
+              "text": "The new hospital opened with a cadre of forty veteran nurses, who then trained the hundreds hired after them.",
+              "audioUrl": "audio/sentences/6714.mp3?v=2cca082ddf00",
+              "clozeTarget": "cadre"
+            },
+            {
+              "exampleId": 6715,
+              "text": "Most volunteers come for a single weekend, but a loyal cadre of about a dozen keeps the food bank running all year.",
+              "audioUrl": "audio/sentences/6715.mp3?v=04e27510aec0",
+              "clozeTarget": "cadre"
+            },
+            {
+              "exampleId": 6716,
+              "text": "When the airline bought its first jets, it sent a cadre of senior pilots abroad to master them and come home as instructors.",
+              "audioUrl": "audio/sentences/6716.mp3?v=7d4c6ff71178",
+              "clozeTarget": "cadre"
+            },
+            {
+              "exampleId": 6717,
+              "text": "The rebels had thousands of sympathizers but only a small cadre of fighters who had ever been trained.",
+              "audioUrl": "audio/sentences/6717.mp3?v=aea75aa251b4",
+              "clozeTarget": "cadre"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "A rank in society that children take from their parents and keep for life.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A ring of companies that secretly agree to keep prices high.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The soldiers of an army who ride into battle on horseback.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A string of merchants and pack camels on the road together.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A student at a school that turns out army or navy officers.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1493,
+          "definition": "A full-time party worker or official, especially under a communist government.",
+          "plainLanguageDefinition": "A person who works for a ruling party or holds office in it, as in China's Communist Party.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1493.mp3?v=da7369215377",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "core",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "nucleus",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "corps",
+          "relationType": "synonym"
+        }
+      ],
+      "mnemonics": [
+        "Cadre is the French word for a frame: a cadre is the frame of skilled people that a larger group is built around."
+      ]
+    },
+    {
+      "wordId": 643,
+      "headword": "charlatan",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈʃɑrlətən/",
+      "syllables": 3,
+      "difficultyTier": 4,
+      "frequencyRank": 854917,
+      "etymology": "English got the word through French from Italian ciarlatano, a quack. It seems to mix ciarlare, to chatter, with cerretano, a person from Cerreto, an Umbrian village once known for its quacks.",
+      "roots": [],
+      "watchOut": null,
+      "pairings": [
+        "quacks and charlatans",
+        "religious charlatans"
+      ],
+      "audioUrl": "audio/words/643.mp3?v=fb818656ea3d",
+      "hookAudioUrl": "audio/hooks/643.mp3?v=904ff1359817",
+      "senses": [
+        {
+          "senseId": 1420,
+          "definition": "A smooth talker who wins people over by claiming expertise that is not real.",
+          "plainLanguageDefinition": "Someone who tricks people by pretending to be an expert.",
+          "senseOrder": 1,
+          "register": "disapproving",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1420.mp3?v=3536fa0b6bb6",
+          "examples": [
+            {
+              "exampleId": 6718,
+              "text": "The rainmaker who took the farmers' savings and left town under a cloudless sky was a charlatan.",
+              "audioUrl": "audio/sentences/6718.mp3?v=642c31877d51",
+              "clozeTarget": "charlatan"
+            },
+            {
+              "exampleId": 6719,
+              "text": "Anyone who promises fluent Japanese in ten days is a charlatan, so keep your money and buy a grammar book.",
+              "audioUrl": "audio/sentences/6719.mp3?v=8ca4ccca8a1e",
+              "clozeTarget": "charlatan"
+            },
+            {
+              "exampleId": 6720,
+              "text": "The diet guru was exposed as a charlatan when reporters found that his nutrition degree came from a college that never existed.",
+              "audioUrl": "audio/sentences/6720.mp3?v=9c8128cc2fd5",
+              "clozeTarget": "charlatan"
+            },
+            {
+              "exampleId": 6721,
+              "text": "Real engineers were furious that a charlatan with no license had signed off on the bridge.",
+              "audioUrl": "audio/sentences/6721.mp3?v=c5ec190c0ff7",
+              "clozeTarget": "charlatan"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "A religious guide who comforts soldiers, patients or prisoners.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "An adult who goes along to keep young people out of trouble.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "A court officer who runs the daily affairs of a palace.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "A person convinced that their own sex or nation is better than the rest.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "A top official who leads a university or a national government.",
+              "kind": "mc",
+              "difficulty": 4
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "quack",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "fraud",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "impostor",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "mountebank",
+          "relationType": "synonym"
+        }
+      ],
+      "mnemonics": [
+        "Charlatan comes from Italian ciarlatano, linked to ciarlare, to chatter: a charlatan has plenty of chatter and no real skill."
+      ]
+    },
+    {
+      "wordId": 644,
+      "headword": "clemency",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈklɛmənsi/",
+      "syllables": 3,
+      "difficultyTier": 3,
+      "frequencyRank": 365956,
+      "etymology": "Mildness is the core idea: clemency goes back to Latin clementia, from clemens, \"mild\" or \"merciful\". Inclement weather, the kind that is not mild, shares the root.",
+      "roots": [
+        "clemens"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "executive clemency",
+        "grant clemency",
+        "plea for clemency",
+        "show clemency"
+      ],
+      "audioUrl": "audio/words/644.mp3?v=fbe9f7abc4fe",
+      "hookAudioUrl": "audio/hooks/644.mp3?v=955d573d1201",
+      "senses": [
+        {
+          "senseId": 1421,
+          "definition": "Mercy from a person who has every right to punish.",
+          "plainLanguageDefinition": "Kindness from someone in charge, who decides not to punish a person as harshly as they could.",
+          "senseOrder": 1,
+          "register": "formal",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1421.mp3?v=8baed16f46fc",
+          "examples": [
+            {
+              "exampleId": 6722,
+              "text": "The captured rebels expected the gallows, but the queen showed clemency and sent them home to their farms.",
+              "audioUrl": "audio/sentences/6722.mp3?v=605bfcb2cfef",
+              "clozeTarget": "clemency"
+            },
+            {
+              "exampleId": 6723,
+              "text": "Moved by letters from the victim's own family, the parole board recommended clemency and urged that ten years be cut from his term.",
+              "audioUrl": "audio/sentences/6723.mp3?v=943959422c39",
+              "clozeTarget": "clemency"
+            },
+            {
+              "exampleId": 6724,
+              "text": "The league could have banned the young cyclist for life, but it chose clemency and let her race again after six months.",
+              "audioUrl": "audio/sentences/6724.mp3?v=d387783b1801",
+              "clozeTarget": "clemency"
+            },
+            {
+              "exampleId": 6725,
+              "text": "In a rare act of clemency, the library wiped out every fine for anyone who brought an overdue book back.",
+              "audioUrl": "audio/sentences/6725.mp3?v=ca6236da63c2",
+              "clozeTarget": "clemency"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Smug ease that keeps a person from seeing trouble ahead.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "The supposed gift of seeing what has not happened yet.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Formal leave to enter a restricted place or read its secret papers.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "The ease with which a listener can follow a speech or a sound.",
+              "kind": "mc",
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "senseId": 1494,
+          "definition": "Mildness in the weather, with no storms or bitter cold.",
+          "plainLanguageDefinition": null,
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1494.mp3?v=1420652d07cd",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "mercy",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "leniency",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "forbearance",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "severity",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "harshness",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Clemency comes from Latin clemens, mild or gentle. Inclement weather is harsh; clemency is gentle treatment for someone who faces punishment."
+      ]
+    },
+    {
+      "wordId": 645,
+      "headword": "complicit",
+      "partOfSpeech": "adjective",
+      "ipa": "/kəmˈplɪsɪt/",
+      "syllables": 3,
+      "difficultyTier": 5,
+      "frequencyRank": 1063432,
+      "etymology": "Probably formed from complicity, which came from French and goes back to Latin complicare, \"to fold together\", built on plicare, \"to fold\". Accomplice has the same source.",
+      "roots": [
+        "plicare"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "become complicit",
+        "complicit in the murder",
+        "deeply complicit"
+      ],
+      "audioUrl": "audio/words/645.mp3?v=1b8888000798",
+      "hookAudioUrl": "audio/hooks/645.mp3?v=bb65c8b89fdc",
+      "senses": [
+        {
+          "senseId": 1423,
+          "definition": "Partly to blame for a wrong that one helped along or quietly allowed.",
+          "plainLanguageDefinition": "Partly guilty because you helped with something bad or did nothing to stop it.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1423.mp3?v=186603598bc4",
+          "examples": [
+            {
+              "exampleId": 6726,
+              "text": "The pharmacist who filled hundreds of fake prescriptions without a question was complicit in the drug ring.",
+              "audioUrl": "audio/sentences/6726.mp3?v=a131ee0569f8",
+              "clozeTarget": "complicit"
+            },
+            {
+              "exampleId": 6727,
+              "text": "By buying ivory carvings and never asking where they came from, tourists become complicit in the killing of elephants.",
+              "audioUrl": "audio/sentences/6727.mp3?v=c985fa163b51",
+              "clozeTarget": "complicit"
+            },
+            {
+              "exampleId": 6728,
+              "text": "Customs officers were complicit in the smuggling, waving the trucks through in return for envelopes of cash.",
+              "audioUrl": "audio/sentences/6728.mp3?v=82f19efc94b0",
+              "clozeTarget": "complicit"
+            },
+            {
+              "exampleId": 6729,
+              "text": "Her cousin never touched the stolen answer key, but he was complicit in the cheating, since he kept watch at the door.",
+              "audioUrl": "audio/sentences/6729.mp3?v=f91ec871f91e",
+              "clozeTarget": "complicit"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Put into plain words, so that nobody has to guess.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Made up of kind remarks about someone's work or looks.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Tangled and full of parts, and so not easy to follow.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Required of everyone, whether they like it or not.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Too content with how things stand to notice a threat.",
+              "kind": "mc",
+              "difficulty": 5
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "implicated",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "involved",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "culpable",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "uninvolved",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "innocent",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "blameless",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Complicit is related to accomplice: anyone complicit in a crime is a kind of accomplice, even if they only looked the other way."
+      ]
+    },
+    {
+      "wordId": 646,
+      "headword": "confluence",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈkɑnfluəns/",
+      "syllables": 3,
+      "difficultyTier": 1,
+      "frequencyRank": 172165,
+      "etymology": "Causes in a confluence run together like streams: the word is from Late Latin confluentia, built on con-, \"together\", and fluere, \"to flow\", also the source of fluent.",
+      "roots": [
+        "fluere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "confluence of factors",
+        "confluence of events",
+        "confluence of forces"
+      ],
+      "audioUrl": "audio/words/646.mp3?v=949f83c54bb4",
+      "hookAudioUrl": "audio/hooks/646.mp3?v=4ab72b4ae8ed",
+      "senses": [
+        {
+          "senseId": 1424,
+          "definition": "A joining of several causes or trends at one moment, with a combined effect.",
+          "plainLanguageDefinition": "When several different things come together at the same time and add up to something bigger.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1424.mp3?v=2fe29d7e33aa",
+          "examples": [
+            {
+              "exampleId": 6730,
+              "text": "No single mistake sank the ferry; it was a confluence of thick fog, a broken radio and a tired crew.",
+              "audioUrl": "audio/sentences/6730.mp3?v=261fbda84a67",
+              "clozeTarget": "confluence"
+            },
+            {
+              "exampleId": 6731,
+              "text": "The home computer boom of the 1980s grew from a confluence of cheap chips, eager hobbyists and a rush of new games.",
+              "audioUrl": "audio/sentences/6731.mp3?v=92902fec864d",
+              "clozeTarget": "confluence"
+            },
+            {
+              "exampleId": 6732,
+              "text": "Only a rare confluence of luck, timing and nerve could have put an unknown singer on that stage.",
+              "audioUrl": "audio/sentences/6732.mp3?v=8e4e1cda7850",
+              "clozeTarget": "confluence"
+            },
+            {
+              "exampleId": 6733,
+              "text": "A confluence of low interest rates, new jobs and a shortage of homes doubled prices in the town within five years.",
+              "audioUrl": "audio/sentences/6733.mp3?v=399755428b18",
+              "clozeTarget": "confluence"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "The pull that a person or an idea has over other people's choices.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A blaze that spreads faster than fire crews can fight it.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A spell of rest in which a sick person slowly regains strength.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A message of comfort to someone whose relative has died.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The used water that a plant or mill pumps out into a river.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1495,
+          "definition": "The spot at which one river runs into another.",
+          "plainLanguageDefinition": "The spot where two rivers meet, as the Ohio and Mississippi do at the southern tip of Illinois.",
+          "senseOrder": 2,
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1495.mp3?v=41e829b2d2cf",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "convergence",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "conjunction",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "divergence",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Confluence joins Latin con-, together, and fluere, to flow, the root of fluid: causes flow together like streams into one river."
+      ]
+    },
+    {
+      "wordId": 647,
+      "headword": "contentious",
+      "partOfSpeech": "adjective",
+      "ipa": "/kənˈtɛnʃəs/",
+      "syllables": 3,
+      "difficultyTier": 1,
+      "frequencyRank": 147930,
+      "etymology": "An issue that people contend over is contentious, and the two words share a source: Latin contendere, \"to strive\", built on tendere, \"to stretch\". The Latin adjective contentiosus meant \"quarrelsome\".",
+      "roots": [
+        "tendere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "contentious issue",
+        "highly contentious",
+        "contentious debate",
+        "contentious topic"
+      ],
+      "audioUrl": "audio/words/647.mp3?v=8f7b4e9881a5",
+      "hookAudioUrl": "audio/hooks/647.mp3?v=2b1eebd27bbc",
+      "senses": [
+        {
+          "senseId": 1427,
+          "definition": "Apt to set people quarreling, since each side holds to its view.",
+          "plainLanguageDefinition": "Likely to start an argument because people feel strongly on both sides.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1427.mp3?v=f00f00b9eed4",
+          "examples": [
+            {
+              "exampleId": 6814,
+              "text": "Whether to ban dogs from the beach proved so contentious that the town meeting ended in shouting.",
+              "audioUrl": "audio/sentences/6814.mp3?v=3a7e12bd9260",
+              "clozeTarget": "contentious"
+            },
+            {
+              "exampleId": 6815,
+              "text": "The referee's most contentious call, a penalty in the final minute, is still argued over in the local bars.",
+              "audioUrl": "audio/sentences/6815.mp3?v=d5bbb90578c6",
+              "clozeTarget": "contentious"
+            },
+            {
+              "exampleId": 6816,
+              "text": "The cousins avoided contentious subjects such as who should inherit the lake house, because everyone had a different answer.",
+              "audioUrl": "audio/sentences/6816.mp3?v=6987dd3b8dec",
+              "clozeTarget": "contentious"
+            },
+            {
+              "exampleId": 6817,
+              "text": "The plan to cut down the old oaks was contentious from the start, and half the street signed a petition against it.",
+              "audioUrl": "audio/sentences/6817.mp3?v=600283a4457a",
+              "clozeTarget": "contentious"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Unwilling to do a sloppy job, even when nobody would notice.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "At ease with what one has and not hankering after more.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Going on day and night with never a moment's letup.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Prone to lecturing others on right and wrong in solemn little sayings.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Putting on a show of culture or learning that is not really there.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1505,
+          "definition": "Given to disputing whatever other people say.",
+          "plainLanguageDefinition": "Of a person, always finding something to argue about.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1505.mp3?v=8a6809d07dad",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "controversial",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "divisive",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "disputed",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "uncontroversial",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "undisputed",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Contentious and contend share a Latin root: a contentious issue is one that people contend over."
+      ]
+    },
+    {
+      "wordId": 648,
+      "headword": "contiguous",
+      "partOfSpeech": "adjective",
+      "ipa": "/kənˈtɪɡjuəs/",
+      "syllables": 4,
+      "difficultyTier": 1,
+      "frequencyRank": 108045,
+      "etymology": "Contiguous things touch, as the Latin says: contiguus, \"touching\", is from contingere, a verb built on tangere, \"to touch\". Contact and tangent come from tangere too.",
+      "roots": [
+        "tangere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "contiguous states",
+        "contiguous areas",
+        "contiguous territory",
+        "geographically contiguous"
+      ],
+      "audioUrl": "audio/words/648.mp3?v=4850e60929bf",
+      "hookAudioUrl": "audio/hooks/648.mp3?v=264acf8eba24",
+      "senses": [
+        {
+          "senseId": 1429,
+          "definition": "So placed that the border of one is also the border of the next.",
+          "plainLanguageDefinition": "Directly beside something else, so that the two touch.",
+          "senseOrder": 1,
+          "register": "formal",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1429.mp3?v=29b225476302",
+          "examples": [
+            {
+              "exampleId": 6818,
+              "text": "The farmer wanted two contiguous fields so that the herd could move from one to the other without crossing a road.",
+              "audioUrl": "audio/sentences/6818.mp3?v=c8533a514412",
+              "clozeTarget": "contiguous"
+            },
+            {
+              "exampleId": 6819,
+              "text": "The county park is contiguous with the state forest, and the trail passes from one into the other at a wooden post.",
+              "audioUrl": "audio/sentences/6819.mp3?v=d4e67c0a4ca5",
+              "clozeTarget": "contiguous"
+            },
+            {
+              "exampleId": 6820,
+              "text": "The festival needed four contiguous city blocks, so a spare block across the river was no use.",
+              "audioUrl": "audio/sentences/6820.mp3?v=00f2eb235d24",
+              "clozeTarget": "contiguous"
+            },
+            {
+              "exampleId": 6821,
+              "text": "The airline could not offer us three contiguous seats, so we sat in different rows.",
+              "audioUrl": "audio/sentences/6821.mp3?v=4de36e98a5c8",
+              "clozeTarget": "contiguous"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Passing readily from the sick to the healthy around them.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Worded so that two readers could honestly take it in different ways.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Pitifully meager, a mere sliver of what was wanted.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "In keeping with everything around it, striking no false note.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Bound to catch the eye even in a crowded scene.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1506,
+          "definition": "Coming straight after one another in time, as back-to-back meetings do.",
+          "plainLanguageDefinition": null,
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1506.mp3?v=56e1c13f015d",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "adjacent",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "neighboring",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "conterminous",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "touching",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "separate",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "detached",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Contiguous shares a Latin root with contact: contiguous countries are in contact along a border."
+      ]
+    },
+    {
+      "wordId": 649,
+      "headword": "delineate",
+      "partOfSpeech": "verb",
+      "ipa": "/dɪˈlɪniˌeɪt/",
+      "syllables": 4,
+      "difficultyTier": 1,
+      "frequencyRank": 181329,
+      "etymology": "Latin linea, a line, is the base of delineare, to sketch out or outline. English took its verb from the Latin one in the 1500s, and to delineate a thing is still to give it clear lines.",
+      "roots": [
+        "linea"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "clearly delineated",
+        "sharply delineated",
+        "delineate the boundaries"
+      ],
+      "audioUrl": "audio/words/649.mp3?v=31c58bbc9e20",
+      "hookAudioUrl": "audio/hooks/649.mp3?v=66762f34a71a",
+      "senses": [
+        {
+          "senseId": 1432,
+          "definition": "Describe or mark out so exactly that no one can doubt the limits.",
+          "plainLanguageDefinition": "To spell out or mark something so clearly that everyone knows exactly what it covers.",
+          "senseOrder": 1,
+          "register": "formal",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1432.mp3?v=19d57eb693a6",
+          "examples": [
+            {
+              "exampleId": 6822,
+              "text": "The new handbook delineates which decisions a shift manager may make alone and which need approval from above.",
+              "audioUrl": "audio/sentences/6822.mp3?v=4007e291f8d7",
+              "clozeTarget": "delineates"
+            },
+            {
+              "exampleId": 6823,
+              "text": "Once radar had revealed the buried temple, workers set out small flags to delineate its exact outline.",
+              "audioUrl": "audio/sentences/6823.mp3?v=fe8a6a0d9b04",
+              "clozeTarget": "delineate"
+            },
+            {
+              "exampleId": 6824,
+              "text": "The coach delineated each player's role so precisely that nobody had to ask who would guard whom.",
+              "audioUrl": "audio/sentences/6824.mp3?v=c852c86e8ebc",
+              "clozeTarget": "delineated"
+            },
+            {
+              "exampleId": 6825,
+              "text": "The treaty delineated the new frontier river by river and hill by hill.",
+              "audioUrl": "audio/sentences/6825.mp3?v=457e4afd44db",
+              "clozeTarget": "delineated"
+            },
+            {
+              "exampleId": 6826,
+              "text": "With a purple marker, the surgeon delineated the patch of skin to be removed.",
+              "audioUrl": "audio/sentences/6826.mp3?v=433c3acf3846",
+              "clozeTarget": "delineated"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Lighten one's load by passing duties along to other people.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Wipe out so thoroughly that no trace is left anywhere.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Turn a friend into a stranger through years of coldness or neglect.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Stray from a routine that others keep to faithfully.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Rob of vigor, as a lingering fever can do to a healthy adult.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "define",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "specify",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "outline",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "demarcate",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "detail",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "blur",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "obscure",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Latin linea, a line, sits inside delineate: you delineate a thing by drawing a clear line around it."
+      ]
+    },
+    {
+      "wordId": 650,
+      "headword": "derelict",
+      "partOfSpeech": "adjective",
+      "ipa": "/ˈdɛrəlɪkt/",
+      "syllables": 3,
+      "difficultyTier": 3,
+      "frequencyRank": 370994,
+      "etymology": "A derelict house has been left behind: Latin derelictus meant abandoned, from derelinquere, a verb built on relinquere, to leave behind. Relic and relinquish go back to relinquere too.",
+      "roots": [
+        "relinquere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "derelict building",
+        "derelict land",
+        "derelict house"
+      ],
+      "audioUrl": "audio/words/650.mp3?v=5c178f84c22d",
+      "hookAudioUrl": "audio/hooks/650.mp3?v=839cfa7b9e3e",
+      "senses": [
+        {
+          "senseId": 1435,
+          "definition": "Abandoned long ago and now crumbling from neglect.",
+          "plainLanguageDefinition": "Empty, falling apart and no longer looked after by anyone.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1435.mp3?v=84cc3e8114c9",
+          "examples": [
+            {
+              "exampleId": 6827,
+              "text": "Weeds grew through the floor of the derelict gas station, which had not sold a gallon in twenty years.",
+              "audioUrl": "audio/sentences/6827.mp3?v=55ccac3a0e95",
+              "clozeTarget": "derelict"
+            },
+            {
+              "exampleId": 6828,
+              "text": "The city tore down a row of derelict houses whose owners had walked away after the flood.",
+              "audioUrl": "audio/sentences/6828.mp3?v=5e8e2074e449",
+              "clozeTarget": "derelict"
+            },
+            {
+              "exampleId": 6829,
+              "text": "A derelict fishing boat lay rotting on the mud, its paint long gone and its name unreadable.",
+              "audioUrl": "audio/sentences/6829.mp3?v=82de23283ffb",
+              "clozeTarget": "derelict"
+            },
+            {
+              "exampleId": 6830,
+              "text": "Photographers sneaked into the derelict hospital to capture its broken windows and rusting beds.",
+              "audioUrl": "audio/sentences/6830.mp3?v=c600e88b6681",
+              "clozeTarget": "derelict"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Phrased as a put-down, meant to make someone seem worthless.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Echoing what others have made, with hardly an original idea in it.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Subtle in flavor or scent, and easily overpowered by anything stronger.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Out of one's mind and beyond the reach of reason.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Low in spirits after a hope has come to nothing.",
+              "kind": "mc",
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "senseId": 1507,
+          "definition": "Guilty of seriously neglecting an official duty.",
+          "plainLanguageDefinition": "Failing badly in a duty, like a guard who falls asleep at his post.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1507.mp3?v=251f2a5714db",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "abandoned",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "deserted",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "dilapidated",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "run-down",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "neglected",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "inhabited",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "occupied",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Derelict and relic share a Latin root, relinquere, to leave behind: a derelict house is one everybody has left behind."
+      ]
+    },
+    {
+      "wordId": 651,
+      "headword": "dichotomy",
+      "partOfSpeech": "noun",
+      "ipa": "/daɪˈkɑtəmi/",
+      "syllables": 4,
+      "difficultyTier": 1,
+      "frequencyRank": 87412,
+      "etymology": "Ancient Greek dicha (\"in two, apart\") and temnein (\"to cut\") lie behind dichotomia, a division in two, the source of dichotomy. The cutting verb is also in anatomy and epitome.",
+      "roots": [
+        "temnein"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "false dichotomy",
+        "simple dichotomy",
+        "sharp dichotomy"
+      ],
+      "audioUrl": "audio/words/651.mp3?v=153dfc7c1c33",
+      "hookAudioUrl": "audio/hooks/651.mp3?v=f4ff7d98472b",
+      "senses": [
+        {
+          "senseId": 1438,
+          "definition": "A sharp divide with two opposite sides and no middle ground.",
+          "plainLanguageDefinition": "A clear split into two opposite sides or types.",
+          "senseOrder": 1,
+          "register": "formal",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1438.mp3?v=a940682494a2",
+          "examples": [
+            {
+              "exampleId": 6831,
+              "text": "Sorting every patient as either healthy or sick is a false dichotomy, since most people fall somewhere in between.",
+              "audioUrl": "audio/sentences/6831.mp3?v=9029c5318d85",
+              "clozeTarget": "dichotomy"
+            },
+            {
+              "exampleId": 6832,
+              "text": "The critic praised the novel for refusing a dichotomy between heroes and villains, since every character is some of both.",
+              "audioUrl": "audio/sentences/6832.mp3?v=edbe50ccf44f",
+              "clozeTarget": "dichotomy"
+            },
+            {
+              "exampleId": 6833,
+              "text": "The test forces a dichotomy on people, marking each of them as either an introvert or an extrovert.",
+              "audioUrl": "audio/sentences/6833.mp3?v=3513eda749da",
+              "clozeTarget": "dichotomy"
+            },
+            {
+              "exampleId": 6834,
+              "text": "Her closet showed a strict dichotomy, with gray suits for the office on the left and bright dresses for dancing on the right.",
+              "audioUrl": "audio/sentences/6834.mp3?v=1a84991388ae",
+              "clozeTarget": "dichotomy"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "The way muscle, nerve and bone fit together in a living creature.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The freedom to steer one's own life without asking permission.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A single case that captures a quality better than any other.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A saying handed down by an expert and quoted as settled truth.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The knack of settling disputes without bruising anyone's pride.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "split",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "division",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "divide",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "polarity",
+          "relationType": "synonym"
+        }
+      ],
+      "mnemonics": [
+        "Dichotomy joins Greek dicha, in two, and temnein, to cut: a dichotomy cuts a subject into two opposed halves."
+      ]
+    },
+    {
+      "wordId": 652,
+      "headword": "duress",
+      "partOfSpeech": "noun",
+      "ipa": "/dʊˈrɛs/",
+      "syllables": 2,
+      "difficultyTier": 3,
+      "frequencyRank": 371833,
+      "etymology": "Harsh treatment and compulsion were both meanings of duress in Middle English. It came through Old French from Latin duritia, hardness, a noun made from durus, hard, which is also the root of endure.",
+      "roots": [
+        "durus"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "under duress",
+        "made under duress",
+        "economic duress"
+      ],
+      "audioUrl": "audio/words/652.mp3?v=c72fb8ea7f4a",
+      "hookAudioUrl": "audio/hooks/652.mp3?v=307cf36e9497",
+      "senses": [
+        {
+          "senseId": 1439,
+          "definition": "Pressure so menacing that a person gives in out of fear.",
+          "plainLanguageDefinition": "Threats that leave someone no real choice but to obey.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1439.mp3?v=bbda88a142a5",
+          "examples": [
+            {
+              "exampleId": 6835,
+              "text": "The hostage read the statement under duress, with two armed men standing just off camera.",
+              "audioUrl": "audio/sentences/6835.mp3?v=6b008be948fd",
+              "clozeTarget": "duress"
+            },
+            {
+              "exampleId": 6836,
+              "text": "Because her nephew had threatened to put her out on the street, the court ruled that she changed her will under duress.",
+              "audioUrl": "audio/sentences/6836.mp3?v=066461880930",
+              "clozeTarget": "duress"
+            },
+            {
+              "exampleId": 6837,
+              "text": "A silent alarm lets bank tellers signal that they are opening the safe under duress.",
+              "audioUrl": "audio/sentences/6837.mp3?v=646606c5d92e",
+              "clozeTarget": "duress"
+            },
+            {
+              "exampleId": 6838,
+              "text": "He insisted that he had resigned under duress, after his boss threatened to ruin his name.",
+              "audioUrl": "audio/sentences/6838.mp3?v=31d37a191e69",
+              "clozeTarget": "duress"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "The stretch of time that an event fills, whether minutes or months.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "The stamina to keep going long after the body wants to quit.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "A remedy won by somebody who was treated unfairly.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Polish and subtlety in the way a hard task is carried out.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Stubbornness so complete that no argument or appeal can overcome it.",
+              "kind": "mc",
+              "difficulty": 3
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "coercion",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "compulsion",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "intimidation",
+          "relationType": "synonym"
+        }
+      ],
+      "mnemonics": [
+        "Duress comes from Latin durus, hard: a person under duress is pressed hard until they give in."
+      ]
+    },
+    {
+      "wordId": 653,
+      "headword": "echelon",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈɛʃəˌlɑn/",
+      "syllables": 3,
+      "difficultyTier": 3,
+      "frequencyRank": 340625,
+      "etymology": "French échelon is a ladder rung, from échelle, a ladder, and in the end from Latin scala, kin to scandere, to climb. In English it named a steplike troop formation before it meant a level of rank.",
+      "roots": [
+        "scala",
+        "scandere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "upper echelons",
+        "highest echelons",
+        "lower echelons",
+        "echelons of society"
+      ],
+      "audioUrl": "audio/words/653.mp3?v=c43590b36211",
+      "hookAudioUrl": "audio/hooks/653.mp3?v=e659440abdfa",
+      "senses": [
+        {
+          "senseId": 1440,
+          "definition": "A tier of people of about the same standing, ranked above some groups and below others.",
+          "plainLanguageDefinition": "A level of rank or importance in a group, company or society.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1440.mp3?v=d170ccd0ed10",
+          "examples": [
+            {
+              "exampleId": 6839,
+              "text": "After thirty years in the kitchen, she had reached the top echelon of pastry chefs and judged contests on three continents.",
+              "audioUrl": "audio/sentences/6839.mp3?v=778886d9436e",
+              "clozeTarget": "echelon"
+            },
+            {
+              "exampleId": 6840,
+              "text": "News of the merger stayed within the upper echelons of the bank, and the clerks learned of it from the newspaper.",
+              "audioUrl": "audio/sentences/6840.mp3?v=aebcbae870c9",
+              "clozeTarget": "echelons"
+            },
+            {
+              "exampleId": 6841,
+              "text": "The army's lowest echelon, made up of new recruits, did most of the digging.",
+              "audioUrl": "audio/sentences/6841.mp3?v=55b48477a441",
+              "clozeTarget": "echelon"
+            },
+            {
+              "exampleId": 6842,
+              "text": "Only runners in the sport's highest echelon can finish a marathon in under two hours and ten minutes.",
+              "audioUrl": "audio/sentences/6842.mp3?v=aab9926852c7",
+              "clozeTarget": "echelon"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "A worsening of a conflict as each side hits back harder.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "A pocket of land or people set apart from all that surrounds it.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "An outfit whose pieces were picked to look good together.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "A stretch of history remembered for some great change.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "A shield painted with the emblems of a noble family.",
+              "kind": "mc",
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "senseId": 1508,
+          "definition": "A formation of units set out diagonally, so that from above it looks like a flight of steps.",
+          "plainLanguageDefinition": "Planes, ships or troops set out in a diagonal line that looks like stairs from above.",
+          "senseOrder": 2,
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1508.mp3?v=076e895caefe",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "rank",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "level",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "tier",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "grade",
+          "relationType": "synonym"
+        }
+      ],
+      "mnemonics": [
+        "Echelon comes from a French word for the rung of a ladder: each echelon is one rung higher or lower in rank."
+      ]
+    },
+    {
+      "wordId": 654,
+      "headword": "edifice",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈɛdəfɪs/",
+      "syllables": 3,
+      "difficultyTier": 1,
+      "frequencyRank": 141528,
+      "etymology": "Edifice and edify share a Latin parent, aedificare, to build, made from aedes, a building, and a form of facere, to make. Its noun aedificium, a building, reached English through Old French.",
+      "roots": [
+        "aedes",
+        "facere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "imposing edifice",
+        "stone edifice",
+        "magnificent edifice"
+      ],
+      "audioUrl": "audio/words/654.mp3?v=85039f6ae870",
+      "hookAudioUrl": "audio/hooks/654.mp3?v=af336a4fa7d7",
+      "senses": [
+        {
+          "senseId": 1443,
+          "definition": "A building so grand or massive that it dominates its surroundings.",
+          "plainLanguageDefinition": "A big and very grand building.",
+          "senseOrder": 1,
+          "register": "formal",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1443.mp3?v=d77f43201b89",
+          "examples": [
+            {
+              "exampleId": 6843,
+              "text": "Visitors fell silent as they entered the cathedral, a soaring stone edifice that took two centuries to build.",
+              "audioUrl": "audio/sentences/6843.mp3?v=325b79f4b8fe",
+              "clozeTarget": "edifice"
+            },
+            {
+              "exampleId": 6844,
+              "text": "The railroad baron put up a marble edifice with forty rooms and called it his summer cottage.",
+              "audioUrl": "audio/sentences/6844.mp3?v=651445e542da",
+              "clozeTarget": "edifice"
+            },
+            {
+              "exampleId": 6845,
+              "text": "Next to the bank's towering edifice, the little bakery looked like a toy.",
+              "audioUrl": "audio/sentences/6845.mp3?v=023717ff0bec",
+              "clozeTarget": "edifice"
+            },
+            {
+              "exampleId": 6846,
+              "text": "Scaffolding covered the old opera house for years while masons repaired the crumbling edifice.",
+              "audioUrl": "audio/sentences/6846.mp3?v=61778f1588f6",
+              "clozeTarget": "edifice"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "An opening that lets air, food or fluid into or out of a body.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A crafty trick that hides what someone is really up to.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The bettering of a mind or soul, as by a fine sermon.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A rock face so steep that one wrong step means a deadly fall.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1509,
+          "definition": "A body of thought put together with care over time, each part resting on another.",
+          "plainLanguageDefinition": "A whole system, such as a theory or a set of laws, in which each part holds up the others.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1509.mp3?v=7ca0a00342d0",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "building",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "structure",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "hut",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "shack",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "hovel",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Edifice goes back to Latin aedificare, to build: think of an edifice as a building done on a grand scale."
+      ]
+    },
+    {
+      "wordId": 655,
+      "headword": "emissary",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈɛməˌsɛri/",
+      "syllables": 4,
+      "difficultyTier": 2,
+      "frequencyRank": 327044,
+      "etymology": "A scout, a spy or an agent could be an emissarius in Latin: someone sent out on a mission. The word comes from emittere, to send out, the source of emit, and emittere is built on mittere, to send.",
+      "roots": [
+        "mittere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "special emissary",
+        "personal emissary",
+        "sent an emissary"
+      ],
+      "audioUrl": "audio/words/655.mp3?v=d671f8452586",
+      "hookAudioUrl": "audio/hooks/655.mp3?v=d2ccbc0d7f51",
+      "senses": [
+        {
+          "senseId": 1444,
+          "definition": "A person sent to speak or bargain on another's behalf, often in a distant place.",
+          "plainLanguageDefinition": "Someone sent by a person or government to speak for them.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1444.mp3?v=1b623288b4cb",
+          "examples": [
+            {
+              "exampleId": 6847,
+              "text": "Too ill to travel, the chief sent his two daughters as emissaries to speak for him at the council.",
+              "audioUrl": "audio/sentences/6847.mp3?v=06fb9d3fa97b",
+              "clozeTarget": "emissaries"
+            },
+            {
+              "exampleId": 6848,
+              "text": "The pope's emissary arrived with a sealed letter and waited three days for the emperor's reply.",
+              "audioUrl": "audio/sentences/6848.mp3?v=beffeda9ce8e",
+              "clozeTarget": "emissary"
+            },
+            {
+              "exampleId": 6849,
+              "text": "The village chose its best rider as an emissary and sent him over the mountains to ask the coastal towns for grain.",
+              "audioUrl": "audio/sentences/6849.mp3?v=35cfc924a947",
+              "clozeTarget": "emissary"
+            },
+            {
+              "exampleId": 6850,
+              "text": "The company sent an emissary to Seoul to find out quietly whether its rival was willing to merge.",
+              "audioUrl": "audio/sentences/6850.mp3?v=1a09dedb888d",
+              "clozeTarget": "emissary"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "A person who has packed up and left home for a new life abroad.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "A person one must outfight or outwit in a struggle.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "A soldier for hire who has no stake in the cause.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "A star of a profession whose name everyone in it knows.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "A host with a microphone who warms up the crowd and announces the acts.",
+              "kind": "mc",
+              "difficulty": 2
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "envoy",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "messenger",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "representative",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "delegate",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "ambassador",
+          "relationType": "synonym"
+        }
+      ],
+      "mnemonics": [
+        "Emissary comes from Latin emittere, to send out, the source of emit: an emissary is a person sent out to speak for others."
+      ]
+    },
+    {
+      "wordId": 656,
+      "headword": "endemic",
+      "partOfSpeech": "adjective",
+      "ipa": "/ɛnˈdɛmɪk/",
+      "syllables": 3,
+      "difficultyTier": 1,
+      "frequencyRank": 81544,
+      "etymology": "Something endemic is at home among a people: the word is made of Ancient Greek en, in, and demos, people. It possibly came through Greek endemos, native, and perhaps through French endémique.",
+      "roots": [
+        "demos"
+      ],
+      "watchOut": "Endemic means always present in a place or group; an epidemic is an outbreak that spreads quickly to many people.",
+      "pairings": [
+        "endemic disease",
+        "endemic corruption",
+        "became endemic"
+      ],
+      "audioUrl": "audio/words/656.mp3?v=026b2cd25f5d",
+      "hookAudioUrl": "audio/hooks/656.mp3?v=08d2e1bd27d0",
+      "senses": [
+        {
+          "senseId": 1445,
+          "definition": "So common in one place or group that it seems a normal part of life.",
+          "plainLanguageDefinition": "So common in a certain place or group that people there have come to expect it.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1445.mp3?v=9ce8a027f500",
+          "examples": [
+            {
+              "exampleId": 6851,
+              "text": "Lyme disease is endemic in these woods, so hikers check themselves for ticks after every walk.",
+              "audioUrl": "audio/sentences/6851.mp3?v=19fdfdbe3c97",
+              "clozeTarget": "endemic"
+            },
+            {
+              "exampleId": 6852,
+              "text": "Burnout is endemic among young doctors, who often work eighty hours a week year after year.",
+              "audioUrl": "audio/sentences/6852.mp3?v=5f2d3cb622fc",
+              "clozeTarget": "endemic"
+            },
+            {
+              "exampleId": 6853,
+              "text": "Late payment is so endemic in the building trade that most firms plan around it.",
+              "audioUrl": "audio/sentences/6853.mp3?v=9dd3dd09d87d",
+              "clozeTarget": "endemic"
+            },
+            {
+              "exampleId": 6854,
+              "text": "Cheating had become endemic at the school, with each class handing its stolen answers down to the next.",
+              "audioUrl": "audio/sentences/6854.mp3?v=fb94d2e67d50",
+              "clozeTarget": "endemic"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Pale and easily tired because the blood carries too little oxygen.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "As puzzling as a riddle whose answer nobody has ever worked out.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Winning people's fondness with small, charming ways.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Belonging to the world of scholars and their research.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "So few in number that the whole species may soon be gone.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1510,
+          "definition": "Living naturally in one region and nowhere else.",
+          "plainLanguageDefinition": "Of a plant or animal, found wild in just one part of the world.",
+          "senseOrder": 2,
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1510.mp3?v=4fe3aa849c8b",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "prevalent",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "widespread",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "entrenched",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "rife",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "pervasive",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "rare",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "uncommon",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "sporadic",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Endemic joins Greek en, in, and demos, people: an endemic problem is settled in among the people of one place."
+      ]
+    },
+    {
+      "wordId": 657,
+      "headword": "ethos",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈiθɑs/",
+      "syllables": 2,
+      "difficultyTier": 1,
+      "frequencyRank": 88605,
+      "etymology": "In Ancient Greek, ethos was a person's character, and also a custom or habit. Ethics comes from ethikos, an adjective formed from it; English uses ethos mostly for the character of a group.",
+      "roots": [
+        "ethos"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "cultural ethos",
+        "democratic ethos",
+        "egalitarian ethos"
+      ],
+      "audioUrl": "audio/words/657.mp3?v=c957eaa0ca0f",
+      "hookAudioUrl": "audio/hooks/657.mp3?v=b804dc071805",
+      "senses": [
+        {
+          "senseId": 1448,
+          "definition": "The outlook and values that give an organization or community its own recognizable character.",
+          "plainLanguageDefinition": "What a group of people cares about and believes in, as seen in how it does things.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1448.mp3?v=54527de4d84c",
+          "examples": [
+            {
+              "exampleId": 6734,
+              "text": "The commune had a make-do ethos, so nothing was thrown out until it had been patched at least twice.",
+              "audioUrl": "audio/sentences/6734.mp3?v=29e356c4090b",
+              "clozeTarget": "ethos"
+            },
+            {
+              "exampleId": 6735,
+              "text": "Punk's do-it-yourself ethos inspired bands to record, press and sell their own albums.",
+              "audioUrl": "audio/sentences/6735.mp3?v=d54f62b1b9c9",
+              "clozeTarget": "ethos"
+            },
+            {
+              "exampleId": 6736,
+              "text": "The library kept its ethos of welcoming everyone, even after the new board proposed charging for membership.",
+              "audioUrl": "audio/sentences/6736.mp3?v=b18135119e61",
+              "clozeTarget": "ethos"
+            },
+            {
+              "exampleId": 6737,
+              "text": "At the climbing club, the ethos was simple: leave the rock as you found it and never abandon a partner.",
+              "audioUrl": "audio/sentences/6737.mp3?v=f6eebad55220",
+              "clozeTarget": "ethos"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "The note of sorrow in a play or novel that brings its audience close to tears.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The unintended comedy of a grand speech or scene that suddenly goes flat.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The field in which researchers watch wild animals to learn why they act as they do.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The ancestral background that a person shares with others of the same descent.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The physical desire that draws lovers together.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1496,
+          "definition": "In rhetoric, the trust a speaker wins by coming across as honest and well informed.",
+          "plainLanguageDefinition": "In persuasion, the trust a speaker builds with listeners, one of the three classic appeals with pathos and logos.",
+          "senseOrder": 2,
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1496.mp3?v=124c24a4f06b",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "spirit",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "character",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "culture",
+          "relationType": "synonym"
+        }
+      ],
+      "mnemonics": [
+        "Ethos and ethics both go back to the Greek word ethos, meaning character. A group's ethos is its character."
+      ]
+    },
+    {
+      "wordId": 658,
+      "headword": "fallible",
+      "partOfSpeech": "adjective",
+      "ipa": "/ˈfæləbəl/",
+      "syllables": 3,
+      "difficultyTier": 3,
+      "frequencyRank": 448536,
+      "etymology": "Latin fallere, to deceive, gave Medieval Latin fallibilis, which could mean deceitful as well as liable to err. Today's fallible has the second meaning, and it is not related to fall.",
+      "roots": [
+        "fallere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "fallible human beings",
+        "humans are fallible"
+      ],
+      "audioUrl": "audio/words/658.mp3?v=23d8147896ac",
+      "hookAudioUrl": "audio/hooks/658.mp3?v=d14072a6fb81",
+      "senses": [
+        {
+          "senseId": 1449,
+          "definition": "Liable to get things wrong now and then, however expert or well made.",
+          "plainLanguageDefinition": "Not perfect, and bound to be wrong some of the time.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1449.mp3?v=9b55bf7a5879",
+          "examples": [
+            {
+              "exampleId": 6738,
+              "text": "Umpires are fallible, so the league now lets managers ask for a video review of close calls.",
+              "audioUrl": "audio/sentences/6738.mp3?v=e182803b8d14",
+              "clozeTarget": "fallible"
+            },
+            {
+              "exampleId": 6739,
+              "text": "The spellchecker is fallible: it let \"form\" through when I meant \"from\".",
+              "audioUrl": "audio/sentences/6739.mp3?v=769a994858bd",
+              "clozeTarget": "fallible"
+            },
+            {
+              "exampleId": 6740,
+              "text": "Eyewitnesses are fallible, and innocent people have gone to prison because someone picked out the wrong face.",
+              "audioUrl": "audio/sentences/6740.mp3?v=51ebccca7fc8",
+              "clozeTarget": "fallible"
+            },
+            {
+              "exampleId": 6741,
+              "text": "When the famous navigator steered them onto a sandbank, the crew learned that even experts are fallible.",
+              "audioUrl": "audio/sentences/6741.mp3?v=dc9a14373f95",
+              "clozeTarget": "fallible"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Within the range of what people could actually manage to do.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Left unplanted for a season to let tired soil recover.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Good-natured with everyone, including people only just met.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Made to melt at a fairly low heat, as certain metals are.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Apt to fall apart into crumbs at a light touch.",
+              "kind": "mc",
+              "difficulty": 3
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "imperfect",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "flawed",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "error-prone",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "unerring",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "perfect",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "flawless",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Fallible, fail and false all go back to the Latin verb fallere, to deceive. A fallible person sometimes fails and gets things wrong."
+      ]
+    },
+    {
+      "wordId": 659,
+      "headword": "fiduciary",
+      "partOfSpeech": "adjective",
+      "ipa": "/fəˈduʃiˌɛri/",
+      "syllables": 5,
+      "difficultyTier": 2,
+      "frequencyRank": 246341,
+      "etymology": "Trust runs all through its history: the Latin verb fidere, to trust, gave fiducia, trust, and then fiduciarius, held in trust. The same verb is behind confide and confident.",
+      "roots": [
+        "fidere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "fiduciary duty",
+        "fiduciary responsibility",
+        "fiduciary relationship",
+        "breach of fiduciary duty"
+      ],
+      "audioUrl": "audio/words/659.mp3?v=d30b7412ebbe",
+      "hookAudioUrl": "audio/hooks/659.mp3?v=c78a0a930563",
+      "senses": [
+        {
+          "senseId": 1451,
+          "definition": "Having to do with the legal duty to manage someone's affairs for that person's benefit and not one's own.",
+          "plainLanguageDefinition": "Involving a legal duty to handle someone else's money or business for their good, not yours.",
+          "senseOrder": 1,
+          "register": "technical",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1451.mp3?v=ab060ac7e409",
+          "examples": [
+            {
+              "exampleId": 6742,
+              "text": "As executor of her neighbor's will, Dana had a fiduciary duty to get a fair price for the house, so she could not sell it cheaply to a friend.",
+              "audioUrl": "audio/sentences/6742.mp3?v=0921923c1cc0",
+              "clozeTarget": "fiduciary"
+            },
+            {
+              "exampleId": 6743,
+              "text": "The agent broke his fiduciary obligation when he steered the singer toward a contract that paid him a secret commission.",
+              "audioUrl": "audio/sentences/6743.mp3?v=01df16060c8a",
+              "clozeTarget": "fiduciary"
+            },
+            {
+              "exampleId": 6744,
+              "text": "Trustees of the charity were reminded of their fiduciary role: the donations had to serve the shelter, never their own businesses.",
+              "audioUrl": "audio/sentences/6744.mp3?v=65d9b21ce1d9",
+              "clozeTarget": "fiduciary"
+            },
+            {
+              "exampleId": 6745,
+              "text": "The treasurer lent the club's money to his own company, a clear breach of his fiduciary responsibility to the members.",
+              "audioUrl": "audio/sentences/6745.mp3?v=90203cd77e11",
+              "clozeTarget": "fiduciary"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Belonging to the branch of government that runs the courts.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "Owed by sons and daughters to the parents who raised them.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "Typical of an age when lords ruled from castles and peasants worked their fields.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "Owned by a parent company while keeping a separate name and staff.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "Left in an estate after the debts and named gifts have been dealt with.",
+              "kind": "mc",
+              "difficulty": 2
+            }
+          ]
+        }
+      ],
+      "relations": [],
+      "mnemonics": [
+        "Fiduciary, like the dog's name Fido, goes back to Latin words for trust and faith. A fiduciary duty falls on someone you trust with what is yours."
+      ]
+    },
+    {
+      "wordId": 660,
+      "headword": "galvanize",
+      "partOfSpeech": "verb",
+      "ipa": "/ˈɡælvəˌnaɪz/",
+      "syllables": 3,
+      "difficultyTier": 5,
+      "frequencyRank": 1627477,
+      "etymology": "The jolt was once a real one: to galvanize was to apply an electric current, after Luigi Galvani, the Italian who studied electricity in frogs' legs. English took the verb from French galvaniser.",
+      "roots": [],
+      "watchOut": null,
+      "pairings": [
+        "galvanized into action",
+        "galvanize support",
+        "galvanize public opinion"
+      ],
+      "audioUrl": "audio/words/660.mp3?v=e149808451f3",
+      "hookAudioUrl": "audio/hooks/660.mp3?v=7292f7aa6425",
+      "senses": [
+        {
+          "senseId": 1452,
+          "definition": "Jolt a person or group out of inaction and into energetic effort.",
+          "plainLanguageDefinition": "To stir people up so strongly that they get busy doing something right away.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1452.mp3?v=e15430088677",
+          "examples": [
+            {
+              "exampleId": 6746,
+              "text": "The near miss at the crosswalk galvanized residents, and by nightfall hundreds had signed a petition for a traffic light.",
+              "audioUrl": "audio/sentences/6746.mp3?v=75a53495cf06",
+              "clozeTarget": "galvanized"
+            },
+            {
+              "exampleId": 6747,
+              "text": "News that the old theater would be torn down galvanized its fans into raising the money to buy it.",
+              "audioUrl": "audio/sentences/6747.mp3?v=ecfd6867ec20",
+              "clozeTarget": "galvanized"
+            },
+            {
+              "exampleId": 6748,
+              "text": "For years the committee did nothing; then a leaked memo galvanized its members into drafting new safety rules.",
+              "audioUrl": "audio/sentences/6748.mp3?v=41039287c8d8",
+              "clozeTarget": "galvanized"
+            },
+            {
+              "exampleId": 6749,
+              "text": "Sputnik's launch in 1957 galvanized the United States, which soon poured money into science education and space research.",
+              "audioUrl": "audio/sentences/6749.mp3?v=5d13dc3b1a62",
+              "clozeTarget": "galvanized"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Flit from party to party and town to town just for fun.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Cook raw rubber with sulfur until it turns tough and springy.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Smash windows, scrawl on walls or otherwise wreck public property.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Hold back part of a worker's wages, by court order, until a debt is paid.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Tramp along with a heavy, ungainly step.",
+              "kind": "mc",
+              "difficulty": 5
+            }
+          ]
+        },
+        {
+          "senseId": 1497,
+          "definition": "Give iron or steel a skin of zinc that keeps rust away.",
+          "plainLanguageDefinition": "To give metal goods such as nails, buckets and fences a zinc coat so they will not rust.",
+          "senseOrder": 2,
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1497.mp3?v=d056dc45b535",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "rouse",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "spur",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "electrify",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "energize",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "mobilize",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "discourage",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "lull",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Galvanize honors Luigi Galvani, who made dead frogs' legs kick with electricity. To galvanize people is to give them that kind of jolt."
+      ]
+    },
+    {
+      "wordId": 661,
+      "headword": "gravitas",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈɡrævəˌtɑs/",
+      "syllables": 3,
+      "difficultyTier": 5,
+      "frequencyRank": 3260643,
+      "etymology": "English took the word unchanged from Latin, where gravitas could already mean seriousness as well as weight. It is built on gravis, heavy or serious, which also lies behind grave and gravity.",
+      "roots": [
+        "gravis"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "sense of gravitas",
+        "add gravitas",
+        "intellectual gravitas"
+      ],
+      "audioUrl": "audio/words/661.mp3?v=6922cf041a8d",
+      "hookAudioUrl": "audio/hooks/661.mp3?v=c19c1754d7b0",
+      "senses": [
+        {
+          "senseId": 1455,
+          "definition": "Weight of character, shown in a calm and solemn manner that carries authority.",
+          "plainLanguageDefinition": "A serious, steady way of carrying yourself that earns other people's respect.",
+          "senseOrder": 1,
+          "register": "formal",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1455.mp3?v=35d355f068a1",
+          "examples": [
+            {
+              "exampleId": 6750,
+              "text": "Padded robes and a gray beard could not give the teenager the gravitas that the part of King Lear demands.",
+              "audioUrl": "audio/sentences/6750.mp3?v=df236a26791c",
+              "clozeTarget": "gravitas"
+            },
+            {
+              "exampleId": 6751,
+              "text": "The board wanted a chair with gravitas, someone whose quiet word could settle a quarrel among billionaires.",
+              "audioUrl": "audio/sentences/6751.mp3?v=62bfbde26452",
+              "clozeTarget": "gravitas"
+            },
+            {
+              "exampleId": 6752,
+              "text": "Giggling through the oath robbed the new mayor of whatever gravitas the robes and brass band had lent him.",
+              "audioUrl": "audio/sentences/6752.mp3?v=d80f51cfe24f",
+              "clozeTarget": "gravitas"
+            },
+            {
+              "exampleId": 6753,
+              "text": "The historian narrates the film with gravitas, giving each battle the solemn weight that a jokier script would have lost.",
+              "audioUrl": "audio/sentences/6753.mp3?v=62b772f32531",
+              "clozeTarget": "gravitas"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "The mutual tug between masses that raises the ocean tides.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "The warm wish to thank or repay someone for a kindness.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "A wrong suffered at someone's hands that still rankles.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "The pleasure of getting what one has longed for.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "A nagging annoyance that wears down a person's patience.",
+              "kind": "mc",
+              "difficulty": 5
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "dignity",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "seriousness",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "solemnity",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "levity",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "frivolity",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "flippancy",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Gravitas is the Latin word for heaviness. When someone has gravitas, their words carry weight."
+      ]
+    },
+    {
+      "wordId": 662,
+      "headword": "heterogeneous",
+      "partOfSpeech": "adjective",
+      "ipa": "/ˌhɛtərəˈdʒiniəs/",
+      "syllables": 6,
+      "difficultyTier": 1,
+      "frequencyRank": 47333,
+      "etymology": "A mix of kinds is built into the word: Ancient Greek joined heteros, other, and genos, kind, in heterogenes. English has it by way of Medieval Latin.",
+      "roots": [
+        "heteros",
+        "genos"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "heterogeneous group",
+        "heterogeneous population",
+        "highly heterogeneous"
+      ],
+      "audioUrl": "audio/words/662.mp3?v=b92bd4b0aba9",
+      "hookAudioUrl": "audio/hooks/662.mp3?v=5dd6cbb5743c",
+      "senses": [
+        {
+          "senseId": 1456,
+          "definition": "Mixed in makeup, so that no single type describes the whole.",
+          "plainLanguageDefinition": "Full of differences, because the people or things in the group are not alike.",
+          "senseOrder": 1,
+          "register": "formal",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1456.mp3?v=2d53c070415e",
+          "examples": [
+            {
+              "exampleId": 6754,
+              "text": "The jury was heterogeneous: a plumber, a poet, two nurses and a retired banker had little in common.",
+              "audioUrl": "audio/sentences/6754.mp3?v=e3df876a0981",
+              "clozeTarget": "heterogeneous"
+            },
+            {
+              "exampleId": 6755,
+              "text": "Granite is heterogeneous, with pink, white and black grains that you can pick out with the naked eye.",
+              "audioUrl": "audio/sentences/6755.mp3?v=e925a8e56114",
+              "clozeTarget": "heterogeneous"
+            },
+            {
+              "exampleId": 6756,
+              "text": "The label \"small business\" covers a heterogeneous group, from dentists to food trucks to one-person design studios.",
+              "audioUrl": "audio/sentences/6756.mp3?v=4514632794a6",
+              "clozeTarget": "heterogeneous"
+            },
+            {
+              "exampleId": 6757,
+              "text": "Because the tumor was heterogeneous, a drug that killed some of its cells left others untouched.",
+              "audioUrl": "audio/sentences/6757.mp3?v=0240b21e1683",
+              "clozeTarget": "heterogeneous"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Out of step with the beliefs a church or profession treats as settled.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Handed down in the blood, as red hair and some illnesses are.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Hard to place as either male or female from looks or dress.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Generated internally, as a body's own painkillers are.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Innocently open, saying just what comes to mind.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "diverse",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "mixed",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "varied",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "assorted",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "miscellaneous",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "homogeneous",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "uniform",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Heterogeneous joins two Greek roots, hetero (other) and genos (kind). A heterogeneous group holds one kind next to another kind."
+      ]
+    },
+    {
+      "wordId": 663,
+      "headword": "ideologue",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈaɪdiəˌlɑɡ/",
+      "syllables": 4,
+      "difficultyTier": 5,
+      "frequencyRank": 1360833,
+      "etymology": "In the early 1800s Napoleon used the French word idéologue to insult his political opponents, and English borrowed it. Its first half shares a Greek root with idea; the ending goes back to logos, word or speech.",
+      "roots": [
+        "logos"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "political ideologues",
+        "conservative ideologues",
+        "liberal ideologues"
+      ],
+      "audioUrl": "audio/words/663.mp3?v=495261e74326",
+      "hookAudioUrl": "audio/hooks/663.mp3?v=6840ca65cf20",
+      "senses": [
+        {
+          "senseId": 1458,
+          "definition": "A believer who judges everything by one political or social doctrine and refuses to bend.",
+          "plainLanguageDefinition": "Someone so devoted to a political theory that they reject any compromise.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1458.mp3?v=578aaae77c3f",
+          "examples": [
+            {
+              "exampleId": 6758,
+              "text": "An ideologue on the school board voted against free lunches because, to her, every government program was theft.",
+              "audioUrl": "audio/sentences/6758.mp3?v=d0f7701d5be8",
+              "clozeTarget": "ideologue"
+            },
+            {
+              "exampleId": 6759,
+              "text": "Ask him about potholes and you get a lecture on the evils of capitalism; he is an ideologue, not a mayor.",
+              "audioUrl": "audio/sentences/6759.mp3?v=142c05ea5c32",
+              "clozeTarget": "ideologue"
+            },
+            {
+              "exampleId": 6760,
+              "text": "In college she was an ideologue who quoted the party manifesto at dinner, but running a small town taught her to make deals.",
+              "audioUrl": "audio/sentences/6760.mp3?v=966398fffab2",
+              "clozeTarget": "ideologue"
+            },
+            {
+              "exampleId": 6761,
+              "text": "The president wanted a practical diplomat for the talks, not an ideologue who would recite party doctrine at every turn.",
+              "audioUrl": "audio/sentences/6761.mp3?v=d0e7a968f6a1",
+              "clozeTarget": "ideologue"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "A rabble-rouser who would sooner inflame voters than reason with them.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "A teacher of the young, especially a stern and fussy one.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "A worshipper who kneels before statues and prays to them.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "A scientist who tracks how plants, animals and their surroundings affect one another.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "A scholar of scripture and the nature of God.",
+              "kind": "mc",
+              "difficulty": 5
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "zealot",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "partisan",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "dogmatist",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "pragmatist",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "moderate",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Ideologue and idea share a Greek root. An ideologue has one big idea and measures the whole world against it."
+      ]
+    },
+    {
+      "wordId": 664,
+      "headword": "impasse",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈɪmˌpæs/",
+      "syllables": 2,
+      "difficultyTier": 1,
+      "frequencyRank": 169228,
+      "etymology": "In French an impasse can be a dead-end street: the word joins im-, not, to a form of passer, to pass. English borrowed it and mostly uses it for talks or tasks that cannot move forward.",
+      "roots": [],
+      "watchOut": null,
+      "pairings": [
+        "reached an impasse",
+        "at an impasse",
+        "political impasse",
+        "break the impasse"
+      ],
+      "audioUrl": "audio/words/664.mp3?v=0da351740d34",
+      "hookAudioUrl": "audio/hooks/664.mp3?v=ecb830dd264f",
+      "senses": [
+        {
+          "senseId": 1459,
+          "definition": "A point in a dispute or task at which nobody can find a way forward.",
+          "plainLanguageDefinition": "A point where you are completely stuck and cannot see any way to go on.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1459.mp3?v=0c5f3decfbc1",
+          "examples": [
+            {
+              "exampleId": 6762,
+              "text": "The jury hit an impasse at eleven votes to one, and the judge had to declare a mistrial.",
+              "audioUrl": "audio/sentences/6762.mp3?v=6c28756ba91c",
+              "clozeTarget": "impasse"
+            },
+            {
+              "exampleId": 6763,
+              "text": "With one sister set on selling the cabin and the other set on keeping it, the family was at an impasse.",
+              "audioUrl": "audio/sentences/6763.mp3?v=df782b430a41",
+              "clozeTarget": "impasse"
+            },
+            {
+              "exampleId": 6764,
+              "text": "The proof reached an impasse on page nine, and for two years no mathematician could find the next step.",
+              "audioUrl": "audio/sentences/6764.mp3?v=2239459e24e9",
+              "clozeTarget": "impasse"
+            },
+            {
+              "exampleId": 6765,
+              "text": "When neither player could force a win, the chess match reached an impasse and they shook hands on a draw.",
+              "audioUrl": "audio/sentences/6765.mp3?v=51c2d90dc95e",
+              "clozeTarget": "impasse"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "A wrongdoer's freedom from any penalty or consequence.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A trick in which someone poses as a person they are not.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A request so inconvenient that it takes advantage of someone's kindness.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A lapse in conduct that causes embarrassment or scandal.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A step onto private land without the owner's leave.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1460,
+          "definition": "A street with only one way in or out.",
+          "plainLanguageDefinition": null,
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1460.mp3?v=29f756972840",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "deadlock",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "stalemate",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "standstill",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "gridlock",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "dead end",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "breakthrough",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Impasse comes from French: im- means not, and passer means to pass. At an impasse, nobody can get past."
+      ]
+    },
+    {
+      "wordId": 665,
+      "headword": "impetus",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈɪmpətəs/",
+      "syllables": 3,
+      "difficultyTier": 1,
+      "frequencyRank": 58849,
+      "etymology": "The push was once an assault: Latin impetus meant an attack or onrush. It goes back to petere, to seek or go at, the verb also found in impetuous, compete and appetite.",
+      "roots": [
+        "petere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "provide the impetus",
+        "impetus for change",
+        "new impetus"
+      ],
+      "audioUrl": "audio/words/665.mp3?v=a6408c0f2106",
+      "hookAudioUrl": "audio/hooks/665.mp3?v=5450fe1f9fbe",
+      "senses": [
+        {
+          "senseId": 1461,
+          "definition": "A cause or pressure that gets an effort under way or gives it new energy.",
+          "plainLanguageDefinition": "The reason or push that makes people finally start doing something.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1461.mp3?v=693349b89a17",
+          "examples": [
+            {
+              "exampleId": 6766,
+              "text": "A heart attack at forty was the impetus he needed to quit smoking and buy running shoes.",
+              "audioUrl": "audio/sentences/6766.mp3?v=2987ceac9a2d",
+              "clozeTarget": "impetus"
+            },
+            {
+              "exampleId": 6767,
+              "text": "The impetus for her first novel was a box of love letters she found in a rented attic.",
+              "audioUrl": "audio/sentences/6767.mp3?v=77f887a33d89",
+              "clozeTarget": "impetus"
+            },
+            {
+              "exampleId": 6768,
+              "text": "Talk of a bike lane had gone nowhere for years until a cyclist's death gave the project new impetus.",
+              "audioUrl": "audio/sentences/6768.mp3?v=0fda02e017e8",
+              "clozeTarget": "impetus"
+            },
+            {
+              "exampleId": 6769,
+              "text": "Cheap solar panels have provided the impetus for whole villages to give up their diesel generators.",
+              "audioUrl": "audio/sentences/6769.mp3?v=00a125170d78",
+              "clozeTarget": "impetus"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "A habit of acting first and weighing the consequences later.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A show of disrespect toward a god or a sacred place.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A cocky rudeness toward people who are owed respect.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A charge of guilt or bad motives laid against someone.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A fidgety annoyance at having to wait one's turn.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1498,
+          "definition": "The forward drive that an object has once it is moving.",
+          "plainLanguageDefinition": "The drive that carries a rolling ball or a sliding sled onward after the shove is over.",
+          "senseOrder": 2,
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1498.mp3?v=7e42b9946d5b",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "stimulus",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "spur",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "motivation",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "incentive",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "catalyst",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "deterrent",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "hindrance",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Impetus goes back to Latin petere, to go after, the root of compete: an impetus is what gets people to go after a goal."
+      ]
+    },
+    {
+      "wordId": 666,
+      "headword": "incursion",
+      "partOfSpeech": "noun",
+      "ipa": "/ɪnˈkɝʒən/",
+      "syllables": 3,
+      "difficultyTier": 3,
+      "frequencyRank": 458764,
+      "etymology": "An incursion is a run into someone else's land. The word came through Old French from Latin incursio, an attack, from incurrere, to run into or attack, which is built on currere, to run.",
+      "roots": [
+        "currere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "military incursion",
+        "border incursions",
+        "foreign incursions"
+      ],
+      "audioUrl": "audio/words/666.mp3?v=d44a34566c9c",
+      "hookAudioUrl": "audio/hooks/666.mp3?v=22f6327df39b",
+      "senses": [
+        {
+          "senseId": 1463,
+          "definition": "A raid or other quick, unwelcome push into territory held by someone else.",
+          "plainLanguageDefinition": "A sudden move into an area that someone else owns or controls, usually without staying long.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1463.mp3?v=b22b04e60e11",
+          "examples": [
+            {
+              "exampleId": 6770,
+              "text": "Jets scrambled within minutes to turn back the incursion into the island's airspace.",
+              "audioUrl": "audio/sentences/6770.mp3?v=86ae27ed4096",
+              "clozeTarget": "incursion"
+            },
+            {
+              "exampleId": 6771,
+              "text": "The treaty forbade further incursions, but tanks rolled two miles past the line and shelled a village before withdrawing.",
+              "audioUrl": "audio/sentences/6771.mp3?v=7bcc426c5869",
+              "clozeTarget": "incursions"
+            },
+            {
+              "exampleId": 6772,
+              "text": "The campers hung their food in trees after repeated incursions by bears into the cooking tent.",
+              "audioUrl": "audio/sentences/6772.mp3?v=c2d23cfb4e71",
+              "clozeTarget": "incursions"
+            },
+            {
+              "exampleId": 6773,
+              "text": "Viking incursions terrorized the English coast, as crews looted a monastery and sailed off within the day.",
+              "audioUrl": "audio/sentences/6773.mp3?v=089f1f3599ed",
+              "clozeTarget": "incursions"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "A day out arranged for the fun of seeing somewhere new.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "A surgeon's cut, stitched shut once the operation is over.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "A method of solving a problem by breaking it into smaller copies of itself.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "A flip that puts the top at the bottom or the last first.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "A dip that leaves something wholly under water.",
+              "kind": "mc",
+              "difficulty": 3
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "raid",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "invasion",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "foray",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "inroad",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "intrusion",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "withdrawal",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "retreat",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Incursion comes from Latin in-, into, and currere, to run. An incursion runs into land that belongs to someone else."
+      ]
+    },
+    {
+      "wordId": 667,
+      "headword": "juxtapose",
+      "partOfSpeech": "verb",
+      "ipa": "/ˌdʒʌkstəˈpoʊz/",
+      "syllables": 3,
+      "difficultyTier": 5,
+      "frequencyRank": 1410596,
+      "etymology": "French joined Latin juxta, next to, to its own verb poser, to place, and made juxtaposer. English borrowed it with the literal sense, placing side by side, intact.",
+      "roots": [],
+      "watchOut": null,
+      "pairings": [
+        "juxtaposed with",
+        "juxtaposed against",
+        "juxtaposed images"
+      ],
+      "audioUrl": "audio/words/667.mp3?v=0c99f8de5e9d",
+      "hookAudioUrl": "audio/hooks/667.mp3?v=96ba5c1aed65",
+      "senses": [
+        {
+          "senseId": 1466,
+          "definition": "Arrange unlike things next to each other for the sake of comparison.",
+          "plainLanguageDefinition": "To put two very different things together so that people notice the contrast.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1466.mp3?v=ae34b1ed9f60",
+          "examples": [
+            {
+              "exampleId": 6774,
+              "text": "The magazine juxtaposed a food bank queue with a champagne party on facing pages.",
+              "audioUrl": "audio/sentences/6774.mp3?v=12cbd3242e0c",
+              "clozeTarget": "juxtaposed"
+            },
+            {
+              "exampleId": 6775,
+              "text": "By juxtaposing a cheerful tune with bleak lyrics, the songwriter makes listeners uneasy.",
+              "audioUrl": "audio/sentences/6775.mp3?v=da349532d0c3",
+              "clozeTarget": "juxtaposing"
+            },
+            {
+              "exampleId": 6776,
+              "text": "The novel juxtaposes chapters set in a palace with chapters set in its kitchens.",
+              "audioUrl": "audio/sentences/6776.mp3?v=65843ae8330a",
+              "clozeTarget": "juxtaposes"
+            },
+            {
+              "exampleId": 6777,
+              "text": "The chef likes to juxtapose icy sorbet and hot chili on one plate.",
+              "audioUrl": "audio/sentences/6777.mp3?v=e10848e247da",
+              "clozeTarget": "juxtapose"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Shift a piece of music up or down so that it suits another voice.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Treat a claim as settled from the outset without arguing for it.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Leave somebody with a built-in leaning toward an illness or habit.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Put questions to a sworn witness before the trial itself begins.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Make people live under a rule or tax they had no say in.",
+              "kind": "mc",
+              "difficulty": 5
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "compare",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "contrast",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "separate",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Juxtapose joins Latin juxta, meaning next to, with pose: you pose two things next to each other."
+      ]
+    },
+    {
+      "wordId": 668,
+      "headword": "languish",
+      "partOfSpeech": "verb",
+      "ipa": "/ˈlæŋɡwɪʃ/",
+      "syllables": 2,
+      "difficultyTier": 4,
+      "frequencyRank": 741114,
+      "etymology": "At first it meant to grow faint or ill, through French languir from Latin languere, to be faint, also the source of languid and languor. Someone left to languish fades from neglect.",
+      "roots": [
+        "languere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "languish in prison",
+        "languish in obscurity",
+        "left to languish"
+      ],
+      "audioUrl": "audio/words/668.mp3?v=031f66695486",
+      "hookAudioUrl": "audio/hooks/668.mp3?v=69f214e88860",
+      "senses": [
+        {
+          "senseId": 1467,
+          "definition": "Stay stuck in a bad or neglected state with no relief in sight.",
+          "plainLanguageDefinition": "To be left in a bad place or situation for a long time without help or progress.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1467.mp3?v=96a2dd1b82fb",
+          "examples": [
+            {
+              "exampleId": 6778,
+              "text": "The old dog languished in a shelter for two years before a family finally adopted him.",
+              "audioUrl": "audio/sentences/6778.mp3?v=b4aaeb78e417",
+              "clozeTarget": "languished"
+            },
+            {
+              "exampleId": 6779,
+              "text": "Thousands of asylum claims languish in a backlog that grows longer every month.",
+              "audioUrl": "audio/sentences/6779.mp3?v=96f19acf36e7",
+              "clozeTarget": "languish"
+            },
+            {
+              "exampleId": 6780,
+              "text": "Her manuscript languished in a desk drawer for a decade until her daughter found it.",
+              "audioUrl": "audio/sentences/6780.mp3?v=6f0a04c1bac1",
+              "clozeTarget": "languished"
+            },
+            {
+              "exampleId": 6781,
+              "text": "Donated coats languished in a warehouse all winter because nobody had arranged a truck to deliver them.",
+              "audioUrl": "audio/sentences/6781.mp3?v=e71598ac1446",
+              "clozeTarget": "languished"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Crush a rival so thoroughly that the contest is over.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "Sign away a claim or a privilege, often with regret.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "Pour out money or praise as if it could never run short.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "Dart forward in a burst to grab or strike at something.",
+              "kind": "mc",
+              "difficulty": 4
+            },
+            {
+              "lemma": "Smother a flame or a hope until nothing of it remains.",
+              "kind": "mc",
+              "difficulty": 4
+            }
+          ]
+        },
+        {
+          "senseId": 1499,
+          "definition": "Lose strength and health little by little.",
+          "plainLanguageDefinition": "To get weaker and sicker as time passes instead of getting better.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1499.mp3?v=4cc6bed5b1e5",
+          "examples": [],
+          "distractors": []
+        },
+        {
+          "senseId": 1500,
+          "definition": "Ache with longing for someone who is far away.",
+          "plainLanguageDefinition": null,
+          "senseOrder": 3,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1500.mp3?v=75e9c3f59700",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "stagnate",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "suffer",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "rot",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "thrive",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "flourish",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "prosper",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Languish and languid share the Latin root languere, to be faint or weak: whatever languishes lies there too weak to move on."
+      ]
+    },
+    {
+      "wordId": 669,
+      "headword": "latent",
+      "partOfSpeech": "adjective",
+      "ipa": "/ˈleɪtənt/",
+      "syllables": 2,
+      "difficultyTier": 1,
+      "frequencyRank": 38627,
+      "etymology": "A latent fault lies hidden, which is just what the Latin verb latere meant. Its participle latens became latent in Old French, and English took the word from there.",
+      "roots": [],
+      "watchOut": null,
+      "pairings": [
+        "latent infection",
+        "latent potential",
+        "latent defects",
+        "remain latent"
+      ],
+      "audioUrl": "audio/words/669.mp3?v=e06d1e31f1bb",
+      "hookAudioUrl": "audio/hooks/669.mp3?v=0434363d320b",
+      "senses": [
+        {
+          "senseId": 1470,
+          "definition": "Present beneath the surface but not yet showing or in use.",
+          "plainLanguageDefinition": "Already there, but not yet seen, felt or used.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1470.mp3?v=e1a730c15b46",
+          "examples": [
+            {
+              "exampleId": 6782,
+              "text": "Inspectors warned that the bridge had a latent defect that would surface only under heavy loads.",
+              "audioUrl": "audio/sentences/6782.mp3?v=30b66ace741d",
+              "clozeTarget": "latent"
+            },
+            {
+              "exampleId": 6783,
+              "text": "The survey revealed latent demand for night buses: thousands would ride them if they existed.",
+              "audioUrl": "audio/sentences/6783.mp3?v=ff05e1ccd76e",
+              "clozeTarget": "latent"
+            },
+            {
+              "exampleId": 6784,
+              "text": "The rivalry between the brothers stayed latent until their father's will was read.",
+              "audioUrl": "audio/sentences/6784.mp3?v=30599cde59f0",
+              "clozeTarget": "latent"
+            },
+            {
+              "exampleId": 6785,
+              "text": "A desert seed carries latent life that one good rain can awaken.",
+              "audioUrl": "audio/sentences/6785.mp3?v=889b67644ddf",
+              "clozeTarget": "latent"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Going or facing sideways, with no move up or ahead.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Bearing so much weight that it moves slowly or sags.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Strong enough that even a small amount has a big effect.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Sent or said late, once the right day has already gone by.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Quick to forgive and slow to hand out a harsh penalty.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "dormant",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "hidden",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "undeveloped",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "potential",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "active",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "apparent",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "evident",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "manifest",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Latent comes from Latin latere, to lie hidden: a latent talent lies hidden until something brings it out."
+      ]
+    },
+    {
+      "wordId": 670,
+      "headword": "nepotism",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈnɛpəˌtɪzəm/",
+      "syllables": 4,
+      "difficultyTier": 3,
+      "frequencyRank": 544897,
+      "etymology": "Some popes made their nephews and other relatives cardinals, and Italian named the habit nepotismo, which goes back to Latin nepos (\"nephew\"). The word came into English through French.",
+      "roots": [],
+      "watchOut": "Strictly, nepotism favors relatives and cronyism favors friends, though some people use nepotism for both.",
+      "pairings": [
+        "corruption and nepotism",
+        "nepotism and cronyism",
+        "accusations of nepotism"
+      ],
+      "audioUrl": "audio/words/670.mp3?v=aa443cad5f90",
+      "hookAudioUrl": "audio/hooks/670.mp3?v=889f6b98d707",
+      "senses": [
+        {
+          "senseId": 1472,
+          "definition": "Favoring one's own family when handing out jobs, contracts or other benefits.",
+          "plainLanguageDefinition": "Unfairly helping family members get ahead, for example by hiring them.",
+          "senseOrder": 1,
+          "register": "disapproving",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1472.mp3?v=78388c1e8986",
+          "examples": [
+            {
+              "exampleId": 6786,
+              "text": "When the chief surgeon's son was given the top residency without an interview, nurses muttered about nepotism.",
+              "audioUrl": "audio/sentences/6786.mp3?v=54881ccd66c7",
+              "clozeTarget": "nepotism"
+            },
+            {
+              "exampleId": 6787,
+              "text": "To prevent nepotism, the firm bars managers from hiring or supervising their own relatives.",
+              "audioUrl": "audio/sentences/6787.mp3?v=f73b47af4869",
+              "clozeTarget": "nepotism"
+            },
+            {
+              "exampleId": 6788,
+              "text": "She hid the fact that the editor was her aunt, so that nobody could put her promotion down to nepotism.",
+              "audioUrl": "audio/sentences/6788.mp3?v=3cef7c45fa55",
+              "clozeTarget": "nepotism"
+            },
+            {
+              "exampleId": 6789,
+              "text": "Half the orchestra's board shared one surname, a sign of nepotism that donors found hard to ignore.",
+              "audioUrl": "audio/sentences/6789.mp3?v=f7fa952a78ad",
+              "clozeTarget": "nepotism"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Governing by one person's will, with no law or court to stop it.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Steering every conversation back to one's own talents and triumphs.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Leading a person into a trance and then planting suggestions.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Calling up spirits of the dead, often to ask what lies ahead.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Rejecting every moral rule and every claim that life has a point.",
+              "kind": "mc",
+              "difficulty": 3
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "favoritism",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "cronyism",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "patronage",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "impartiality",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "fairness",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Nepotism goes back to Latin nepos, nephew: popes once gave high church posts to their nephews."
+      ]
+    },
+    {
+      "wordId": 671,
+      "headword": "ostracize",
+      "partOfSpeech": "verb",
+      "ipa": "/ˈɑstrəˌsaɪz/",
+      "syllables": 3,
+      "difficultyTier": 5,
+      "frequencyRank": 4142090,
+      "etymology": "To ostracize a man was once to vote him out of Athens: citizens scratched his name on an ostrakon, a piece of broken pottery. Ancient Greek ostrakizein, the verb for this, was built on ostrakon.",
+      "roots": [],
+      "watchOut": null,
+      "pairings": [
+        "socially ostracized",
+        "feel ostracized",
+        "ostracized from society"
+      ],
+      "audioUrl": "audio/words/671.mp3?v=e36103a72806",
+      "hookAudioUrl": "audio/hooks/671.mp3?v=25297ccb0217",
+      "senses": [
+        {
+          "senseId": 1473,
+          "definition": "Cut a person off from a group as a sign of shared disapproval.",
+          "plainLanguageDefinition": "To shut someone out of a group and refuse to have anything to do with them.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1473.mp3?v=80f17284273f",
+          "examples": [
+            {
+              "exampleId": 6790,
+              "text": "After he testified against his own family, his cousins ostracized him and left him off every invitation.",
+              "audioUrl": "audio/sentences/6790.mp3?v=05c46d1a97b2",
+              "clozeTarget": "ostracized"
+            },
+            {
+              "exampleId": 6791,
+              "text": "Neighbors ostracized the widow, crossing the street whenever she came near.",
+              "audioUrl": "audio/sentences/6791.mp3?v=0c4f297677ad",
+              "clozeTarget": "ostracized"
+            },
+            {
+              "exampleId": 6792,
+              "text": "Cyclists who report doping are often ostracized, with nobody willing to sit beside them on the team bus.",
+              "audioUrl": "audio/sentences/6792.mp3?v=714f42479531",
+              "clozeTarget": "ostracized"
+            },
+            {
+              "exampleId": 6793,
+              "text": "The sect ostracizes members who marry outsiders, and even their parents stop writing to them.",
+              "audioUrl": "audio/sentences/6793.mp3?v=d80032868cc5",
+              "clozeTarget": "ostracizes"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Write out the violin, horn and drum parts for a tune.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Swing to one side and then the other in a regular rhythm.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Change from gristle to bone as a child grows up.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Get in the way of a task or a path so that nothing moves.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Use jokes and parody to show how foolish the powerful can be.",
+              "kind": "mc",
+              "difficulty": 5
+            }
+          ]
+        },
+        {
+          "senseId": 1501,
+          "definition": "Send a citizen of ancient Athens into exile for ten years by public vote.",
+          "plainLanguageDefinition": "In ancient Athens, to vote to send a citizen away from the city for ten years.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1501.mp3?v=7a1f8441e58d",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "shun",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "exclude",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "banish",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "blackball",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "welcome",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "include",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "accept",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Ostracize comes from Greek ostrakon, a piece of broken pottery: Athenians scratched a man's name on one to vote him into exile."
+      ]
+    },
+    {
+      "wordId": 672,
+      "headword": "parity",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈpærəti/",
+      "syllables": 3,
+      "difficultyTier": 1,
+      "frequencyRank": 66171,
+      "etymology": "Latin par meant \"equal\", so two rivals at parity are level with each other. English took the word from French parité, from Late Latin paritas, and peer and disparity share the root.",
+      "roots": [
+        "par"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "gender parity",
+        "achieve parity",
+        "price parity",
+        "pay parity"
+      ],
+      "audioUrl": "audio/words/672.mp3?v=6068994e276c",
+      "hookAudioUrl": "audio/hooks/672.mp3?v=bb472184b6f2",
+      "senses": [
+        {
+          "senseId": 1475,
+          "definition": "An even footing between groups or rivals, with neither side ahead of the other.",
+          "plainLanguageDefinition": "When two groups have just as much as each other, so neither one is better off.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1475.mp3?v=a8eecf0e043d",
+          "examples": [
+            {
+              "exampleId": 6694,
+              "text": "The law requires parity in health insurance, so a plan may not limit visits to a psychiatrist more tightly than visits to a surgeon.",
+              "audioUrl": "audio/sentences/6694.mp3?v=5df68edb9b11",
+              "clozeTarget": "parity"
+            },
+            {
+              "exampleId": 6695,
+              "text": "Electric cars are close to price parity with gasoline models, so cost is no longer a reason to put off switching.",
+              "audioUrl": "audio/sentences/6695.mp3?v=09cdac336aa0",
+              "clozeTarget": "parity"
+            },
+            {
+              "exampleId": 6696,
+              "text": "Both navies kept building ships until they reached parity, with forty destroyers each.",
+              "audioUrl": "audio/sentences/6696.mp3?v=53de4b2153f8",
+              "clozeTarget": "parity"
+            },
+            {
+              "exampleId": 6697,
+              "text": "A salary cap was meant to bring parity to the league, where the same two rich clubs had won every title for a decade.",
+              "audioUrl": "audio/sentences/6697.mp3?v=852a5d499c8e",
+              "clozeTarget": "parity"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "A mocking copy of a well-known style or work, played for laughs.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A complete lack of dirt or foreign matter in a substance.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A dislike of spending that makes a person count every penny.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "The people not yet born who will one day look back on us.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "A way of talking that marks someone as part of a certain trade or crowd.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1486,
+          "definition": "The property that separates odd whole numbers from even ones.",
+          "plainLanguageDefinition": "In math, whether a whole number is odd or even.",
+          "senseOrder": 2,
+          "register": "technical",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1486.mp3?v=8fde6b254122",
+          "examples": [],
+          "distractors": []
+        },
+        {
+          "senseId": 1487,
+          "definition": "A one-for-one exchange rate between two currencies.",
+          "plainLanguageDefinition": "In finance, when two currencies can be swapped one for one.",
+          "senseOrder": 3,
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1487.mp3?v=7c3513cc865e",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "equality",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "equivalence",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "inequality",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "imbalance",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Parity comes from Latin par, equal, the same par used in golf: two sides at parity are on a par with each other."
+      ]
+    },
+    {
+      "wordId": 673,
+      "headword": "protracted",
+      "partOfSpeech": "adjective",
+      "ipa": "/prəˈtræktɪd/",
+      "syllables": 3,
+      "difficultyTier": 1,
+      "frequencyRank": 96179,
+      "etymology": "A protracted dispute has been dragged out, and Latin protrahere, the source of protract, joins pro- (\"forth\") to trahere (\"to drag, pull\"). Tractor and extract contain the same verb.",
+      "roots": [
+        "trahere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "protracted war",
+        "protracted negotiations",
+        "protracted struggle"
+      ],
+      "audioUrl": "audio/words/673.mp3?v=8653d94781f9",
+      "hookAudioUrl": "audio/hooks/673.mp3?v=97fd74f58804",
+      "senses": [
+        {
+          "senseId": 1478,
+          "definition": "Dragged out over a long stretch of time, often to the weariness of everyone involved.",
+          "plainLanguageDefinition": "Taking a very long time to finish, so that people grow tired of it.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1478.mp3?v=c014ae2f27b8",
+          "examples": [
+            {
+              "exampleId": 6698,
+              "text": "The protracted renovation, planned for six weeks, left the family cooking on a camp stove for a year and a half.",
+              "audioUrl": "audio/sentences/6698.mp3?v=61d8ab6dae90",
+              "clozeTarget": "protracted"
+            },
+            {
+              "exampleId": 6699,
+              "text": "The search for a new conductor was so protracted that the orchestra played three full seasons under guests.",
+              "audioUrl": "audio/sentences/6699.mp3?v=c21119c6c1ab",
+              "clozeTarget": "protracted"
+            },
+            {
+              "exampleId": 6700,
+              "text": "The siege was protracted: winter came and went twice before the gates opened.",
+              "audioUrl": "audio/sentences/6700.mp3?v=ee6881ecbc01",
+              "clozeTarget": "protracted"
+            },
+            {
+              "exampleId": 6701,
+              "text": "Her recovery was protracted, with five operations and many months of learning to walk again.",
+              "audioUrl": "audio/sentences/6701.mp3?v=891391af5650",
+              "clozeTarget": "protracted"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Eager to shield someone from harm, sometimes more than that person would like.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Drawn away from the matter at hand by noise, worry or some passing thought.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Able to fold or slide out of sight between uses.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Set down in a signed agreement, and so binding on both sides.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Quick to take the first step, without waiting to be asked or pushed.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "prolonged",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "lengthy",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "drawn-out",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "extended",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "brief",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "short",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Protracted goes back to Latin trahere, to drag, the same root as tractor: a protracted meeting gets dragged along hour after hour."
+      ]
+    },
+    {
+      "wordId": 674,
+      "headword": "punitive",
+      "partOfSpeech": "adjective",
+      "ipa": "/ˈpjunətɪv/",
+      "syllables": 3,
+      "difficultyTier": 1,
+      "frequencyRank": 107404,
+      "etymology": "Latin poena, \"penalty\", gave the verb punire, \"to punish\", and punitive comes from that verb through Medieval Latin and French. Punish, penal and impunity belong to the same family.",
+      "roots": [
+        "poena"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "punitive damages",
+        "punitive measures",
+        "punitive expedition",
+        "punitive action"
+      ],
+      "audioUrl": "audio/words/674.mp3?v=7620d216f78d",
+      "hookAudioUrl": "audio/hooks/674.mp3?v=43f956a08601",
+      "senses": [
+        {
+          "senseId": 1479,
+          "definition": "Meant to make someone suffer for having done wrong.",
+          "plainLanguageDefinition": "Done to punish someone, not to help them or fix a problem.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1479.mp3?v=e307489f6a6e",
+          "examples": [
+            {
+              "exampleId": 6794,
+              "text": "The school dropped punitive detentions and asked pupils to repair whatever they had broken.",
+              "audioUrl": "audio/sentences/6794.mp3?v=090a69dd567c",
+              "clozeTarget": "punitive"
+            },
+            {
+              "exampleId": 6795,
+              "text": "Jurors added punitive damages on top of the repair costs to teach the reckless builder a lesson.",
+              "audioUrl": "audio/sentences/6795.mp3?v=16c1aaa34b0c",
+              "clozeTarget": "punitive"
+            },
+            {
+              "exampleId": 6796,
+              "text": "The landlord's late fee was plainly punitive: five hundred dollars for a rent check that came one day late.",
+              "audioUrl": "audio/sentences/6796.mp3?v=7f673d8865b0",
+              "clozeTarget": "punitive"
+            },
+            {
+              "exampleId": 6797,
+              "text": "After the raid, the general sent a punitive expedition to burn the rebels' farms.",
+              "audioUrl": "audio/sentences/6797.mp3?v=1cefdd14000e",
+              "clozeTarget": "punitive"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Assumed to hold a certain role, with no firm proof of it.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Left over from an early stage, with few of the later refinements.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Laughably weak or small next to what is needed.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Sharp enough in smell or taste to make the eyes water.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Known for showing up on the dot, however early the hour.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        },
+        {
+          "senseId": 1502,
+          "definition": "Harsh enough to hurt those who must pay it, as a tax or tariff can be.",
+          "plainLanguageDefinition": "Of a tax, price or fee, so high that paying it really hurts.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1502.mp3?v=cb193b7e58e5",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "disciplinary",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "penal",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "retributive",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "rehabilitative",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "forgiving",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Punitive and punish share the Latin root punire, to punish: a punitive fine is there to punish."
+      ]
+    },
+    {
+      "wordId": 675,
+      "headword": "quell",
+      "partOfSpeech": "verb",
+      "ipa": "/kwɛl/",
+      "syllables": 1,
+      "difficultyTier": 3,
+      "frequencyRank": 341866,
+      "etymology": "To quell a revolt is to kill it off: Old English cwellan, the source of quell, meant \"to kill\". The sense later softened from taking a life to putting an end to trouble.",
+      "roots": [],
+      "watchOut": null,
+      "pairings": [
+        "quell the rebellion",
+        "quell the violence",
+        "quell the unrest",
+        "quell dissent"
+      ],
+      "audioUrl": "audio/words/675.mp3?v=3af9cbf2ac12",
+      "hookAudioUrl": "audio/hooks/675.mp3?v=f63a489c2d92",
+      "senses": [
+        {
+          "senseId": 1480,
+          "definition": "Bring a riot or revolt to an end by using force.",
+          "plainLanguageDefinition": "To stop fighting or unrest by taking firm control.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1480.mp3?v=0cef88efbd3d",
+          "examples": [
+            {
+              "exampleId": 6798,
+              "text": "The governor sent in troops to quell the uprising in the port.",
+              "audioUrl": "audio/sentences/6798.mp3?v=93d05da461db",
+              "clozeTarget": "quell"
+            },
+            {
+              "exampleId": 6799,
+              "text": "Rome needed several legions to quell the slave revolt led by Spartacus.",
+              "audioUrl": "audio/sentences/6799.mp3?v=3eb11bd78531",
+              "clozeTarget": "quell"
+            },
+            {
+              "exampleId": 6800,
+              "text": "Stewards finally quelled the brawl that broke out in the stands after the last whistle.",
+              "audioUrl": "audio/sentences/6800.mp3?v=5d713e2ae57c",
+              "clozeTarget": "quelled"
+            },
+            {
+              "exampleId": 6801,
+              "text": "The captain quelled the mutiny by locking its leaders below deck.",
+              "audioUrl": "audio/sentences/6801.mp3?v=ff3beac94106",
+              "clozeTarget": "quelled"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Feel your courage give way in front of something frightening.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Argue over a few cents or the exact wording of a sentence.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Swallow a drink in long, eager gulps.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Ask for an explanation of a bill or figure that looks wrong.",
+              "kind": "mc",
+              "difficulty": 3
+            },
+            {
+              "lemma": "Have your home in a place, whether a castle or a cave.",
+              "kind": "mc",
+              "difficulty": 3
+            }
+          ]
+        },
+        {
+          "senseId": 1503,
+          "definition": "Push down a strong feeling, such as panic, until it passes.",
+          "plainLanguageDefinition": "To get a strong feeling, such as panic, under control.",
+          "senseOrder": 2,
+          "register": null,
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1503.mp3?v=cac5e934f7de",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "suppress",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "subdue",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "crush",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "quash",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "incite",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "foment",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "provoke",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Quell comes from Old English cwellan, to kill: to quell a riot is to kill it off."
+      ]
+    },
+    {
+      "wordId": 676,
+      "headword": "recuse",
+      "partOfSpeech": "verb",
+      "ipa": "/rɪˈkjuz/",
+      "syllables": 2,
+      "difficultyTier": 5,
+      "frequencyRank": 11304033,
+      "etymology": "A judge who recuses herself turns a case down, and the word comes from Latin recusare, \"to refuse\" or \"to object to\". That verb joins re- to causa (\"reason, lawsuit\"), which is also inside excuse and accuse.",
+      "roots": [
+        "causa"
+      ],
+      "watchOut": null,
+      "pairings": [],
+      "audioUrl": "audio/words/676.mp3?v=84134e43bb8d",
+      "hookAudioUrl": "audio/hooks/676.mp3?v=df01e77339a8",
+      "senses": [
+        {
+          "senseId": 1482,
+          "definition": "Excuse oneself from a case or decision because of a personal stake in it.",
+          "plainLanguageDefinition": "To step back from judging something because you may not be fair about it.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1482.mp3?v=72dc4aa6121a",
+          "examples": [
+            {
+              "exampleId": 6802,
+              "text": "The judge recused herself from the trial because she owned shares in the company being sued.",
+              "audioUrl": "audio/sentences/6802.mp3?v=127affb5a098",
+              "clozeTarget": "recused"
+            },
+            {
+              "exampleId": 6803,
+              "text": "When his daughter's school applied for the grant, the councilman recused himself from the vote.",
+              "audioUrl": "audio/sentences/6803.mp3?v=d9fb40b2fb45",
+              "clozeTarget": "recused"
+            },
+            {
+              "exampleId": 6804,
+              "text": "A prize panelist should recuse herself from the judging if a former student is on the shortlist.",
+              "audioUrl": "audio/sentences/6804.mp3?v=475afb8fcbe7",
+              "clozeTarget": "recuse"
+            },
+            {
+              "exampleId": 6805,
+              "text": "Recusing himself from the merger talks, the director explained that his wife worked for the rival bank.",
+              "audioUrl": "audio/sentences/6805.mp3?v=be89e466f7c9",
+              "clozeTarget": "Recusing"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "Point to someone as the person behind a crime or a wrong.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Make enough money to cover an earlier loss.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Knock down an argument by showing where it fails.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Tell someone sharply that their conduct was out of line.",
+              "kind": "mc",
+              "difficulty": 5
+            },
+            {
+              "lemma": "Come up more than once, with gaps in between.",
+              "kind": "mc",
+              "difficulty": 5
+            }
+          ]
+        },
+        {
+          "senseId": 1504,
+          "definition": "Object to a judge or juror as too biased to take part.",
+          "plainLanguageDefinition": "In law, to ask that a judge or juror be taken off a case because they may be unfair.",
+          "senseOrder": 2,
+          "register": "technical",
+          "alsoMeans": true,
+          "audioUrl": "audio/definitions/1504.mp3?v=2b81d6991347",
+          "examples": [],
+          "distractors": []
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "disqualify",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "withdraw",
+          "relationType": "synonym"
+        }
+      ],
+      "mnemonics": [
+        "Recuse and excuse both contain Latin causa, a reason or a legal case: a judge who recuses herself is excused from the case."
+      ]
+    },
+    {
+      "wordId": 677,
+      "headword": "sedition",
+      "partOfSpeech": "noun",
+      "ipa": "/sɪˈdɪʃən/",
+      "syllables": 3,
+      "difficultyTier": 2,
+      "frequencyRank": 245955,
+      "etymology": "Sedition pulls people away from their rulers. Latin built seditio (\"discord, rebellion\") out of sed- (\"apart\") and itio (\"a going\"), and the word came into English through Old French.",
+      "roots": [],
+      "watchOut": "Sedition is not treason: it is stirring people up against their government, while treason is betraying your country, as by helping its enemies in a war.",
+      "pairings": [
+        "charged with sedition",
+        "guilty of sedition",
+        "sedition laws"
+      ],
+      "audioUrl": "audio/words/677.mp3?v=2258f1015768",
+      "hookAudioUrl": "audio/hooks/677.mp3?v=6c53a0ff044d",
+      "senses": [
+        {
+          "senseId": 1484,
+          "definition": "The offense of urging people to defy or bring down their government.",
+          "plainLanguageDefinition": "Trying to get people to rise up against their government.",
+          "senseOrder": 1,
+          "register": "formal",
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1484.mp3?v=1803289cd277",
+          "examples": [
+            {
+              "exampleId": 6806,
+              "text": "The printer was arrested for sedition after his pamphlets told soldiers to turn their guns on the king.",
+              "audioUrl": "audio/sentences/6806.mp3?v=a41618fda35d",
+              "clozeTarget": "sedition"
+            },
+            {
+              "exampleId": 6807,
+              "text": "Colonial officials treated any speech calling for independence as sedition.",
+              "audioUrl": "audio/sentences/6807.mp3?v=e1ea6f720fdd",
+              "clozeTarget": "sedition"
+            },
+            {
+              "exampleId": 6808,
+              "text": "Prosecutors argued that his broadcasts were sedition because they urged listeners to storm parliament.",
+              "audioUrl": "audio/sentences/6808.mp3?v=b56d189a1c24",
+              "clozeTarget": "sedition"
+            },
+            {
+              "exampleId": 6809,
+              "text": "The newspaper could attack the minister's policies freely, but a call to overthrow the state was sedition.",
+              "audioUrl": "audio/sentences/6809.mp3?v=4f0a2b63f142",
+              "clozeTarget": "sedition"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "The calming of a patient with drugs before a painful procedure.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "The act of tempting someone into love or into a bad choice.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "The endless suffering said to await sinners after death.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "The handing over of a suspect to face trial abroad.",
+              "kind": "mc",
+              "difficulty": 2
+            },
+            {
+              "lemma": "The journey of a team into wild or unmapped country.",
+              "kind": "mc",
+              "difficulty": 2
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "subversion",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "incitement",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "agitation",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "loyalty",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "allegiance",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Sedition joins Latin sed, apart, and itio, a going: people stirred by sedition break away from their rulers."
+      ]
+    },
+    {
+      "wordId": 678,
+      "headword": "stringent",
+      "partOfSpeech": "adjective",
+      "ipa": "/ˈstrɪndʒənt/",
+      "syllables": 2,
+      "difficultyTier": 1,
+      "frequencyRank": 87800,
+      "etymology": "Stringent rules are tight ones: the word was borrowed from the participle of Latin stringere, \"to draw tight\". Strict, strain and constrict all go back to the same verb.",
+      "roots": [
+        "stringere"
+      ],
+      "watchOut": null,
+      "pairings": [
+        "stringent requirements",
+        "stringent standards",
+        "stringent rules",
+        "stringent measures"
+      ],
+      "audioUrl": "audio/words/678.mp3?v=c00aeb09125a",
+      "hookAudioUrl": "audio/hooks/678.mp3?v=dfaccab0cbab",
+      "senses": [
+        {
+          "senseId": 1485,
+          "definition": "Strict in what it demands, and not easy to satisfy.",
+          "plainLanguageDefinition": "Very strict, with tough rules that have to be followed.",
+          "senseOrder": 1,
+          "register": null,
+          "alsoMeans": false,
+          "audioUrl": "audio/definitions/1485.mp3?v=02d4f0c962d1",
+          "examples": [
+            {
+              "exampleId": 6810,
+              "text": "Farms must pass stringent inspections before they can put the organic label on their produce.",
+              "audioUrl": "audio/sentences/6810.mp3?v=66fb2e08f32d",
+              "clozeTarget": "stringent"
+            },
+            {
+              "exampleId": 6811,
+              "text": "The stringent dress code left no choice: black shoes, white shirt and no jewelry at all.",
+              "audioUrl": "audio/sentences/6811.mp3?v=cca8dad674c1",
+              "clozeTarget": "stringent"
+            },
+            {
+              "exampleId": 6812,
+              "text": "Drinking water faces more stringent limits on lead than water used to irrigate fields.",
+              "audioUrl": "audio/sentences/6812.mp3?v=ce741911fc59",
+              "clozeTarget": "stringent"
+            },
+            {
+              "exampleId": 6813,
+              "text": "So stringent were the contest rules that an entry one word over the limit was thrown out.",
+              "audioUrl": "audio/sentences/6813.mp3?v=24b2ebd1b4b9",
+              "clozeTarget": "stringent"
+            }
+          ],
+          "distractors": [
+            {
+              "lemma": "So loud and harsh in tone that listeners wince.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Full of tough fibers that catch between the teeth.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Dependent on how some other matter turns out in the end.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Motionless for so long that green slime has formed on top.",
+              "kind": "mc",
+              "difficulty": 1
+            },
+            {
+              "lemma": "Picked with care because it helps a larger plan succeed.",
+              "kind": "mc",
+              "difficulty": 1
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "relatedLemma": "strict",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "rigorous",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "exacting",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "demanding",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "tight",
+          "relationType": "synonym"
+        },
+        {
+          "relatedLemma": "lax",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "lenient",
+          "relationType": "antonym"
+        },
+        {
+          "relatedLemma": "loose",
+          "relationType": "antonym"
+        }
+      ],
+      "mnemonics": [
+        "Stringent comes from Latin stringere, to draw tight: stringent rules are drawn tight, with no slack."
       ]
     }
   ]
