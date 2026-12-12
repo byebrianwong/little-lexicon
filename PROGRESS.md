@@ -5191,3 +5191,62 @@ words, keeping the single reminder (no new setting) and all three actions.
   notification and each button.
 - The new Storybook stories (Screens/Word page) were not run through
   Chromatic.
+
+## Row hints losing their last word on Android 15 and later (2026-12-18)
+
+On Android, "no timer" on Home could show as "no", and "Regular to Expert" as
+"Regular to". `ListRow` now keeps the whole hint.
+
+### Cause
+
+A React Native bug (https://github.com/react/react-native/issues/53286). React
+Native measures text by letter widths. On Android 15 and later, Android breaks
+lines by the ink instead. An italic r or t leans past its letter width, so the
+text is slightly wider than its box. The last word wraps to a second line that is
+outside the measured height, so it is never shown.
+
+- Newsreader Italic at 15 points: "no timer" leans out by 0.60, "Regular to
+  Expert" by 0.26, "sixty seconds" by 0. The first two were cut and the third
+  never was.
+- A cut hint starts at the same x as a whole one, so the measured width was right.
+- It comes and goes. Text drawn for the first time after a launch was usually
+  whole, and later text was usually cut. React Native reuses text views, which
+  would explain that, but this was not traced.
+- The real app has it too, not only Storybook: signing out and back in cut "no
+  timer" every time.
+
+### Fix
+
+`ListRow` adds a trailing space to the hint on Android. Android counts the space
+when it measures and ignores it when it breaks lines, so the box is wide enough. A
+negative right margin of the same width (3.5 points) keeps the words in place.
+Padding would not work, because it does not give the text itself more room.
+
+### Checked
+
+| Android 16 emulator, hints cut | Before | After |
+| --- | --- | --- |
+| Storybook, "no timer" | 20 of 24 | 0 of 24 |
+| Storybook, "Regular to Expert" | 12 of 16 | 0 of 16 |
+| Storybook, "sixty seconds" | 0 of 24 | 0 of 24 |
+| Real app after sign-out and sign-in, "no timer" | 5 of 5 | 0 of 5 |
+
+- The whole hints start at the same pixel before and after the fix.
+- System text at 1.3 and 2 times: the hints are whole and the row title wraps.
+- Android 14 (not affected by the bug): whole, 3 of 3 after sign-ins.
+- iOS simulator: Home is identical pixel for pixel. Web: the space and the margin
+  do not apply, and the hint ends at the edge of the row.
+- `tsc`, lint and 479 Jest tests pass.
+- All native runs used Expo Go. No release build and no real phone.
+
+### For the next step
+
+- **Only row hints are fixed.** Any text can lose its last word this way, italics
+  most of all. At 2 times text size, Home's "Level 8. 490 of 600 XP toward level
+  9." seemed to stop at "toward"; this was not confirmed. The fix for the whole app
+  is a config plugin that sets `android:useBoundsForWidth` to false in the Android
+  theme. It changes the native fingerprint, so it needs a new EAS build.
+- React Native's own fix is https://github.com/react/react-native/pull/58280. Once
+  the app has it, remove `HINT_SLACK` and the margin from `ListRow`.
+- To test this, the emulator must run Android 15 or later. The SDK on this Mac now
+  has `system-images;android-36;google_apis;arm64-v8a`.
