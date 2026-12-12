@@ -133,6 +133,17 @@ When it reports back, fix what it found, clear the `checker` block of each word
 you changed, and send those words back to the same subagent (SendMessage) to
 score again.
 
+Give the reviewer a blind copy to read. "Do not read the `review` block" is
+not enough: on 2026-12-12 two extras reviewers printed the whole worksheet and
+saw the writer's scores, so their 20 words were scored again by a fresh
+reviewer. Make the copy with this (from `pipeline/`), tell the reviewer to
+read only the copy, and have it write its scores into the worksheet with a
+script that touches only `checker`:
+
+```
+python3 -I -c "import json,sys; d=json.load(open(sys.argv[1])); [w.pop(k,None) for w in d['words'] for k in ('review','checker','problems')]; json.dump(d,open(sys.argv[2],'w'),indent=2,ensure_ascii=False)" <worksheet> <copy>
+```
+
 Where to draw the line on copying (agreed on the first batch): a definition,
 wrong answer or other sense scores 3 when it reproduces a dictionary's whole
 definition word for word or with one word changed, and a search confirms the
@@ -232,7 +243,8 @@ For a request like "add 100 more words". First done on 2026-10-12 (abjure
 to venal, word ids 318 to 417), then again the same day (acolyte to wry,
 ids 418 to 517; 470 to 481 were held back unused), then on 2026-10-17
 (adjudicate to wrest, ids 518 to 617), then on 2026-11-16 (praxis and 20
-more, attrition to verdant, ids 618 to 638).
+more, attrition to verdant, ids 618 to 638), then on 2026-12-12 (40 words,
+accretion to stringent, ids 639 to 678).
 
 1. Pick the words and check each one before it goes in, because a word's id
    is permanent once it is in the record. It must not already be in the
@@ -276,9 +288,10 @@ more, attrition to verdant, ids 618 to 638).
    entries" section.
 3. From `pipeline/`, run `npx tsx src/run.ts --only=words`, then
    `--only=senses`. Both are free (Datamuse and WordNet). Do not run the
-   `generate` stage; with no API key it skips itself. `words` looks up
-   every word on Datamuse and took 16.5 minutes for 626 words on
-   2026-11-16, so run it in the background.
+   `generate` stage; with no API key it skips itself. `words` looks up on
+   Datamuse only the words the record does not have yet: 14 seconds for 40
+   new words on 2026-12-12. A run that looks up the whole list takes longer
+   (16.5 minutes for 626 words on 2026-11-16), so run it in the background.
 4. `words` re-tiers the whole list into five equal groups, so some existing
    words move one tier (55 of 291 on 2026-10-12). That is expected. The
    level picker's sample words are checked by
@@ -292,6 +305,11 @@ more, attrition to verdant, ids 618 to 638).
 6. Have each writer also write its words' pronunciations to a
    `headword<TAB>/ipa/` file in the scratchpad, and each reviewer check them.
    Then run `curate.ts ipa` on all of them at once (see "Pronunciation").
+7. `apply`, `ipa` and `extras apply` each remake clips, and each later step
+   makes some of them stale again. For new words, put
+   `KOKORO_PYTHON=/nonexistent` in front of those commands to skip the audio
+   step, then run `npx tsx src/run.ts --only=audio` and `--only=export` once
+   at the end.
 
 A new word that still fails after the last review round cannot be left out
 of `apply` the way an existing word can: it would ship with only WordNet's
@@ -556,6 +574,15 @@ before handing a worksheet over.
 - **Two look-alikes that mean the same thing.** lucid and limpid on languid
   both meant "clear", so a learner could rule out both at once. Give each
   option a different meaning.
+- **A fact check the dictionaries would have settled.** On 2026-12-12
+  endemic's anemic option said "short of iron in the blood" (anemia is too
+  few healthy red blood cells; low iron is one cause), and antecedent's
+  emoji example left the hyphen out of the 1980s smiley. Check the facts in
+  options and examples, not only the wording.
+- **A plain definition that can be read backwards.** endemic's "never really
+  going away in a particular place, as some diseases and problems do" seems
+  to say that some diseases do go away. Read a trailing "as ... do" against
+  the negative before it.
 - **Stale `problems` lists.** A worksheet's `problems` is written when the
   worksheet is made and is not updated. Reviewers kept reporting old
   "like ..." problems that a writer had already fixed. `check` is the
@@ -892,6 +919,9 @@ not obvious. `roots` is scored here too.
   are a known trap in this repo (cabal's initials story, sagacious from sage;
   see "Traps found so far"). Wiktionary's sycophant entry itself tells the
   "showing the fig" story as a story; say no more than the sources support.
+- Wiktionary can disagree with itself. Its juxtapose page gives Latin
+  ponere, while its pose page gives pausare. Look up the base word too, and
+  stop the origin where the pages agree.
 - If Wiktionary marks an origin as uncertain or unknown, say so ("Of
   uncertain origin, perhaps from ...", "Of unknown origin.").
 - Never copy Wiktionary, Etymonline or any dictionary's wording. Take the
@@ -994,6 +1024,9 @@ the like. Most words get null.
 - Prefer partners that show the meaning (a noun, a verb) over ones that fit
   any word ("abated somewhat").
 - Empty is fine when nothing is common.
+- Do not repeat one phrase with different pronouns. recuse's "recuse
+  himself", "recuse themselves" and "recused herself" failed twice on
+  2026-12-12. A reflexive verb with no other common partner gets none.
 - 5: common pairings that show the first sense. 4: common, but one is
   generic. 3: one is rare or belongs to another sense. 2: invented or
   unnatural. 1: ungrammatical or wrong.

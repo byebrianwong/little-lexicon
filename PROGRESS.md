@@ -2216,9 +2216,9 @@ in wrong answers. Curation will catch it word by word.
 ### Where to pick up
 
 - Follow `.claude/skills/improve-words/SKILL.md`, starting at "Start here".
-- `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-11-30:
-  all 600 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
-  `extras status`: all 600 have an extras review. The extras reviewers'
+- `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-12-12:
+  all 640 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
+  `extras status`: all 640 have an extras review. The extras reviewers'
   follow-ups (wrong and missing other senses on 11 words) are fixed. Batch 5
   of the re-review of older words
   (the last 89 last reviewed before 2026-10-17) is still to do. Every word has
@@ -2231,6 +2231,7 @@ in wrong answers. Curation will catch it word by word.
   place to start. Pronunciations are outside the rubric; see
   "Pronunciation" in the skill.
 - To add new words, follow "Adding new words" in the skill.
+  The 2026-12-12 entry below lists 44 candidates to start from.
 - For a request like "improve 100 more words", follow "Big runs" in the
   skill: `next --count=100 --split=8`, one writer and one reviewer subagent
   per worksheet, `check` all the worksheets together, then apply them one at
@@ -2822,6 +2823,65 @@ in wrong answers. Curation will catch it word by word.
     outside the purview of", which is marked formal). Writers on new
     extras worksheets set verdict "pass" after filling empty fields;
     `extras check` rejects that, and the verdict must be "fixed".
+- 2026-12-12: added 40 words (ids 639 to 678), with their extras. All 40 fixed
+  on both rubrics, 0 flagged. Status now: 640 of 640 taught words reviewed,
+  640 with extras.
+  - The words: accretion, antecedent, bespoke, cadre, charlatan, clemency,
+    complicit, confluence, contentious, contiguous, delineate, derelict,
+    dichotomy, duress, echelon, edifice, emissary, endemic, ethos, fallible,
+    fiduciary, galvanize, gravitas, heterogeneous, ideologue, impasse,
+    impetus, incursion, juxtapose, languish, latent, nepotism, ostracize,
+    parity, protracted, punitive, quell, recuse, sedition, stringent.
+  - Chosen as in "Adding new words". 888 candidates were new to the list, 637
+    of them in the 0.3 to 4 band and in WordNet. 313 were checked for their
+    Google Books trend, and 100 were picked. Brian then asked for 40.
+  - The shortlist check swapped 6 of the 40: staunch (near stalwart), tenet
+    (near precept, and a film title), innuendo (the noun for insinuate),
+    permeate (near pervasive and imbue), discursive (senses conflict) and
+    estrange (people meet only "estranged") went out; stringent, parity,
+    sedition, quell, punitive and incursion came in.
+  - Left over for the next run, with frequency and trend already checked but
+    not the shortlist check: categorical, contrarian, curtail, desecrate,
+    despot, disquiet, edict, emanate, embolden, entrench, envisage, epitome,
+    expedite, farcical, feign, fester, figurehead, fledgling, forgo, fruition,
+    gaffe, grievous, heady, hyperbole, illusory, impregnable, indiscriminate,
+    intrepid, jaded, magnate, oligarchy, opulent, perpetuate, pittance,
+    plebiscite, precarious, pretext, quibble, reprieve, sully, throes,
+    unwieldy, vanguard, wistful.
+  - The checker advised against these as well: embroil, enshrine, forthright,
+    pander, proliferate, retribution, sordid, travesty, vehement, vindictive.
+    Its reasons: near a taught word (sordid/squalid, proliferate/burgeon,
+    forthright/candor, vehement/fervid), loosely used (travesty), met only as
+    a participle (embroil), inflated by titles (retribution), a crude noun
+    sense (pander), widely known (vindictive), or a news sense WordNet may
+    lack (enshrine).
+  - The words stage took 14 seconds, because it looks up only words that are
+    not in the record yet. It moved 23 existing words one tier.
+  - First senses changed from WordNet's where a learner needs another one: for
+    example, parity is equality (not the number of children born), and
+    languish is being left stuck.
+  - Main review: 8 of 40 failed the first round (latent, sedition, clemency,
+    edifice, endemic, ideologue, impetus, incursion). 3 of the 8 were
+    copying (edifice, ideologue, incursion), far fewer than on earlier runs.
+    The writers were told to run `tools/dictionary-defs.py` on every
+    look-alike before writing, which probably helped. The rest
+    were weak look-alikes (clemency), a wrong answer that fit a blank
+    (latent), hooks (sedition named no Latin part; impetus used a sound the
+    spoken word lacks) and, on endemic, a plain definition that could be read
+    backwards and an anemia option that was wrong in fact.
+  - echelon took four rounds. It passed round 2 with a warning, and then a
+    main-session rewrite followed Cambridge.
+  - Extras: 6 of 40 failed their first round (parity, quell, recuse,
+    ideologue, juxtapose, charlatan). recuse has no pairings on purpose: its
+    only common phrase is the reflexive one. juxtapose has no roots, because
+    the sources disagree on where French poser comes from.
+  - The first reviewers of two extras sheets (20 words) saw the writer's
+    scores by printing the whole worksheet. A fresh reviewer scored all 20
+    again from copies without them, and the skill now says to make that copy.
+    The main-sheet reviewers were only told not to read the scores.
+  - Possible next fixes the reviewers named: fiduciary's noun sense,
+    stringent's money sense, derelict's noun (a homeless person) and
+    disparage's missing root par, which would link it to parity.
 
 ## The placement test no longer finishes during render
 
