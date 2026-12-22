@@ -15,6 +15,7 @@
 import { forwardRef } from 'react';
 import {
   ActivityIndicator,
+  Platform,
   Pressable,
   RefreshControl,
   ScrollView,
@@ -477,6 +478,22 @@ export const Button = forwardRef<View, ButtonProps>(function Button(
 });
 
 /**
+ * Keeps Android 15 and later from dropping the last word of a row's hint.
+ *
+ * React Native measures text by letter widths, but Android draws it by the ink,
+ * and an italic r or t leans past its letter width. The text is then a pixel or
+ * two wider than its box, so the last word wraps to a second line that is never
+ * shown ("no timer" became "no"). Android counts a trailing space when it
+ * measures and ignores it when it breaks lines, so the space makes the box wide
+ * enough. The negative margin on the hint is the width of that space, which
+ * keeps the words against the edge of the row.
+ *
+ * React Native fixes this in https://github.com/react/react-native/pull/58280.
+ * Remove the space and the margin once the app is on a version that has it.
+ */
+const HINT_SLACK = Platform.OS === 'android' ? ' ' : '';
+
+/**
  * A full-width row in a list of actions, separated by hairlines. The title is
  * the action; `detail` is an italic aside at the right.
  */
@@ -521,7 +538,12 @@ export function ListRow({
       >
         {title}
       </Text>
-      {detail ? <Note className="text-[15px]">{detail}</Note> : null}
+      {detail ? (
+        <Note className="text-[15px] android:-mr-[3.5px]">
+          {detail}
+          {HINT_SLACK}
+        </Note>
+      ) : null}
       {showArrow ? <Icon name="arrow-right" /> : null}
     </Pressable>
   );
