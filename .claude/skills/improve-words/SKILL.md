@@ -240,7 +240,11 @@ yourself before writing any main-session fix.
 worksheet with those pages and lists the ones that share a lot of wording.
 Run it before and after writing. It compares words, so it misses a copied
 frame written with synonyms: on 2026-12-22 the reviewers found 11 such words
-that it had not flagged. An empty list is not a pass.
+that it had not flagged. An empty list is not a pass. `--words=lien,waive`
+limits it to some words. It reads extras worksheets too, but skips `origin`,
+`hook` and `watchOut`, because the downloaded texts are definitions and
+examples. Run it again on every main-session fix: on 2026-12-22 it caught one
+of those as well.
 
 For a big run, prepare the reading before you start any writer. On 2026-12-22,
 with this preparation, 18 of 88 words failed round 1. Batches without it
@@ -284,8 +288,9 @@ to venal, word ids 318 to 417), then again the same day (acolyte to wry,
 ids 418 to 517; 470 to 481 were held back unused), then on 2026-10-17
 (adjudicate to wrest, ids 518 to 617), then on 2026-11-16 (praxis and 20
 more, attrition to verdant, ids 618 to 638), then on 2026-12-12 (40 words,
-accretion to stringent, ids 639 to 678), then on 2026-12-22 (32 words,
-categorical to wistful, ids 679 to 710).
+accretion to stringent, ids 639 to 678), then twice on 2026-12-22 (32 words,
+categorical to wistful, ids 679 to 710, and 50 words for real-world use,
+accrue to windfall, ids 740 to 789).
 
 1. Pick the words and check each one before it goes in, because a word's id
    is permanent once it is in the record. It must not already be in the
@@ -317,6 +322,13 @@ categorical to wistful, ids 679 to 710).
    - Avoid words whose meaning is disputed today (bemused, enormity): the
      app shows one first sense, so either choice misleads.
 
+   When the request asks for words that are useful in the real world, look
+   for words an adult meets in contracts, bills, news, medicine and work
+   (accrue, lien, waive, benign, prognosis). These run more frequent than
+   literary words. On 2026-12-22 five of the 50 were kept above the band
+   (proxy 6.6, waive 5.5, contingent 5.2, susceptible 4.7, collateral 4.6),
+   because many adults meet them without being sure what they mean.
+
    Start from two or three times as many candidates as you need. On the
    second run, about 1,000 candidates gave 650 in the band. Literary words
    mostly fall under 0.3: on 2026-11-16 only 15 of 147 (hagiography,
@@ -325,6 +337,20 @@ categorical to wistful, ids 679 to 710).
    these rules before the words go in; it swapped 5 of 100, and 4 of 21 on
    2026-11-16. Give it each word's parts of speech in the prompt: a checker
    that opened the WordNet entry files timed out twice.
+   If another session may be adding words at the same time (look for sibling
+   worktrees with changes to `pipeline/data/content-db.json`), raise the
+   `counters` in `content-db.json` before step 3, so the two sessions never
+   give one id to two words. Ids are permanent, and gaps are fine. On
+   2026-12-22 this left 679 to 739 for the other session, which used 679 to
+   710. The session that
+   merges second joins the two records by id, runs `words` again for the
+   tiers, runs `curate.ts status` to find repeated options, and exports.
+   To join them, compare both records with the commit they split from, table
+   by table, matching rows by `id` (clips by `path`). Take the other branch's
+   record, add this branch's new rows and changed fields, and keep the higher
+   of each counter. Stop if both branches changed the same field. Git cannot
+   do this: it reported a conflict in the record on 2026-12-22, and the join
+   had none.
 2. Add the words to the seed file as a dated section above the "messy
    entries" section.
 3. From `pipeline/`, run `npx tsx src/run.ts --only=words`, then
@@ -663,6 +689,32 @@ before handing a worksheet over.
   The next try, "From an earlier time, not the present one", failed too. That
   is bygone: an erstwhile captain is still here, and only the job is over.
   Ask what exactly has ended, changed or been left out.
+- **Options that share one sentence frame.** On 2026-12-22 four of
+  amicable's five options read "So ... that ...", while its definition did
+  not, so the definition stood out. Vary the frames within a word.
+- **A definition much longer than its options.** redact's definition was 91
+  characters and its options 48 to 58, so the right answer could be picked
+  by length. Keep the definition near the length of its options, and give
+  either/or pairs and trailing clauses to both or to neither.
+- **An option that is the target's opposite.** shortfall on windfall, a gap
+  in money against a gain in money. The rubric bars antonyms, and a
+  look-alike can be one.
+- **An option that describes the wrong side of the word.** conducive's
+  conclusive option described a claim that has been proven ("so well
+  supported by the evidence that ..."). Conclusive evidence does the
+  proving. Test the option on the look-alike's most common phrase.
+- **A first sense that is too narrow.** benign covered only growths and
+  health, though the word is used for anything harmless. stipend said "every
+  month or term", which shut out weekly pay. Test the definition against
+  every example and against the word's other common uses.
+- **Money, law and medicine that do not add up.** accrue's example said that
+  paying a car loan off one month early "saves real money" (it saves a few
+  dollars). insolvent's figures showed little cash, not insolvency.
+  discretionary's example got the US airline refund rule wrong. Work out the
+  numbers and look up the rule, or write a scene that needs neither.
+- **An example where a set phrase wants another word.** "the hikers' last
+  recourse" stands where people say "last resort", and resort was in the
+  word's own synonyms. Say the sentence with each synonym in the blank.
 - **Stale `problems` lists.** A worksheet's `problems` is written when the
   worksheet is made and is not updated. Reviewers kept reporting old
   "like ..." problems that a writer had already fixed. `check` is the
@@ -1013,6 +1065,9 @@ not obvious. `roots` is scored here too.
   facts and write the sentence yourself. Short shared facts ("from Latin
   insula, island") are not copying; a source's whole sentence or its order of
   clauses is.
+- Name the word again where "it" could mean the root. "Latin latus is at the
+  heart of it ... It was an adjective first" failed on 2026-12-22
+  (collateral), because the second "it" read as latus.
 - Repeating what the hook says is fine (the owner's decision).
 - Keep the language names plain: "Latin", "Old French", "Ancient Greek". Use
   the source's spelling for the source word, with macrons if you like; the
@@ -1074,8 +1129,13 @@ The `register` of the first sense, and of each other sense.
   label is on the phrase entry it points to, which the cache does not hold;
   open that page before deciding Longman leaves the sense unmarked (purview,
   2026-11-30).
+  A Longman page can also hold a second entry from the Longman Business
+  Dictionary, with its own labels. Only the main entry counts (accrue,
+  2026-12-22, was marked formal from the business entry and failed).
 - `technical` is for an other sense from a specialist field (insular's
-  "relating to the insula of the brain").
+  "relating to the insula of the brain"). Legal and money words whose first
+  sense carries a "law" or "finance" label in those dictionaries stay null
+  (affidavit, lien, indict).
 - 5: the label matches the learner's dictionaries, or null rightly. 3: a
   label that is defensible but not needed, or a missing label that matters.
   2: a label that misleads (approving on a disapproving word). 1: wrong.
@@ -1090,6 +1150,10 @@ the like. Most words get null.
 - It must be true. When usage is disputed (nonplussed meaning "unfazed",
   fulsome meaning "generous"), describe it as a dispute, not as a settled
   error or a settled meaning.
+- Find evidence that people really mix the words up (a usage note, or the
+  mistake turning up in print). An opposite or a word that looks similar is
+  not enough. proponent/opponent and redact/retract came out again on
+  2026-12-22 for lack of it.
 - Write it yourself. Usage notes in Merriam-Webster, Oxford and Cambridge are
   dictionary text like any other.
 - 5: a real, common mix-up, stated correctly and briefly; or null on a word

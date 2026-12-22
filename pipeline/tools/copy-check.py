@@ -10,6 +10,10 @@ It is a first filter, not a verdict. It compares words, so it misses a copied
 frame written with synonyms ("a large amount of" for "a great deal of"), and
 it flags short plain phrasing that every dictionary shares. Read the pages too.
 
+It reads main and extras worksheets. On an extras worksheet it skips `origin`,
+`hook` and `watchOut`, because the downloaded texts are definitions and
+examples, not etymologies or usage notes.
+
 Usage, from `pipeline/`:
 
     python3 -I tools/copy-check.py out/curate/worksheet-X.json [more.json ...]
@@ -109,11 +113,15 @@ def texts(entry):
     yield 'definition', head, entry['definition'], False
     yield 'plain', head, entry['plain'], False
     for i, sense in enumerate(entry['otherSenses']):
-        yield f'otherSense {i + 1}', head, sense, False
-    for wrong in entry['wrongAnswers']:
+        # An extras worksheet holds a plain definition with each other sense.
+        extras = isinstance(sense, dict)
+        yield f'otherSense {i + 1}', head, sense['definition'] if extras else sense, False
+        if extras and sense.get('plain'):
+            yield f'otherSense {i + 1} plain', head, sense['plain'], False
+    for wrong in entry.get('wrongAnswers', []):
         yield f"wrong answer ({wrong['lookalike']})", wrong['lookalike'].lower(), wrong['meaning'], False
     for i, example in enumerate(entry['examples']):
-        yield f'example {i + 1}', head, example['text'], True
+        yield f'example {i + 1}', head, example if isinstance(example, str) else example['text'], True
 
 
 def main():
