@@ -4,11 +4,12 @@
 //
 // Two problems with feeds like this shaped the design:
 //
-// - A stray tap must not lose a word. Tapping the page does nothing; only the
-//   buttons act. Scrolling back always shows the same word again, because the
-//   loaded words never change order.
+// - A stray tap must not lose a word. Tapping the definition or the example
+//   only reads it out; the buttons at the bottom are what act on the word.
+//   Scrolling back always shows the same word again, because the loaded words
+//   never change order.
 // - Each choice can be undone. The card swaps its buttons for a line saying
-//   what happened and an Undo.
+//   what happened and an undo icon.
 //
 // The screen owns the words, the marks and every write (app/(app)/browse.tsx).
 // This view lays them out and reports which word is on screen.
@@ -26,17 +27,18 @@ import {
   Button,
   H2,
   Headword,
+  IconButton,
   Label,
   Muted,
   Note,
   Pronunciation,
   Row,
   Spinner,
-  TextButton,
 } from '@/components/ui';
 import { Icon } from '@/components/Icon';
 import { colors } from '@/theme/colors';
-import { speakDefinition, speakSentence, speakWord } from '@/lib/audio';
+import { DefinitionLine, ExampleLine } from '@/components/ReadAloud';
+import { speakWord } from '@/lib/audio';
 import { exampleForVisit } from '@/lib/examples';
 import type { WordContent } from '@/lib/types';
 import { toneOf, watchOutOf } from '@/lib/wordExtras';
@@ -75,7 +77,11 @@ type Page =
 
 const pageKey = (p: Page) => (p.kind === 'word' ? String(p.word.wordId) : p.kind);
 
-const HINT = Platform.OS === 'web' ? 'Scroll for the next word' : 'Swipe up for the next word';
+const NEXT_HINT =
+  Platform.OS === 'web' ? 'Scroll for the next word' : 'Swipe up for the next word';
+// Nothing on the page shows that the text can be tapped, so the first page
+// says it.
+const HEAR_HINT = 'Tap a line to hear it';
 
 export function FeedView(props: FeedViewProps) {
   const { words, isLoading, failed, exhausted, isLoadingMore, onLoadMore } = props;
@@ -222,7 +228,6 @@ function WordPage({
   // The feed only has words the learner has not met, so this is the first
   // visit (lib/examples): the sentence a session first shows for the word too.
   const example = exampleForVisit(word, 0);
-  const definition = sense?.plainLanguageDefinition ?? sense?.definition ?? '';
   // Of the extras (components/WordExtras), a page shows only the tone label,
   // which takes no height, and the "Watch out" note, which only some words
   // have. The note is for words people think they know but misread, which is
@@ -240,6 +245,7 @@ function WordPage({
           <Pronunciation
             ipa={word.ipa}
             headword={word.headword}
+            wordId={word.wordId}
             onPress={() => {
               if (soundEnabled) void speakWord(word);
             }}
@@ -252,33 +258,17 @@ function WordPage({
         </View>
 
         <View className="mt-6 border-t border-ink pt-4">
-          <Body className="text-[20px] leading-[29px]">{definition}</Body>
+          {sense ? (
+            <DefinitionLine
+              sense={sense}
+              soundEnabled={soundEnabled}
+              textClassName="text-[20px] leading-[29px]"
+            />
+          ) : null}
           <WatchOut note={watchOut} className="mt-3" />
           {example ? (
-            <Note className="mt-3 text-[17px] leading-[25px]">{`“${example.text}”`}</Note>
+            <ExampleLine example={example} soundEnabled={soundEnabled} className="mt-3" />
           ) : null}
-          <Row className="mt-2 flex-wrap gap-x-6">
-            {sense ? (
-              <TextButton
-                icon="speaker"
-                label="Definition"
-                accessibilityLabel="Definition: hear it read out"
-                onPress={() => {
-                  if (soundEnabled) void speakDefinition(sense);
-                }}
-              />
-            ) : null}
-            {example ? (
-              <TextButton
-                icon="speaker"
-                label="Sentence"
-                accessibilityLabel="Hear the example sentence"
-                onPress={() => {
-                  if (soundEnabled) void speakSentence(example);
-                }}
-              />
-            ) : null}
-          </Row>
         </View>
       </View>
 
@@ -290,7 +280,11 @@ function WordPage({
         onKnow={onKnow}
         onUnknow={onUnknow}
       />
-      {showHint ? <Note className="mt-3 text-center text-[15px]">{HINT}</Note> : null}
+      {showHint ? (
+        <Note className="mt-3 text-center text-[15px]">
+          {soundEnabled ? `${HEAR_HINT}. ${NEXT_HINT}.` : NEXT_HINT}
+        </Note>
+      ) : null}
     </View>
   );
 }
@@ -326,16 +320,16 @@ function Actions({
           onPress={() => onKnow(word)}
         />
         <Button
-          title="Save for later"
-          accessibilityLabel={`Save for later: ${word.headword}`}
-          className="flex-1"
+          title={`Save for later: ${word.headword}`}
+          icon="bookmark"
+          className="w-[72px]"
           onPress={() => onLearn(word)}
         />
       </Row>
     );
   }
 
-  const message = status === 'listed' ? 'Saved for later' : 'Marked as known';
+  const message = status === 'listed' ? 'Saved' : 'Marked as known';
   // A stored "known" has no undo: see feedState for why.
   const undo =
     status === 'listed'
@@ -351,12 +345,7 @@ function Actions({
         <Body accessibilityLiveRegion="polite">{message}</Body>
       </Row>
       {undo ? (
-        <TextButton
-          label="Undo"
-          accessibilityLabel={undo.label}
-          onPress={undo.run}
-          className="self-center"
-        />
+        <IconButton icon="undo" label={undo.label} onPress={undo.run} className="-mr-[12px]" />
       ) : null}
     </Row>
   );

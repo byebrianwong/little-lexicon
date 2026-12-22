@@ -70,6 +70,7 @@ const meta = {
     entries: ENTRIES,
     isLoading: false,
     trackers: TRACKERS,
+    soundEnabled: true,
     onRemove: fn(),
     onStartSession: fn(),
     onPractice: fn(),
@@ -87,7 +88,7 @@ type Story = StoryObj<typeof meta>;
  */
 export const ThreeWords: Story = {};
 
-/** Remove passes the word's id up; the screen does the writing. */
+/** The filled bookmark passes the word's id up; the screen does the writing. */
 export const RemoveAWord: Story = {
   play: async ({ canvasElement, args }) => {
     const canvas = within(canvasElement);

@@ -4,7 +4,9 @@
 // are consistent everywhere.
 //
 // It is set like a dictionary entry under an ink rule: the verdict in small
-// capitals, the word, its definition, then the example in italic.
+// capitals, the word, its definition, then the example in italic. The
+// definition and the example read themselves out when tapped, and icons under
+// the word play it, save it and report a problem.
 //
 // Of the extras (components/WordExtras), only the "Watch out" note is shown,
 // under the definition. It names the misreading a wrong answer often comes
@@ -12,48 +14,26 @@
 // are on the new-word card and in All words.
 
 import { useEffect, useRef } from 'react';
-import { Pressable, View } from 'react-native';
+import { View } from 'react-native';
 import type { ExampleContent, WordContent } from '@/lib/types';
 import type { AnswerGrade } from '@/lib/text';
-import { speakDefinition, speakSentence, speakWord, stopAudio } from '@/lib/audio';
-import {
-  Body,
-  Button,
-  Headword,
-  Label,
-  Note,
-  Pronunciation,
-  Row,
-  TextButton,
-} from '@/components/ui';
+import { speakWord, stopAudio } from '@/lib/audio';
+import { Button, Headword, Label, Muted, Note, Row } from '@/components/ui';
 import { Icon } from '@/components/Icon';
+import { DefinitionLine, ExampleLine } from '@/components/ReadAloud';
 import { WatchOut } from '@/components/WordExtras';
+import { HearWordButton, WordMeta } from '@/components/WordHeading';
 import { watchOutOf } from '@/lib/wordExtras';
 import { colors } from '@/theme/colors';
-import { ReportProblem } from '@/features/report/ReportProblem';
+import {
+  ReportProblem,
+  useWordReport,
+  WordMoreMenu,
+} from '@/features/report/ReportProblem';
 import { SaveWordButton } from '@/features/feed/SaveWordButton';
 import { feedbackCorrect, feedbackIncorrect } from './feedback';
 import { useScrollToReveal } from './RevealScroll';
 import { useGameSavedWords } from './GameContext';
-
-export function AudioButton({
-  onPress,
-  label = 'Play audio',
-  accessibilityLabel,
-}: {
-  onPress: () => void;
-  label?: string;
-  accessibilityLabel?: string;
-}) {
-  return (
-    <TextButton
-      icon="speaker"
-      label={label}
-      accessibilityLabel={accessibilityLabel}
-      onPress={onPress}
-    />
-  );
-}
 
 /**
  * What the user typed, for the modes with a text box. The panel uses it to say
@@ -85,6 +65,11 @@ export function Reveal({
   const scrollToReveal = useScrollToReveal();
   const scrolled = useRef(false);
   const saved = useGameSavedWords();
+  const report = useWordReport({
+    wordId: content.wordId,
+    headword: content.headword,
+    screen: 'reveal',
+  });
 
   useEffect(() => {
     if (correct) feedbackCorrect(soundEnabled);
@@ -106,7 +91,6 @@ export function Reveal({
   }
 
   const sense = content.senses[0];
-  const primaryDef = sense?.plainLanguageDefinition ?? sense?.definition ?? '';
 
   const nearMiss = correct && attempt?.grade === 'near';
   const title = !correct ? 'Not quite' : nearMiss ? 'Close enough' : 'Correct';
@@ -134,43 +118,38 @@ export function Reveal({
         </Row>
         {typed !== '' ? <Note className="mt-2">{`You typed "${typed}"`}</Note> : null}
 
-        <View className="mt-3 flex-row flex-wrap items-baseline gap-x-3">
-          <Headword size="md">{content.headword}</Headword>
-          <Pronunciation
-            ipa={content.ipa}
-            headword={content.headword}
-            onPress={() => speakWord(content)}
-          />
+        <Headword size="md" className="mt-3">
+          {content.headword}
+        </Headword>
+        <WordMeta
+          className="mt-1"
+          actions={
+            <>
+              <HearWordButton word={content} />
+              {saved ? (
+                <SaveWordButton
+                  headword={content.headword}
+                  saved={saved.savedIds.has(content.wordId)}
+                  onPress={() => saved.toggle(content)}
+                />
+              ) : null}
+              <WordMoreMenu headword={content.headword} onReport={report.open} />
+            </>
+          }
+        >
+          {content.ipa ? <Muted>{content.ipa}</Muted> : null}
           {content.partOfSpeech ? <Note>{content.partOfSpeech}</Note> : null}
-        </View>
-        <Body className="mt-2 text-[19px] leading-[27px]">{primaryDef}</Body>
-        <WatchOut note={watchOutOf(content)} className="mt-2" />
-        {example ? (
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel={`Hear the sentence: ${example.text}`}
-            onPress={() => speakSentence(example)}
-            className="mt-2 active:opacity-60"
-          >
-            <Note className="text-[17px] leading-[25px]">{`“${example.text}”`}</Note>
-          </Pressable>
+        </WordMeta>
+        <ReportProblem {...report.form} className="mt-4" />
+        {sense ? (
+          <DefinitionLine
+            sense={sense}
+            className="mt-3"
+            textClassName="text-[19px] leading-[27px]"
+          />
         ) : null}
-        <Row className="mt-2 flex-wrap gap-x-6">
-          {sense ? (
-            <AudioButton
-              onPress={() => speakDefinition(sense)}
-              label="Definition"
-              accessibilityLabel="Definition: hear it read out"
-            />
-          ) : null}
-          {saved ? (
-            <SaveWordButton
-              headword={content.headword}
-              saved={saved.savedIds.has(content.wordId)}
-              onPress={() => saved.toggle(content)}
-            />
-          ) : null}
-        </Row>
+        <WatchOut note={watchOutOf(content)} className="mt-2" />
+        {example ? <ExampleLine example={example} className="mt-2" /> : null}
       </View>
 
       <View className="mt-6 gap-3">
@@ -179,13 +158,6 @@ export function Reveal({
         ) : null}
         <Button title="Continue" onPress={onContinue} />
       </View>
-
-      <ReportProblem
-        wordId={content.wordId}
-        headword={content.headword}
-        screen="reveal"
-        className="mt-4"
-      />
     </View>
   );
 }

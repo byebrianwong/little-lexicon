@@ -57,11 +57,23 @@ async function showsFirstWord(canvasElement: HTMLElement) {
   return canvas;
 }
 
-/** The first word, untouched, with the hint about scrolling. */
+/** The first word, untouched, with the hint about tapping a line and scrolling. */
 export const FirstWord: Story = {
   play: async ({ canvasElement }) => {
     const canvas = await showsFirstWord(canvasElement);
+    await expect(canvas.getByText('Tap a line to hear it. Scroll for the next word.')).toBeInTheDocument();
+  },
+};
+
+/** With sound off the lines are plain text, so the hint is only about scrolling. */
+export const SoundOff: Story = {
+  args: { soundEnabled: false },
+  play: async ({ canvasElement }) => {
+    const canvas = await showsFirstWord(canvasElement);
     await expect(canvas.getByText('Scroll for the next word')).toBeInTheDocument();
+    await expect(
+      canvas.queryByRole('button', { name: /^Hear the definition/ }),
+    ).not.toBeInTheDocument();
   },
 };
 
@@ -90,7 +102,7 @@ export const WordWithNoExtras: Story = {
   },
 };
 
-/** Tapping Save for later passes the word up; the screen does the writing. */
+/** Tapping the bookmark passes the word up; the screen does the writing. */
 export const TapSaveForLater: Story = {
   play: async ({ canvasElement, args }) => {
     const canvas = await showsFirstWord(canvasElement);
@@ -99,12 +111,13 @@ export const TapSaveForLater: Story = {
   },
 };
 
-/** Saved: the buttons give way to a line and an Undo. */
+/** Saved: the buttons give way to a line and an undo icon. */
 export const SavedForLater: Story = {
   args: { statuses: { [FIRST.wordId]: 'listed' }, listCount: 1 },
   play: async ({ canvasElement, args }) => {
     const canvas = await showsFirstWord(canvasElement);
-    await expect(canvas.getByText('Saved for later')).toBeInTheDocument();
+    // The Words tab above has a "Saved" too; the message is announced.
+    await expect(canvas.getByText('Saved', { selector: '[aria-live]' })).toBeInTheDocument();
     await userEvent.click(
       canvas.getByRole('button', { name: `Undo: take ${FIRST.headword} off saved words` }),
     );
@@ -112,7 +125,7 @@ export const SavedForLater: Story = {
   },
 };
 
-/** "I know it" while the word is still on screen: nothing is stored yet, so Undo is offered. */
+/** "I know it" while the word is still on screen: nothing is stored yet, so undo is offered. */
 export const KnownNotYetSaved: Story = {
   args: { statuses: { [FIRST.wordId]: 'pendingKnown' } },
   play: async ({ canvasElement }) => {
@@ -129,7 +142,7 @@ export const KnownSaved: Story = {
   play: async ({ canvasElement }) => {
     const canvas = await showsFirstWord(canvasElement);
     await expect(canvas.getByText('Marked as known')).toBeInTheDocument();
-    await expect(canvas.queryByText('Undo')).not.toBeInTheDocument();
+    await expect(canvas.queryByRole('button', { name: /^Undo/ })).not.toBeInTheDocument();
   },
 };
 

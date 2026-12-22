@@ -38,7 +38,7 @@ A new session picks up where the last one stopped:
 ## Learners' reports
 
 Learners can report a problem with a word from the new-word card, the answer
-reveal and the word list ("Report a problem"). Each report has a reason
+reveal and the word list (the "⋯" menu, then "Report a problem"). Each report has a reason
 (definition, example, pronunciation, answers, hook, other), an optional note
 and the screen it came from. Reports are stored in Supabase
 (`little_lexicon.word_reports`, migration 0012). Demo mode keeps them on the

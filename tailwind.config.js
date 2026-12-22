@@ -1,8 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 
 // Paper and Ink. One serif (Newsreader), warm paper, ink text, and one red
-// used like a teacher's pen: it marks answers, the active tab and destructive
-// actions, and nothing else.
+// used like a teacher's pen: it marks answers, the active tab, saved words, the
+// text being read aloud and destructive actions, and nothing else.
 //
 // The same values live in src/theme/colors.ts for the places that need a
 // colour as a string (spinners, placeholders, the heatmap). A unit test keeps

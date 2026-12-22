@@ -1,9 +1,10 @@
-// "Report a problem" under a word: a link that opens, in place, a short form
-// asking what looks wrong and for an optional note. It sits on the new-word
+// "Report a problem" with a word: a short form asking what looks wrong, with an
+// optional note. It is opened from the "⋯" menu (WordMoreMenu) on the new-word
 // card, the answer reveal and an open row in the browse list.
 //
-// It opens in place rather than on its own screen so it works inside a
-// session, which is already a full-screen modal.
+// The form opens in place, right under the word's heading, so it appears next
+// to the menu that opened it. It is not on its own screen because a session is
+// already a full-screen modal.
 
 import { useState } from 'react';
 import { View } from 'react-native';
@@ -15,9 +16,9 @@ import {
   Note,
   Row,
   Section,
-  TextButton,
   TextField,
 } from '@/components/ui';
+import { MoreMenu } from '@/components/MoreMenu';
 import { backend } from '@/lib/backend';
 import {
   cleanNote,
@@ -29,41 +30,30 @@ import {
 
 export type ReportStatus = 'closed' | 'open' | 'sending' | 'sent' | 'error';
 
-/** The form with no state of its own, for stories and for ReportProblem. */
-export function ReportProblemView({
+interface ReportForm {
+  headword: string;
+  status: ReportStatus;
+  reason: ReportReason | null;
+  note: string;
+  onCancel: () => void;
+  onReason: (reason: ReportReason) => void;
+  onNote: (note: string) => void;
+  onSend: () => void;
+}
+
+/** The form. Renders nothing while closed. */
+export function ReportProblem({
   headword,
   status,
   reason,
   note,
-  onOpen,
   onCancel,
   onReason,
   onNote,
   onSend,
   className,
-}: {
-  headword: string;
-  status: ReportStatus;
-  reason: ReportReason | null;
-  note: string;
-  onOpen: () => void;
-  onCancel: () => void;
-  onReason: (reason: ReportReason) => void;
-  onNote: (note: string) => void;
-  onSend: () => void;
-  className?: string;
-}) {
-  if (status === 'closed') {
-    return (
-      <View className={className}>
-        <TextButton
-          label="Report a problem"
-          accessibilityLabel={`Report a problem with ${headword}`}
-          onPress={onOpen}
-        />
-      </View>
-    );
-  }
+}: ReportForm & { className?: string }) {
+  if (status === 'closed') return null;
 
   if (status === 'sent') {
     return (
@@ -114,20 +104,28 @@ export function ReportProblemView({
   );
 }
 
-export function ReportProblem({
+/**
+ * One word's report: `open` for the menu item and `form` for ReportProblem.
+ * The two are apart on screen, so the screen that shows the word holds both.
+ */
+export function useWordReport({
   wordId,
   headword,
   screen,
-  className,
 }: {
   wordId: number;
   headword: string;
   screen: ReportScreen;
-  className?: string;
-}) {
+}): { open: () => void; form: ReportForm } {
   const [status, setStatus] = useState<ReportStatus>('closed');
   const [reason, setReason] = useState<ReportReason | null>(null);
   const [note, setNote] = useState('');
+
+  function reset(next: ReportStatus) {
+    setStatus(next);
+    setReason(null);
+    setNote('');
+  }
 
   async function send() {
     if (reason === null || status === 'sending') return;
@@ -141,22 +139,43 @@ export function ReportProblem({
     }
   }
 
+  return {
+    // A form already open keeps what was typed in it.
+    open: () => {
+      if (status === 'closed' || status === 'sent') reset('open');
+    },
+    form: {
+      headword,
+      status,
+      reason,
+      note,
+      onCancel: () => reset('closed'),
+      onReason: setReason,
+      onNote: setNote,
+      onSend: () => void send(),
+    },
+  };
+}
+
+/** The "⋯" button beside a word. */
+export function WordMoreMenu({
+  headword,
+  onReport,
+}: {
+  headword: string;
+  onReport: () => void;
+}) {
   return (
-    <ReportProblemView
-      headword={headword}
-      status={status}
-      reason={reason}
-      note={note}
-      onOpen={() => setStatus('open')}
-      onCancel={() => {
-        setStatus('closed');
-        setReason(null);
-        setNote('');
-      }}
-      onReason={setReason}
-      onNote={setNote}
-      onSend={() => void send()}
-      className={className}
+    <MoreMenu
+      label={`More: ${headword}`}
+      items={[
+        {
+          label: 'Report a problem',
+          accessibilityLabel: `Report a problem with ${headword}`,
+          icon: 'flag',
+          onPress: onReport,
+        },
+      ]}
     />
   );
 }

@@ -91,7 +91,7 @@ Per-user (RLS: owner only):
 
 ### Saved words and the word tracker
 
-Every screen that shows a word has a Save for later control: the Discover feed, the new-word card, the answer reveal in sessions and practice, the speed round, and All words. The Saved view lists every saved word, newest first, with a tracker line.
+Every screen that shows a word has a bookmark that saves it for later: the Discover feed, the new-word card, the answer reveal in sessions and practice, the speed round, and All words. The Saved view lists every saved word, newest first, with a tracker line.
 
 The tracker is built on the device from `review_logs` and `practice_logs` (`src/features/tracker`). Per word: answers in the past 7 days, how many of the last 5 answers were right, and whether the word is known. A word is known once it has been answered right on 5 separate days (local time) with no mistake since; any mistake, in any mode, starts the count again.
 

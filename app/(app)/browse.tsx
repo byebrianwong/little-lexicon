@@ -225,6 +225,7 @@ export default function Words() {
           entries={list.data}
           isLoading={list.isLoading}
           trackers={trackers}
+          soundEnabled={soundEnabled}
           onRemove={(wordId) => run({ type: 'unlearn', wordId })}
           onStartSession={startSession}
           onPractice={() => {

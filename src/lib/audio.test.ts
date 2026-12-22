@@ -1,18 +1,36 @@
 // The speech fallback in play(): it speaks the word only when the clip did not
 // load, and never after the screen that asked for it has gone. Also which
-// clip speakHook plays, and that every clip's native player is released.
+// clip speakHook plays, which text is marked as being read (lib/nowReading),
+// and that every clip's native player is released.
 
 import * as Speech from 'expo-speech';
-import { clipLoaded, releasePlayer, speakHook, speakWord, stopAudio } from './audio';
+import {
+  clipLoaded,
+  releasePlayer,
+  speakDefinition,
+  speakHook,
+  speakSentence,
+  speakWord,
+  stopAudio,
+} from './audio';
+import { nowReading } from './nowReading';
 
 // What the fake player reports when the load timeout checks it.
 const mockPlayer = {
   isLoaded: false,
   duration: 0,
+  currentTime: 0,
   play: jest.fn(),
   remove: jest.fn(),
   release: jest.fn(),
+  addListener: jest.fn(
+    (_event: string, _listener: (status: { didJustFinish: boolean }) => void) => {},
+  ),
 };
+/** What expo-audio reports about the clip created nth (from 0). */
+function report(status: { didJustFinish: boolean }, nth = 0): void {
+  mockPlayer.addListener.mock.calls[nth]![1](status);
+}
 const mockCreatePlayer = jest.fn((_source: unknown) => mockPlayer);
 // The offline pack's copy of a clip; none unless a test sets one.
 const mockLocalClip = jest.fn((_audioUrl: string | null | undefined): { uri: string } | null => null);
@@ -96,7 +114,7 @@ describe('speakWord fallback', () => {
 
 describe('speakHook', () => {
   const hook = 'Laconic comes from Laconia, whose Spartans used few words.';
-  const hooked = { mnemonics: [hook], hookAudioUrl: 'audio/hooks/1.mp3?v=abcdef123456' };
+  const hooked = { wordId: 1, mnemonics: [hook], hookAudioUrl: 'audio/hooks/1.mp3?v=abcdef123456' };
 
   it("plays the hook's clip from the site", async () => {
     Object.assign(mockPlayer, { isLoaded: true, duration: 4.2 });
@@ -118,7 +136,7 @@ describe('speakHook', () => {
   });
 
   it('speaks the hook with the device voice when there is no clip', async () => {
-    await speakHook({ mnemonics: [hook], hookAudioUrl: null });
+    await speakHook({ wordId: 1, mnemonics: [hook], hookAudioUrl: null });
     expect(mockCreatePlayer).not.toHaveBeenCalled();
     expect(Speech.speak).toHaveBeenCalledWith(hook, expect.anything());
   });
@@ -133,9 +151,81 @@ describe('speakHook', () => {
   });
 
   it('does nothing for a word without a hook', async () => {
-    await speakHook({ mnemonics: [], hookAudioUrl: null });
+    await speakHook({ wordId: 1, mnemonics: [], hookAudioUrl: null });
     expect(mockCreatePlayer).not.toHaveBeenCalled();
     expect(Speech.speak).not.toHaveBeenCalled();
+  });
+});
+
+describe('the text being read', () => {
+  const sense = {
+    senseId: 7,
+    definition: 'Using few words.',
+    plainLanguageDefinition: null,
+    audioUrl: 'audio/definitions/7.mp3',
+  };
+
+  it('is marked from the tap until the clip ends', async () => {
+    Object.assign(mockPlayer, { isLoaded: true, duration: 1.2 });
+    const started = speakWord(word);
+    // Before the clip has loaded, so the line changes colour at once.
+    expect(nowReading()).toBe('word:1');
+    await started;
+
+    report({ didJustFinish: false });
+    expect(nowReading()).toBe('word:1');
+    report({ didJustFinish: true });
+    expect(nowReading()).toBeNull();
+  });
+
+  it('moves to the newest text, and the end of an older clip does not clear it', async () => {
+    Object.assign(mockPlayer, { isLoaded: true, duration: 1.2 });
+    await speakWord(word);
+    await speakDefinition(sense);
+    expect(nowReading()).toBe('definition:7');
+    report({ didJustFinish: true }, 0);
+    expect(nowReading()).toBe('definition:7');
+    report({ didJustFinish: true }, 1);
+    expect(nowReading()).toBeNull();
+  });
+
+  it('is cleared when the audio is stopped', async () => {
+    await speakWord(word);
+    stopAudio();
+    expect(nowReading()).toBeNull();
+  });
+
+  it('is cleared when the device voice finishes', async () => {
+    await speakSentence({ exampleId: 3, text: 'A laconic reply.', audioUrl: null });
+    expect(nowReading()).toBe('sentence:3');
+    jest.mocked(Speech.speak).mock.calls[0]![1]!.onDone!();
+    expect(nowReading()).toBeNull();
+  });
+
+  it('is cleared, with a warning, when the device cannot speak', async () => {
+    const warn = jest.spyOn(console, 'warn').mockImplementation(() => {});
+    await speakSentence({ exampleId: 3, text: 'A laconic reply.', audioUrl: null });
+    jest.mocked(Speech.speak).mock.calls[0]![1]!.onError!(new Error('no voice'));
+    expect(nowReading()).toBeNull();
+    expect(warn).toHaveBeenCalled();
+    warn.mockRestore();
+  });
+
+  it('is cleared when a browser blocks the clip, which then never ends', async () => {
+    Object.assign(mockPlayer, { isLoaded: true, duration: 1.2, currentTime: 0 });
+    await speakWord(word);
+    jest.advanceTimersByTime(5000);
+    expect(nowReading()).toBeNull();
+    expect(Speech.speak).not.toHaveBeenCalled();
+  });
+
+  it('stays marked while a clip longer than the load timeout is still playing', async () => {
+    Object.assign(mockPlayer, { isLoaded: true, duration: 9, currentTime: 0 });
+    await speakDefinition(sense);
+    mockPlayer.currentTime = 4;
+    jest.advanceTimersByTime(5000);
+    expect(nowReading()).toBe('definition:7');
+    mockPlayer.currentTime = 0;
   });
 });
 

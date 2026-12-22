@@ -7,8 +7,8 @@
 //   on a custom font.
 // - Structure comes from hairline rules and type size, not boxes. There are no
 //   cards and no shadows.
-// - Ink is the only fill. The accent red marks answers, the active tab and
-//   destructive actions.
+// - Ink is the only fill. The accent red marks answers, the active tab, saved
+//   words, the text being read aloud and destructive actions.
 // - Content sits in one centred column, at most 640 px wide, so the same
 //   screens read well on a phone and in a desktop browser.
 
@@ -30,6 +30,7 @@ import {
   useSafeAreaInsets,
   type Edge,
 } from 'react-native-safe-area-context';
+import { useIsReading, wordClip } from '@/lib/nowReading';
 import { colors } from '@/theme/colors';
 import { Icon, type IconName } from './Icon';
 import { tw } from './tw';
@@ -401,12 +402,14 @@ type ButtonProps = PressableProps & {
   variant?: 'primary' | 'secondary' | 'ghost' | 'danger';
   /** An icon after the title; the title then sits at the left edge. */
   trailingIcon?: IconName;
+  /** An icon in place of the title. The title is then only the spoken name. */
+  icon?: IconName;
   loading?: boolean;
   className?: string;
 };
 
 export const Button = forwardRef<View, ButtonProps>(function Button(
-  { title, variant = 'primary', trailingIcon, loading, disabled, className, ...rest },
+  { title, variant = 'primary', trailingIcon, icon, loading, disabled, className, ...rest },
   ref,
 ) {
   const isDisabled = disabled || loading;
@@ -453,6 +456,8 @@ export const Button = forwardRef<View, ButtonProps>(function Button(
     >
       {loading ? (
         <ActivityIndicator color={iconColor} accessibilityLabel="Loading" />
+      ) : icon ? (
+        <Icon name={icon} size={22} color={iconColor} />
       ) : (
         <>
           <Text
@@ -623,33 +628,40 @@ export const TextField = forwardRef<TextInput, TextFieldProps>(function TextFiel
 });
 
 /** A 44 px square button holding one icon. The label is for screen readers. */
-export function IconButton({
-  icon,
-  label,
-  onPress,
-  className,
-}: {
-  icon: IconName;
-  label: string;
-  onPress: () => void;
-  className?: string;
-}) {
+export const IconButton = forwardRef<
+  View,
+  {
+    icon: IconName;
+    label: string;
+    onPress: () => void;
+    /** accent for something that is on, such as a saved word. */
+    tone?: 'ink' | 'accent';
+    /** For a button that opens and closes a menu. */
+    expanded?: boolean;
+    className?: string;
+  }
+>(function IconButton({ icon, label, onPress, tone = 'ink', expanded, className }, ref) {
   return (
     <Pressable
+      ref={ref}
       accessibilityRole="button"
       accessibilityLabel={label}
+      // Reaches the browser as well as native; React Native Web ignores
+      // accessibilityState.
+      aria-expanded={expanded}
       onPress={onPress}
       className={tw(
         cx(
-          'h-11 w-11 items-center justify-center rounded-full active:bg-paper-deep web:hover:bg-paper-deep',
+          // Not h-11 w-11: rem is 14 on native, which would make it 38.5.
+          'h-[44px] w-[44px] items-center justify-center rounded-full active:bg-paper-deep web:hover:bg-paper-deep',
         ),
         className,
       )}
     >
-      <Icon name={icon} />
+      <Icon name={icon} color={tone === 'accent' ? colors.accent : colors.ink} />
     </Pressable>
   );
-}
+});
 
 /**
  * The pronunciation guide with a speaker button right after it, for the line
@@ -660,14 +672,18 @@ export function IconButton({
 export function Pronunciation({
   ipa,
   headword,
+  wordId,
   onPress,
   className,
 }: {
   ipa: string | null;
   headword: string;
+  /** Turns the speaker red while this word is being read out. */
+  wordId?: number;
   onPress: () => void;
   className?: string;
 }) {
+  const reading = useIsReading(wordId === undefined ? null : wordClip(wordId));
   return (
     <View
       // With no guide there is no text to give a baseline, so centre the
@@ -675,7 +691,12 @@ export function Pronunciation({
       className={tw(cx('flex-row items-center', !ipa && 'self-center'), className)}
     >
       {ipa ? <Muted>{ipa}</Muted> : null}
-      <IconButton icon="speaker" label={`Hear ${headword}`} onPress={onPress} />
+      <IconButton
+        icon="speaker"
+        label={`Hear ${headword}`}
+        tone={reading ? 'accent' : 'ink'}
+        onPress={onPress}
+      />
     </View>
   );
 }
