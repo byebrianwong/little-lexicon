@@ -2216,9 +2216,9 @@ in wrong answers. Curation will catch it word by word.
 ### Where to pick up
 
 - Follow `.claude/skills/improve-words/SKILL.md`, starting at "Start here".
-- `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-12-12:
-  all 640 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
-  `extras status`: all 640 have an extras review. The extras reviewers'
+- `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-12-22:
+  all 672 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
+  `extras status`: all 672 have an extras review. The extras reviewers'
   follow-ups (wrong and missing other senses on 11 words) are fixed. Batch 5
   of the re-review of older words
   (the last 89 last reviewed before 2026-10-17) is still to do. Every word has
@@ -2231,7 +2231,8 @@ in wrong answers. Curation will catch it word by word.
   place to start. Pronunciations are outside the rubric; see
   "Pronunciation" in the skill.
 - To add new words, follow "Adding new words" in the skill.
-  The 2026-12-12 entry below lists 44 candidates to start from.
+  The 44 candidates from 2026-12-12 are used up: 32 went in on 2026-12-22,
+  and that entry says why the other 12 did not.
 - For a request like "improve 100 more words", follow "Big runs" in the
   skill: `next --count=100 --split=8`, one writer and one reviewer subagent
   per worksheet, `check` all the worksheets together, then apply them one at
@@ -2882,6 +2883,58 @@ in wrong answers. Curation will catch it word by word.
   - Possible next fixes the reviewers named: fiduciary's noun sense,
     stringent's money sense, derelict's noun (a homeless person) and
     disparage's missing root par, which would link it to parity.
+- 2026-12-22: added 32 words (ids 679 to 710), with their extras. All 32 fixed
+  on both rubrics, 0 flagged. Status now: 672 of 672 taught words reviewed,
+  672 with extras.
+  - The words: categorical, contrarian, curtail, desecrate, despot, edict,
+    emanate, embolden, entrench, envisage, expedite, farcical, fester, gaffe,
+    grievous, heady, hyperbole, indiscriminate, jaded, magnate, oligarchy,
+    opulent, perpetuate, pittance, plebiscite, precarious, quibble, reprieve,
+    sully, unwieldy, vanguard, wistful.
+  - They come from the 44 candidates left on 2026-12-12. The shortlist check
+    left out 12. Eleven define the same thing as a taught word, so the quiz
+    could mark a right answer wrong: disquiet (malaise), feign (dissemble),
+    figurehead (titular), fledgling (nascent), forgo (abstain), impregnable
+    (unassailable), intrepid (audacious), pretext (subterfuge), throes
+    (travail), epitome (paragon) and illusory (spurious, chimera). fruition is
+    met almost only as "come to fruition" and is widely understood. feign was
+    the closest call. pretext could go in if subterfuge's plain definition
+    stopped saying "fake excuse".
+  - First senses changed from WordNet's where a learner needs another one: for
+    example, heady is thrilling (not "judicious"), fester is a grudge or
+    problem getting worse (not pus), contrarian is a person who takes the
+    opposite view (not only an investor), and quibble is taught as a verb.
+  - Main review: 8 of 32 failed the first round (contrarian, desecrate, edict,
+    emanate, farcical, gaffe, reprieve, sully). Five were wording too close to
+    one dictionary (contrarian, desecrate, edict, reprieve, sully), one an
+    other sense that also described evince (emanate), one a near repeat of
+    another word's option (farcical) and one a wrong answer of the wrong kind
+    (gaffe). All passed round 2 but gaffe, which took three.
+  - The reviewers found two problems the checks do not test, now in the skill:
+    three words had no example with the plain form of the word, so the
+    missing-word game could not show them, and two pairs of new words fit each
+    other's blanks (sully and desecrate, perpetuate and entrench).
+  - Extras: 5 of 32 failed their first round. Three were origins: expedite
+    (gave English impede the meaning of the Latin verb), quibble (followed
+    Wiktionary's sentence) and unwieldy (said it began as the opposite of easy
+    to handle, when it first meant weak). Two were unclear plain definitions
+    of a second sense (sully, farcical). All passed round 2. contrarian has no
+    pairings on purpose: the common phrases ("contrarian view") use the
+    adjective, and the app teaches the noun. perpetuate (not perpetrate) and
+    hyperbole (how to say it, and not hyperbola) have a watch-out note.
+  - Audio: 236 new clips (4.87 MB), so all 672 words have every clip. Clip
+    lengths fit their text; nobody has listened to them. Adding the words also
+    moved 8 older words by one difficulty tier, because tiers are ranked
+    across the whole list.
+  - Three word sessions ran at once that day. This one kept the record's own
+    counters (words to 710). The session adding 50 more words starts at word
+    id 740, and the one rewording older entries was asked to start its ids at
+    20001. `check` compares wrong answers only within one branch, so whichever
+    branch merges later must run `status` and `check` again after merging main.
+  - Possible next fixes the reviewers named: emanate's sense of giving off a
+    quality ("she emanates calm"), which needs wording that does not also fit
+    evince; oligarchy's sense of the ruling group itself; and copious's
+    missing root ops, which would link it to opulent.
 
 ## The placement test no longer finishes during render
 
