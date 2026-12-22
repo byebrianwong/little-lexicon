@@ -2216,9 +2216,9 @@ in wrong answers. Curation will catch it word by word.
 ### Where to pick up
 
 - Follow `.claude/skills/improve-words/SKILL.md`, starting at "Start here".
-- `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-12-12:
-  all 640 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
-  `extras status`: all 640 have an extras review. The extras reviewers'
+- `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-12-22:
+  all 690 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
+  `extras status`: all 690 have an extras review. The extras reviewers'
   follow-ups (wrong and missing other senses on 11 words) are fixed. Batch 5
   of the re-review of older words
   (the last 89 last reviewed before 2026-10-17) is still to do. Every word has
@@ -2231,7 +2231,9 @@ in wrong answers. Curation will catch it word by word.
   place to start. Pronunciations are outside the rubric; see
   "Pronunciation" in the skill.
 - To add new words, follow "Adding new words" in the skill.
-  The 2026-12-12 entry below lists 44 candidates to start from.
+  The 2026-12-22 entry below lists 26 candidates to start from. The 44 in the
+  2026-12-12 entry were being added by another session on 2026-12-22, so check
+  the record before using them.
 - For a request like "improve 100 more words", follow "Big runs" in the
   skill: `next --count=100 --split=8`, one writer and one reviewer subagent
   per worksheet, `check` all the worksheets together, then apply them one at
@@ -2882,6 +2884,73 @@ in wrong answers. Curation will catch it word by word.
   - Possible next fixes the reviewers named: fiduciary's noun sense,
     stringent's money sense, derelict's noun (a homeless person) and
     disparage's missing root par, which would link it to parity.
+- 2026-12-22: added 50 words for real-world use (ids 740 to 789), with their
+  extras. All 50 fixed on both rubrics, 0 flagged. Status now: 690 of 690
+  taught words reviewed, 690 with extras.
+  - The words: accrue, affidavit, allude, amicable, ancillary, arrears, benign,
+    caveat, circumvent, coerce, collateral, collusion, complacent, conducive,
+    construe, contingent, discern, discretionary, disenfranchise, divest,
+    elicit, forfeit, indemnify, indict, injunction, insolvent, lien, nominal,
+    poignant, prognosis, proponent, proxy, quorum, ramification, rapport,
+    ratify, recoup, recourse, redact, remuneration, restitution, retroactive,
+    rudimentary, sedentary, sporadic, stipend, susceptible, unilateral, waive,
+    windfall.
+  - Brian asked for words that are "useful in the real world", so the
+    candidates came from contracts, bills, courts, medicine and work, not from
+    literary lists. About 1,670 candidates gave 1,609 that were new and in
+    WordNet, and 1,248 of those had 0.3 to 6 uses per million words. 76 were
+    picked by hand, and a checker subagent chose the 50. Five are above the
+    usual band on purpose: proxy 6.6, waive 5.5, contingent 5.2, susceptible
+    4.7, collateral 4.6.
+  - The other 26, best first, are ready for a next run: litigate, intangible,
+    plausible, negligible, perjury, extradite, hiatus, conscientious,
+    exorbitant, nuance, tentative, lucrative, ulterior, paramount,
+    apprehensive, vouch, astute, adamant, scapegoat, dissuade, scrutinize, lax,
+    oblivious, condescending, disgruntled, rebuttal.
+  - Ids 679 to 739 are unused here. Two other sessions were changing the
+    record on the same day (one adding the 44 words left over from 2026-12-12,
+    one rewording existing words), so the counters were raised first to keep
+    the ids apart. Whichever branch merges later has to join the records by id,
+    run the `words` stage again for the tiers, run `curate.ts status` for
+    repeated options, and export.
+  - The words stage moved 47 existing words one tier. 23 of the 50 new words
+    are in tier 1, because they are more common than most of the list.
+  - Main review: 21 of 50 failed the first round, 6 the second and none the
+    third. 9 of the 21 were wording too close to one dictionary. The rest were
+    mostly kinds not seen before, now in "Traps found so far": options that
+    share one sentence frame (amicable), a definition much longer than its
+    options (redact), an option that was the word's opposite (windfall), an
+    option with its meaning the wrong way round (conducive), first senses that
+    were too narrow (benign, stipend), a set phrase that wants another word
+    (recourse, "last resort"), and wrong facts about loans (accrue), airline
+    refunds (discretionary) and court hearings (arrears).
+  - A main-session fix script ran from the wrong folder and failed, after the
+    reviewer had already been told to score the change (redact). The reviewer
+    was corrected before it scored. Confirm that the new text is in the blind
+    copy before sending a word back.
+  - New tool: `pipeline/tools/copy-check.py` compares worksheet text (main
+    or extras) with the downloaded dictionary pages. The skill now describes it.
+  - Extras: 9 of 50 failed the first review: accrue (a `formal` label taken
+    from the Longman Business Dictionary), proponent (a mix-up with no
+    evidence), ratify (an unclear origin), collateral, conducive and forfeit
+    (origins that followed a source's sentences), recourse (a specialist sense
+    shown), disenfranchise (weak pairings) and windfall (a detail in the hook
+    that no source supports). Two failed the second round (collateral,
+    susceptible) and none the third.
+  - Two watch-out notes came out again, because the reviewer found no evidence
+    that people mix the words up: proponent and opponent (the main session had
+    named it in the writers' brief from memory), and redact and retract. Check
+    a mix-up before naming it in a brief.
+  - Audio: 381 new clips, 8.35 MB. All 5,231 clip paths in the words file have
+    a file. The run took about 45 minutes because the Mac was short of memory
+    with several other sessions working.
+  - Possible next work, senses missing from the record: collateral's adjective
+    ("collateral damage"), contingent's noun (a group that is part of a larger
+    one), "divest yourself of", injunction as an order or strong warning in
+    general, indict as "criticize severely", and proxy as the authority to act
+    for someone ("vote by proxy"). Also, fiduciary has the `technical` label on
+    its first sense, and the four new legal words (affidavit, lien, indict,
+    indemnify) have none.
 
 ## The placement test no longer finishes during render
 
