@@ -420,6 +420,24 @@ export function primarySense(rows: Pick<ContentRows, 'senses'>, wordId: number):
     .sort((a, b) => a.sense_order - b.sense_order || a.id - b.id)[0];
 }
 
+/**
+ * Other senses that `apply` will drop although they carry reviewed extras (a
+ * plain definition, a tone label or the "Also means" flag). `apply` matches an
+ * other sense by its exact text, so a reworded one gets a new row with none of
+ * these. It cannot tell a rewording from a new meaning, so it reports them.
+ */
+export function lostExtras(rows: Pick<ContentRows, 'senses'>, wordId: number, otherSenses: string[]): SenseRow[] {
+  const primary = primarySense(rows, wordId);
+  const kept = new Set(otherSenses.map((s) => s.trim()));
+  return rows.senses.filter(
+    (s) =>
+      s.word_id === wordId &&
+      s.id !== primary?.id &&
+      !kept.has(s.definition.trim()) &&
+      Boolean(s.plain_language_definition || s.register || s.also_means),
+  );
+}
+
 /** The record's current content for one word, as a worksheet entry. */
 export function buildEntry(rows: ContentRows, word: WordRow): WorksheetEntry {
   const primary = primarySense(rows, word.id);

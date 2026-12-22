@@ -197,6 +197,20 @@ failed the first review, 9 the second, and 1 the third.
 6. Apply the worksheets one at a time as each passes (`apply` takes one
    file). Only the main session runs `apply`, so two runs never write the
    record at once.
+   Each `apply` also exports, which takes a minute or more on a busy Mac. To
+   save time, put `KOKORO_PYTHON=/nonexistent` in front to skip the audio
+   step, then run `npx tsx src/run.ts --only=audio` and `--only=export` once
+   at the end.
+   88 reworded words needed 387 new clips on 2026-12-22. On a busy Mac, run
+   the audio step at normal priority with `OMP_NUM_THREADS=2` in front. The
+   first try, at low priority with the default thread count, made one clip in
+   40 seconds; after both changes it made three. A stopped run keeps the clips
+   it finished, so it can be stopped and started again.
+7. If another session is changing the record on its own branch, raise this
+   branch's counters in `pipeline/data/content-db.json` (every one except
+   `words`) to a range nobody else uses before the first `apply`. New rows and
+   their clips are named by these ids, so two branches that both count up from
+   the same number would clash when they merge.
 
 On 2026-10-17, 100 new words took up to five review rounds; 81 failed the
 first review, mostly because no writer had compared against WordUp's
@@ -218,14 +232,31 @@ example sentences instead, for checking example scenes. Pass each word as
 its own argument. Tell writers and reviewers about both, and run them
 yourself before writing any main-session fix.
 
-`python3 -I tools/copy-check.py <worksheet...>` (from `pipeline/`, added on
-2026-12-22) compares a worksheet's text with those same pages and lists what
-sits close: a run of 5 or more shared words, or most of our content words in
-one dictionary text. `--words=lien,waive` limits it to some words. A full
-worksheet takes about a minute, and several can run at once. A hit is a place
-to look, not a verdict, and no hit does not clear a text that keeps a
-dictionary's structure in new words. Run it before the second review and after
-each fix. It caught one of the main session's own fixes on its first run.
+`python3 -I tools/copy-check.py <worksheet>` compares every text on a
+worksheet with those pages and lists the ones that share a lot of wording.
+Run it before and after writing. It compares words, so it misses a copied
+frame written with synonyms: on 2026-12-22 the reviewers found 11 such words
+that it had not flagged. An empty list is not a pass. `--words=lien,waive`
+limits it to some words. It reads extras worksheets too, but skips `origin`,
+`hook` and `watchOut`, because the downloaded texts are definitions and
+examples. Run it again on every main-session fix: on 2026-12-22 it caught one
+of those as well.
+
+For a big run, prepare the reading before you start any writer. On 2026-12-22,
+with this preparation, 18 of 88 words failed round 1. Batches without it
+failed 39 to 72 percent:
+
+- Run `copy-check.py` on all the worksheets. It also downloads every missing
+  page, three at a time per site (about 70 seconds for 360 words).
+- For each worksheet, save the output of `dictionary-defs.py` for its words,
+  for its look-alikes, and with `--examples` for its words. Tell the writer to
+  read those files whole. Make them again for the reviewer, because the
+  look-alikes have changed.
+- WordUp has no page for some words (arbiter, peruse, ruminate and about 45
+  more), so a missing WordUp line is not always a failed download.
+- `https://www.yourdictionary.com/<word>` also downloads with curl and carries
+  Webster's New World, which no tool here reads. A reviewer found chagrin's
+  chicanery option copied from it.
 
 The writer prompt, with the paths filled in:
 
@@ -308,6 +339,12 @@ real-world use, accrue to windfall, ids 740 to 789).
    2026-12-22 this left 679 to 739 for the other session. The session that
    merges second joins the two records by id, runs `words` again for the
    tiers, runs `curate.ts status` to find repeated options, and exports.
+   To join them, compare both records with the commit they split from, table
+   by table, matching rows by `id` (clips by `path`). Take the other branch's
+   record, add this branch's new rows and changed fields, and keep the higher
+   of each counter. Stop if both branches changed the same field. Git cannot
+   do this: it reported a conflict in the record on 2026-12-22, and the join
+   had none.
 2. Add the words to the seed file as a dated section above the "messy
    entries" section.
 3. From `pipeline/`, run `npx tsx src/run.ts --only=words`, then
@@ -607,6 +644,27 @@ before handing a worksheet over.
   going away in a particular place, as some diseases and problems do" seems
   to say that some diseases do go away. Read a trailing "as ... do" against
   the negative before it.
+- **A reworded other sense loses its extras.** `apply` matches an other sense
+  by its exact text. Reword one and it becomes a new sense with no plain
+  definition, tone label or "Also means" flag, so it vanishes from the word's
+  card. `apply` lists what it dropped. Put back each one that still fits the
+  new wording, and leave out any whose meaning changed (attenuate on
+  2026-12-22).
+- **An example that contradicts the definition.** acquiesce means giving in
+  without objecting, but its first example had a landlord give in "after weeks
+  of arguing". Read each example against `definition` and `plain`, which the
+  learner sees on the same card.
+- **A true-sounding detail that is wrong for the look-alike.** consummate's
+  summary option said "with no chance to appeal". Summary means done without
+  the usual steps, and summary judgments can be appealed. trope's example
+  blamed the butler in mystery novels, where the butler was rarely guilty.
+- **A plain definition that describes the word instead of its meaning.**
+  erstwhile's "Naming what a person or thing used to be" says what the word
+  does in a phrase. Test it: put the plain definition in place of the word in
+  an example, and see if the sentence still makes sense.
+  The next try, "From an earlier time, not the present one", failed too. That
+  is bygone: an erstwhile captain is still here, and only the job is over.
+  Ask what exactly has ended, changed or been left out.
 - **Options that share one sentence frame.** On 2026-12-22 four of
   amicable's five options read "So ... that ...", while its definition did
   not, so the definition stood out. Vary the frames within a word.

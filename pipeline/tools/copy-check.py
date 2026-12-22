@@ -1,29 +1,27 @@
-"""List worksheet text whose wording sits close to a dictionary's.
+"""Compare a worksheet's texts with the dictionary pages in `.cache/dict/`.
 
-Compares every definition, plain definition, other sense and example in one or
-more worksheets with the text of the seven dictionaries `dictionary-defs.py`
-reads, and every wrong answer with the pages of its look-alike. Use it before
-handing a worksheet to the second reviewer, and after every fix.
+For every definition, plain definition, other sense and wrong answer, it finds
+the closest definition of the same word (for a wrong answer, of its
+look-alike) in the seven dictionaries `dictionary-defs.py` reads. For every
+example, it finds the closest example sentence. It prints the pairs that share
+a lot of wording.
 
-It prints a line when a dictionary text
-- shares a run of 5 or more words with ours, or
-- holds most of our content words (60% or more, at least 3 of them).
+It is a first filter, not a verdict. It compares words, so it misses a copied
+frame written with synonyms ("a large amount of" for "a great deal of"), and
+it flags short plain phrasing that every dictionary shares. Read the pages too.
 
-A hit is a place to look, not a verdict: short plain meanings overlap by
-nature, and several dictionaries sharing the same words is fine. No hit is not
-proof either, because Merriam-Webster, Collins and Britannica are not covered,
-and a reworded copy that keeps a dictionary's structure can pass.
-
-It reads main and extras worksheets. On an extras worksheet it does not check
-`origin`, `hook` or `watchOut`: the downloaded texts are definitions and
+It reads main and extras worksheets. On an extras worksheet it skips `origin`,
+`hook` and `watchOut`, because the downloaded texts are definitions and
 examples, not etymologies or usage notes.
 
 Usage, from `pipeline/`:
 
-    python3 -I tools/copy-check.py out/curate/worksheet-<time>-a.json
-    python3 -I tools/copy-check.py --words=lien,waive <worksheet...>
+    python3 -I tools/copy-check.py out/curate/worksheet-X.json [more.json ...]
+    python3 -I tools/copy-check.py --words=glib,wry out/curate/worksheet-X.json
+    python3 -I tools/copy-check.py --all out/curate/worksheet-X.json
 
-Pages are cached in `.cache/dict/`; missing ones are downloaded, 8 at a time.
+`--all` prints the closest match for every text, flagged or not. Missing pages
+are downloaded first, three at a time per site.
 """
 
 import importlib.util
@@ -34,121 +32,137 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-spec = importlib.util.spec_from_file_location('defs', os.path.join(HERE, 'dictionary-defs.py'))
+spec = importlib.util.spec_from_file_location('dictionary_defs', os.path.join(HERE, 'dictionary-defs.py'))
 defs = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(defs)
 
-STOP = set('''a an the of to in on at by for from with without and or nor but as than that which who whom whose
-this these those it its is are was were be been being have has had do does did not no so such any some all each every
-other another more most less least very too can could may might must should would will shall you your he she his her
-him they them their we our us i me my one ones someone somebody something anyone anything everything if when while
-where how what why because about into onto over under out up down off then there here also only just even often
-usually especially person people thing things way'''.split())
+STOP = set('''a an and any are as at be been being by do does doing done for from had has have having if in into is it
+its not of off on one ones or out over own so some somebody someone something someones somethings such than that the
+their them then there they this those to too up very was were when where which who whom whose will with without you
+your his her he she him i we us our my me can could would should may might must often especially usually about people
+person thing things way etc more most much no what how because but all'''.split())
+FLAG_SHARE = 0.6  # share of the text's content words found in the dictionary's text
+FLAG_RUN = 5  # words in a row that are the same
 
 
-def words(text):
-    return re.findall(r"[a-z]+(?:'[a-z]+)?", text.lower())
+def tokens(text):
+    return re.findall(r"[a-z]+", text.lower().replace("'s", '').replace("’s", ''))
 
 
 def stem(word):
-    word = word.split("'")[0]
-    for ending in ('ing', 'edly', 'ed', 'es', 's', 'ly', 'e'):
-        if word.endswith(ending) and len(word) - len(ending) >= 3:
-            return word[:-len(ending)]
-    return word
+    for suffix in ('ingly', 'edly', 'ness', 'ing', 'ies', 'ied', 'ed', 'es', 'ly', 's', 'e', 'y'):
+        if word.endswith(suffix) and len(word) - len(suffix) >= 3:
+            word = word[: -len(suffix)]
+            break
+    return word[:-1] if len(word) > 4 and word[-1] == word[-2] else word
 
 
 def content(text):
-    return {stem(w) for w in words(text) if w not in STOP}
+    return {stem(t) for t in tokens(text) if t not in STOP}
 
 
 def longest_run(a, b):
-    """The longest run of words the two texts share."""
-    best, best_end = 0, 0
-    previous = [0] * (len(b) + 1)
-    for i, x in enumerate(a, 1):
+    best, end, prev = 0, 0, [0] * (len(b) + 1)
+    for i, x in enumerate(a):
         row = [0] * (len(b) + 1)
-        for j, y in enumerate(b, 1):
+        for j, y in enumerate(b):
             if x == y:
-                row[j] = previous[j - 1] + 1
-                if row[j] > best:
-                    best, best_end = row[j], i
-        previous = row
-    return a[best_end - best:best_end]
+                row[j + 1] = prev[j] + 1
+                if row[j + 1] > best:
+                    best, end = row[j + 1], i + 1
+        prev = row
+    return best, ' '.join(a[end - best:end])
 
 
-def dictionary_texts(word, patterns):
-    texts = []
-    for source, source_patterns in patterns.items():
-        page = defs.fetch(source, word)
-        for pattern in source_patterns:
-            for match in re.findall(pattern, page, flags=re.S):
-                text = defs.clean(match.replace('\\"', '"'))
-                if len(text) > 6 and '"label"' not in text and (source, text) not in texts:
-                    texts.append((source, text))
-    return texts
+_cache = {}
 
 
-def compare(label, text, sources, min_run):
-    ours, ours_content = words(text), content(text)
-    hits = []
-    for source, theirs in sources:
-        run = longest_run(ours, words(theirs))
-        run_ok = len(run) >= min_run and len([w for w in run if w not in STOP]) >= 2
-        shared = ours_content & content(theirs)
-        share = len(shared) / len(ours_content) if ours_content else 0
-        if run_ok or (share >= 0.6 and len(shared) >= 3):
-            hits.append((share, len(run), source, theirs, ' '.join(run)))
-    if not hits:
-        return 0
-    hits.sort(reverse=True)
-    print(f'{label}: {text}')
-    for share, run, source, theirs, run_text in hits[:3]:
-        print(f'    {source} ({share:.0%} of our words, run of {run}: "{run_text}"): {theirs[:300]}')
-    return 1
+def entries(word, examples):
+    """Every definition (or example) of the word, as (source, text) pairs."""
+    key = (word, examples)
+    if key not in _cache:
+        patterns = defs.EXAMPLE_PATTERNS if examples else defs.PATTERNS
+        found = []
+        for source, regexes in patterns.items():
+            page = defs.fetch(source, word)
+            for regex in regexes:
+                for match in re.findall(regex, page, flags=re.S):
+                    text = defs.clean(match.replace('\\"', '"'))
+                    if len(text) > 6 and '"label"' not in text and (source, text) not in found:
+                        found.append((source, text))
+        _cache[key] = found
+    return _cache[key]
+
+
+def closest(text, word, examples):
+    mine, mine_tokens, best = content(text) - content(word), tokens(text), None
+    for source, theirs in entries(word, examples):
+        # A long usage note shares words by chance, so compare it by sentence.
+        for part in re.split(r'(?<=[.;:!?])\s+', theirs):
+            shared = mine & content(part)
+            share = len(shared) / len(mine) if mine else 0
+            run, phrase = longest_run(mine_tokens, tokens(part))
+            score = max(share, run / 8)
+            if best is None or score > best[0]:
+                best = (score, share, run, phrase, len(shared), source, part)
+    return best
+
+
+def texts(entry):
+    head = entry['headword']
+    yield 'definition', head, entry['definition'], False
+    yield 'plain', head, entry['plain'], False
+    for i, sense in enumerate(entry['otherSenses']):
+        # An extras worksheet holds a plain definition with each other sense.
+        extras = isinstance(sense, dict)
+        yield f'otherSense {i + 1}', head, sense['definition'] if extras else sense, False
+        if extras and sense.get('plain'):
+            yield f'otherSense {i + 1} plain', head, sense['plain'], False
+    for wrong in entry.get('wrongAnswers', []):
+        yield f"wrong answer ({wrong['lookalike']})", wrong['lookalike'].lower(), wrong['meaning'], False
+    for i, example in enumerate(entry['examples']):
+        yield f'example {i + 1}', head, example if isinstance(example, str) else example['text'], True
 
 
 def main():
     args = sys.argv[1:]
-    only = set()
-    for arg in args:
-        if arg.startswith('--words='):
-            only = set(arg[len('--words='):].split(','))
-    entries = []
+    show_all = '--all' in args
+    only = next((set(a.split('=', 1)[1].split(',')) for a in args if a.startswith('--words=')), None)
+    entries_to_check = []
     for path in [a for a in args if not a.startswith('--')]:
         with open(path, encoding='utf-8') as f:
-            entries += [w for w in json.load(f)['words'] if not only or w['headword'] in only]
+            entries_to_check += [e for e in json.load(f)['words'] if not only or e['headword'] in only]
 
-    needed = {w['headword'] for w in entries}
-    needed |= {a['lookalike'].lower() for w in entries for a in w.get('wrongAnswers', []) if a.get('lookalike')}
-    with ThreadPoolExecutor(8) as pool:
-        list(pool.map(lambda pair: defs.fetch(*pair), [(s, w) for w in sorted(needed) for s in defs.SOURCES]))
+    words = {t[1] for e in entries_to_check for t in texts(e)}
+    pools = {source: ThreadPoolExecutor(3) for source in defs.SOURCES}
+    for word in words:
+        for source, pool in pools.items():
+            pool.submit(defs.fetch, source, word)
+    for pool in pools.values():
+        pool.shutdown()
 
-    checked = hits = 0
-    for entry in entries:
-        head = entry['headword']
-        own = dictionary_texts(head, defs.PATTERNS)
-        for field in ('definition', 'plain'):
-            if entry.get(field):
-                checked += 1
-                hits += compare(f'{head} {field}', entry[field], own, 5)
-        for sense in entry.get('otherSenses', []):
-            checked += 1
-            hits += compare(f'{head} other sense', sense if isinstance(sense, str) else sense['definition'], own, 5)
-            # Extras worksheets also hold a plain definition for each other sense.
-            if isinstance(sense, dict) and sense.get('plain'):
-                checked += 1
-                hits += compare(f'{head} other sense, plain', sense['plain'], own, 5)
-        for answer in entry.get('wrongAnswers', []):
-            other = answer.get('lookalike', '').lower()
-            checked += 1
-            hits += compare(f'{head} wrong answer ({other})', answer['meaning'], dictionary_texts(other, defs.PATTERNS), 5)
-        scenes = dictionary_texts(head, defs.EXAMPLE_PATTERNS)
-        for example in entry.get('examples', []):
-            checked += 1
-            text = example if isinstance(example, str) else example['text']
-            hits += compare(f'{head} example', text, scenes, 6)
-    print(f'{checked} texts checked, {hits} to look at.')
+    flagged = total = 0
+    for entry in entries_to_check:
+        lines = []
+        for label, word, text, examples in texts(entry):
+            total += 1
+            match = closest(text, word, examples)
+            if match is None:
+                lines.append(f'  ? {label}: no dictionary text found for "{word}", check it by hand')
+                continue
+            _, share, run, phrase, shared, source, theirs = match
+            # A run made of the word and small words ("under the aegis of the") is an idiom.
+            long_run = run >= FLAG_RUN and len(content(phrase) - content(word)) >= 2
+            flag = (share >= FLAG_SHARE and shared >= 2) or long_run
+            flagged += flag
+            if flag or show_all:
+                lines.append(f'  {"!" if flag else " "} {label}: {text}\n'
+                             f'      {source}: {theirs[:300]}\n'
+                             f'      shares {round(share * 100)}% of the content words; longest run {run} ("{phrase}")')
+        if lines:
+            print(f"=== {entry['headword']}")
+            print('\n'.join(lines))
+    print(f'\n{flagged} of {total} texts share a lot of wording with a dictionary.')
 
 
 if __name__ == '__main__':
