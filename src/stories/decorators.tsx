@@ -1,9 +1,10 @@
 // Decorators shared by story files.
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import type { Decorator } from '@storybook/react-native-web-vite';
 import { GameProvider } from '@/features/games/GameContext';
+import { setNowReading, type ClipKey } from '@/lib/nowReading';
 import type { WordContent } from '@/lib/types';
 import { POOL, profile } from './fixtures';
 
@@ -50,4 +51,23 @@ function GameStoryProvider({ children }: { children: React.ReactNode }) {
       {children}
     </GameProvider>
   );
+}
+
+/** Shows one line as it looks while it is being read out. */
+export function beingRead(clip: ClipKey): Decorator {
+  return function BeingRead(Story) {
+    return (
+      <Reading clip={clip}>
+        <Story />
+      </Reading>
+    );
+  };
+}
+
+function Reading({ clip, children }: { clip: ClipKey; children: React.ReactNode }) {
+  useEffect(() => {
+    setNowReading(clip);
+    return () => setNowReading(null);
+  }, [clip]);
+  return <>{children}</>;
 }

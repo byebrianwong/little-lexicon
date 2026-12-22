@@ -1,19 +1,18 @@
 import type { Meta, StoryObj } from '@storybook/react-native-web-vite';
 import { View } from 'react-native';
 import { expect, userEvent, within } from 'storybook/test';
-import { ReportProblem, ReportProblemView } from './ReportProblem';
+import { ReportProblem, useWordReport, WordMoreMenu } from './ReportProblem';
 
 const noop = () => {};
 
 const meta = {
   title: 'Components/ReportProblem',
-  component: ReportProblemView,
+  component: ReportProblem,
   args: {
     headword: 'quixotic',
     status: 'open',
     reason: null,
     note: '',
-    onOpen: noop,
     onCancel: noop,
     onReason: noop,
     onNote: noop,
@@ -26,15 +25,10 @@ const meta = {
       </View>
     ),
   ],
-} satisfies Meta<typeof ReportProblemView>;
+} satisfies Meta<typeof ReportProblem>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;
-
-/** How it sits under a word before anyone taps it. */
-export const Closed: Story = {
-  args: { status: 'closed' },
-};
 
 /** Open, before a reason is picked. Sending is off until one is. */
 export const Open: Story = {};
@@ -59,13 +53,41 @@ export const Sent: Story = {
   args: { status: 'sent' },
 };
 
-/** The whole flow against the demo backend: open, pick, send. */
+/** A word's "⋯" menu with the form it opens, as a screen puts them together. */
+function MenuAndForm() {
+  const report = useWordReport({ wordId: 1, headword: 'abate', screen: 'browse' });
+  return (
+    <View style={{ minHeight: 120 }}>
+      <View className="flex-row justify-end">
+        <WordMoreMenu headword="abate" onReport={report.open} />
+      </View>
+      <ReportProblem {...report.form} />
+    </View>
+  );
+}
+
+/** The menu, open under its button. */
+export const Menu: Story = {
+  render: () => <MenuAndForm />,
+  play: async ({ canvasElement }) => {
+    await userEvent.click(
+      within(canvasElement).getByRole('button', { name: 'More: abate' }),
+    );
+    // The menu is a modal, drawn outside the story's own element.
+    const page = within(canvasElement.ownerDocument.body);
+    await expect(await page.findByText('Report a problem')).toBeInTheDocument();
+  },
+};
+
+/** The whole flow against the demo backend: menu, form, send. */
 export const SendsAReport: Story = {
-  render: () => <ReportProblem wordId={1} headword="abate" screen="browse" />,
+  render: () => <MenuAndForm />,
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
-    await userEvent.click(canvas.getByText('Report a problem'));
-    await userEvent.click(canvas.getByText('Example sentence'));
+    const page = within(canvasElement.ownerDocument.body);
+    await userEvent.click(canvas.getByRole('button', { name: 'More: abate' }));
+    await userEvent.click(await page.findByText('Report a problem'));
+    await userEvent.click(await canvas.findByText('Example sentence'));
     await userEvent.click(canvas.getByText('Send report'));
     await expect(await canvas.findByText('Thanks. We will check this word.')).toBeInTheDocument();
   },

@@ -1,29 +1,28 @@
 // One word on its own page. A word reminder opens it (app/word/[id].tsx), so
 // it shows the whole entry the notification only had room to start: the
-// word, pronunciation, part of speech, definition, an example, audio, the
-// memory hook, the extra lines and the Save control.
+// word, pronunciation, part of speech, definition, the examples, the extra
+// lines and the memory hook, with icons to hear the word and save it. The
+// definition, example and hook read themselves out when tapped.
 //
 // The screen owns the data and the writes; this lays them out.
 
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { View } from 'react-native';
 import {
   Body,
   Button,
   Headword,
+  Muted,
   Note,
-  Pronunciation,
-  Row,
   RunnerHeader,
   Screen,
   Section,
   Spinner,
-  TextButton,
 } from '@/components/ui';
+import { DefinitionLine, ExampleStepper, HookLine } from '@/components/ReadAloud';
 import { ExtraLines, ToneLabel, WatchOut } from '@/components/WordExtras';
+import { HearWordButton, WordMeta } from '@/components/WordHeading';
 import { SaveWordButton } from '@/features/feed/SaveWordButton';
-import { speakDefinition, speakHook, speakSentence, speakWord } from '@/lib/audio';
-import { pickExample } from '@/lib/examples';
 import type { WordContent } from '@/lib/types';
 import { EXTRA_LINES, wordExtras } from '@/lib/wordExtras';
 
@@ -85,11 +84,6 @@ function Entry({
   soundEnabled,
 }: WordPageViewProps & { word: WordContent; collection: readonly WordContent[] }) {
   const sense = word.senses[0];
-  const examples = sense?.examples ?? [];
-  const [exampleStep, setExampleStep] = useState(0);
-  const example = pickExample(examples, exampleStep);
-  const nextStep = examples.length > 0 ? (exampleStep + 1) % examples.length : 0;
-  const definition = sense?.plainLanguageDefinition ?? sense?.definition ?? '';
   const extras = useMemo(() => wordExtras(word, collection), [word, collection]);
 
   return (
@@ -100,86 +94,42 @@ function Entry({
         </Note>
       ) : null}
 
-      <View className="flex-row flex-wrap items-baseline gap-x-3">
-        <Headword>{word.headword}</Headword>
-        <Pronunciation
-          ipa={word.ipa}
-          headword={word.headword}
-          onPress={() => {
-            if (soundEnabled) void speakWord(word);
-          }}
-        />
-      </View>
-      <View className="mt-1 flex-row flex-wrap items-baseline gap-x-3">
+      <Headword>{word.headword}</Headword>
+      <WordMeta
+        className="mt-1"
+        actions={
+          <>
+            <HearWordButton word={word} soundEnabled={soundEnabled} />
+            <SaveWordButton headword={word.headword} saved={saved} onPress={onToggleSave} />
+          </>
+        }
+      >
+        {word.ipa ? <Muted>{word.ipa}</Muted> : null}
         {word.partOfSpeech ? <Note className="text-[17px]">{word.partOfSpeech}</Note> : null}
         <ToneLabel tone={extras.tone} />
-      </View>
+      </WordMeta>
 
       <View className="mt-6 gap-3 border-t border-ink pt-4">
-        <Body className="text-[20px] leading-[29px]">{definition}</Body>
+        {sense ? (
+          <DefinitionLine
+            sense={sense}
+            soundEnabled={soundEnabled}
+            textClassName="text-[20px] leading-[29px]"
+          />
+        ) : null}
         <WatchOut note={extras.watchOut} />
-        {example ? (
-          <View>
-            <Note
-              accessibilityLiveRegion="polite"
-              className="text-[17px] leading-[25px]"
-            >{`“${example.text}”`}</Note>
-            {examples.length > 1 ? (
-              <TextButton
-                icon="arrow-right"
-                label="Next example"
-                accessibilityLabel={`Next example, ${nextStep + 1} of ${examples.length}`}
-                onPress={() => setExampleStep(nextStep)}
-              />
-            ) : null}
-          </View>
+        {sense ? (
+          <ExampleStepper examples={sense.examples} soundEnabled={soundEnabled} />
         ) : null}
 
-        <Row className="flex-wrap gap-x-6">
-          <TextButton
-            icon="speaker"
-            label="Word"
-            accessibilityLabel={`Hear ${word.headword}`}
-            onPress={() => {
-              if (soundEnabled) void speakWord(word);
-            }}
-          />
-          {sense ? (
-            <TextButton
-              icon="speaker"
-              label="Definition"
-              accessibilityLabel="Definition: hear it read out"
-              onPress={() => {
-                if (soundEnabled) void speakDefinition(sense);
-              }}
-            />
-          ) : null}
-          {example ? (
-            <TextButton
-              icon="speaker"
-              label="Sentence"
-              accessibilityLabel="Hear the example sentence"
-              onPress={() => {
-                if (soundEnabled) void speakSentence(example);
-              }}
-            />
-          ) : null}
-        </Row>
-
-        <SaveWordButton headword={word.headword} saved={saved} onPress={onToggleSave} />
-
-        <ExtraLines extras={extras} lines={EXTRA_LINES} className="mt-2" />
+        <ExtraLines extras={extras} lines={EXTRA_LINES} />
 
         {word.mnemonics[0] ? (
           <Section label="Memory hook" rule="hairline" className="mt-1">
-            <Body className="text-[17px] leading-[25px]">{word.mnemonics[0]}</Body>
-            <TextButton
-              icon="speaker"
-              label="Hook"
-              accessibilityLabel="Memory hook: hear it read out"
-              onPress={() => {
-                if (soundEnabled) void speakHook(word);
-              }}
+            <HookLine
+              word={word}
+              soundEnabled={soundEnabled}
+              textClassName="text-[17px] leading-[25px]"
             />
           </Section>
         ) : null}

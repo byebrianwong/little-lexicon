@@ -5427,3 +5427,73 @@ Padding would not work, because it does not give the text itself more room.
   the app has it, remove `HINT_SLACK` and the margin from `ListRow`.
 - To test this, the emulator must run Android 15 or later. The SDK on this Mac now
   has `system-images;android-36;google_apis;arm64-v8a`.
+
+## Fewer action words: tap the text to hear it (2026-12-22)
+
+Screens that show a word had too many text buttons. An open row in All words
+had seven ("Word", "Definition", "Sentence", "Hook", "Next example", "Save for
+later", "Report a problem"). Brian picked option B from three mockups: tap the
+text to hear it, and use icons for the rest.
+
+### What changed
+
+- The definition, the example and the memory hook read themselves out when
+  tapped. The line is accent red until the clip ends. A second tap stops it.
+- One speaker icon plays the word, next to a bookmark icon that saves it. The
+  bookmark is an outline, or filled and red once the word is saved.
+- "Report a problem" is in a "⋯" menu. The form opens under the word's
+  heading.
+- "Next example" is a row of dots, one per example. The row is one button.
+- Discover: "I know it" keeps its words. Save is a bookmark button, and Undo is
+  an icon. The first page's hint says that a line can be tapped.
+- Saved list: the filled bookmark replaces "Remove", and the list can now read
+  its words and definitions aloud.
+- The same controls are on the new-word card, the answer screen, the page a
+  reminder opens, the Learning list and the speed round.
+- Every icon has a full spoken label, such as "Save for later: ephemeral".
+
+### Files
+
+- `src/lib/nowReading.ts`: which text is being read. `src/lib/audio.ts` sets it
+  when a clip starts and clears it when the clip ends, fails or is stopped. It
+  is a separate module because Storybook replaces `audio.ts`.
+- `src/components/ReadAloud.tsx`: the tappable lines and the example dots.
+- `src/components/WordHeading.tsx`: the line under a headword with its icons,
+  and the row that opens and closes in a word list.
+- `src/components/MoreMenu.tsx`: the "⋯" button and its menu.
+- `src/features/report/ReportProblem.tsx`: `useWordReport` holds the form's
+  state, because the menu and the form are apart on screen.
+
+### Decisions
+
+- Underlined text inside an entry now only means "go to another word".
+- The icons sit on the line under the headword. A long headword and three
+  icons do not fit on one line on a phone.
+- The menu is a Modal. A view inside a list row would be covered by the next
+  row and cut off at the list's edge.
+- Icon buttons are now 44 points on phones. `h-11` is 44 px on the web but only
+  38.5 points on a phone, because `rem` is 14 there.
+- With sound off in Settings the lines are plain text, so nothing looks
+  tappable that does nothing. The new-word card and the answer screen still
+  read aloud with sound off, as before.
+- The page a reminder opens still has no "Report a problem". `word_reports`
+  accepts only the screens intro, reveal and browse, so adding it needs a
+  migration.
+
+### Verified
+
+- `tsc --noEmit`, lint and all 486 unit tests pass. Seven of the tests are new
+  and cover when the "being read" state is set and cleared.
+- Every story that shows a changed part passes in Chromium, including its
+  accessibility check. That check found that the "⋯" menu had no name for
+  screen readers in a browser. It has one now.
+- In the web demo at 390 and 360 px wide: each changed screen, reading and
+  stopping a line, the red clearing when a clip ends, saving, the menu above
+  and below its button, and the longest headwords.
+
+### Not checked
+
+- iOS and Android. The simulator was not available, and an emulator could not
+  finish installing Expo Go because the Mac was busy. Add the `native-visual`
+  label to the pull request to get screenshots of the stories from both. Those
+  do not cover taps, sound, or where the "⋯" menu opens.

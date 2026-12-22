@@ -126,6 +126,11 @@ const ICONS: IconName[] = [
   'chevron-down',
   'chevron-up',
   'search',
+  'bookmark',
+  'bookmark-filled',
+  'flag',
+  'undo',
+  'more',
 ];
 
 export const Icons: Story = {

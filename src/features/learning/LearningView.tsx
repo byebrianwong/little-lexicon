@@ -5,10 +5,11 @@
 //
 // Each row shows the word and its definition, a meter of the days toward
 // known, and a line with the answers and the next review. Opening a row lists
-// every fact about the word, with its audio and the Save control.
+// every fact about the word and adds icons to hear it and save it. The
+// definition of an open row reads itself out when tapped.
 
 import { useState } from 'react';
-import { FlatList, Pressable, View } from 'react-native';
+import { FlatList, View } from 'react-native';
 import {
   Body,
   Button,
@@ -23,9 +24,8 @@ import {
   Spinner,
   TextButton,
 } from '@/components/ui';
-import { Icon } from '@/components/Icon';
-import { colors } from '@/theme/colors';
-import { speakWord } from '@/lib/audio';
+import { DefinitionLine } from '@/components/ReadAloud';
+import { HearWordButton, WordMeta, WordRowToggle } from '@/components/WordHeading';
 import type { WordContent } from '@/lib/types';
 import { SaveWordButton } from '@/features/feed/SaveWordButton';
 import { KNOWN_AFTER_DAYS, type WordTracker } from '@/features/tracker/tracker';
@@ -213,46 +213,52 @@ function WordProgressRow({
   const definition = sense?.plainLanguageDefinition ?? sense?.definition ?? '';
   const summary = summaryLine(word, now);
 
-  // The toggle and the controls under it are siblings, never nested: React
-  // Native Web renders every Pressable as a <button>, and a button inside a
-  // button is invalid HTML.
+  const partOfSpeech = content.partOfSpeech ? (
+    <Note className="text-[15px]">{content.partOfSpeech}</Note>
+  ) : null;
+  const progress = (
+    <View>
+      <Row className="items-center gap-3">
+        <DayMeter tracker={tracker} />
+        <Note className="text-[15px] leading-[20px]">{knownProgress(tracker)}</Note>
+      </Row>
+      <Muted className="mt-1 text-[15px] leading-[22px]">{summary}</Muted>
+    </View>
+  );
+
   return (
     <View className={first ? 'pt-2' : 'border-t border-rule'}>
-      <Pressable
-        onPress={onToggle}
-        accessibilityRole="button"
-        accessibilityLabel={`${content.headword}. ${knownProgressLabel(tracker)}. ${summary}. ${expanded ? 'Collapse' : 'Expand'}`}
-        accessibilityState={{ expanded }}
-        className="py-4 active:bg-paper-deep web:hover:bg-paper-deep"
+      <WordRowToggle
+        headword={content.headword}
+        tier={content.difficultyTier}
+        details={partOfSpeech}
+        accessibilityLabel={`${content.headword}. ${knownProgressLabel(tracker)}. ${summary}`}
+        expanded={expanded}
+        onToggle={onToggle}
       >
-        <Row className="items-start justify-between gap-3">
-          <View className="flex-1 flex-row flex-wrap items-baseline gap-x-2">
-            <Body className="font-serif-medium text-[24px] leading-[30px]">
-              {content.headword}
-            </Body>
-            {content.partOfSpeech ? (
-              <Note className="text-[15px]">{content.partOfSpeech}</Note>
-            ) : null}
-          </View>
-          <Row className="gap-2 pt-[6px]">
-            <Label>{`Tier ${content.difficultyTier}`}</Label>
-            <Icon
-              name={expanded ? 'chevron-up' : 'chevron-down'}
-              size={16}
-              color={colors.graphite}
-            />
-          </Row>
-        </Row>
         {definition ? <Body className="mt-1">{definition}</Body> : null}
-        <Row className="mt-3 items-center gap-3">
-          <DayMeter tracker={tracker} />
-          <Note className="text-[15px] leading-[20px]">{knownProgress(tracker)}</Note>
-        </Row>
-        <Muted className="mt-1 text-[15px] leading-[22px]">{summary}</Muted>
-      </Pressable>
+        <View className="mt-3">{progress}</View>
+      </WordRowToggle>
 
       {expanded ? (
         <View className="gap-3 pb-5">
+          <WordMeta
+            actions={
+              <>
+                <HearWordButton word={content} soundEnabled={soundEnabled} />
+                <SaveWordButton
+                  headword={content.headword}
+                  saved={word.savedAt !== null}
+                  onPress={onToggleSave}
+                />
+              </>
+            }
+          >
+            {content.ipa ? <Muted className="text-[15px]">{content.ipa}</Muted> : null}
+            {partOfSpeech}
+          </WordMeta>
+          {sense ? <DefinitionLine sense={sense} soundEnabled={soundEnabled} /> : null}
+          {progress}
           <View className="border-t border-rule pt-2">
             {wordFacts(word, now).map((f) => (
               <Row key={f.label} className="items-baseline gap-4 py-1">
@@ -261,21 +267,6 @@ function WordProgressRow({
               </Row>
             ))}
           </View>
-          <Row className="flex-wrap gap-x-6">
-            <TextButton
-              icon="speaker"
-              label="Word"
-              accessibilityLabel={`Hear ${content.headword}`}
-              onPress={() => {
-                if (soundEnabled) void speakWord(content);
-              }}
-            />
-            <SaveWordButton
-              headword={content.headword}
-              saved={word.savedAt !== null}
-              onPress={onToggleSave}
-            />
-          </Row>
         </View>
       ) : null}
     </View>
