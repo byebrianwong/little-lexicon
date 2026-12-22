@@ -658,6 +658,40 @@ recuse
 sedition
 stringent
 
+# --- added 2026-12-22: 32 more words, from the 44 candidates left on 2026-12-12 ---
+categorical
+contrarian
+curtail
+desecrate
+despot
+edict
+emanate
+embolden
+entrench
+envisage
+expedite
+farcical
+fester
+gaffe
+grievous
+heady
+hyperbole
+indiscriminate
+jaded
+magnate
+oligarchy
+opulent
+perpetuate
+pittance
+plebiscite
+precarious
+quibble
+reprieve
+sully
+unwieldy
+vanguard
+wistful
+
 # --- added 2026-12-22: 50 more words for real-world use (money, law, medicine, work) ---
 accrue
 affidavit

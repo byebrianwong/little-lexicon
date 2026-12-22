@@ -4,7 +4,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { View } from 'react-native';
-import { Label, Note } from '@/components/ui';
+import { Label, Note, TextButton } from '@/components/ui';
 import { speakWord, stopAudio } from '@/lib/audio';
 import { exampleFor } from '@/lib/examples';
 import type { GameOutcome } from '@/srs/srs';
@@ -15,7 +15,7 @@ import {
   pickWordDistractors,
   type Option,
 } from '../optionPool';
-import { AudioButton, Reveal } from '../Reveal';
+import { Reveal } from '../Reveal';
 import { OptionButton, OptionList } from './OptionButton';
 import { makeOutcome, type GameModeProps } from '../modeTypes';
 
@@ -51,9 +51,10 @@ export function Listening({ item, onOutcome, soundEnabled }: GameModeProps) {
     <View>
       <Label>Listen, then choose the word</Label>
       <View className="mt-2">
-        <AudioButton
-          onPress={() => speakWord(content)}
+        <TextButton
+          icon="speaker"
           label="Play again"
+          onPress={() => void speakWord(content)}
         />
       </View>
 

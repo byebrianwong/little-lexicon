@@ -2217,8 +2217,8 @@ in wrong answers. Curation will catch it word by word.
 
 - Follow `.claude/skills/improve-words/SKILL.md`, starting at "Start here".
 - `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-12-22:
-  all 690 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
-  `extras status`: all 690 have an extras review. The extras reviewers'
+  all 722 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
+  `extras status`: all 722 have an extras review. The extras reviewers'
   follow-ups (wrong and missing other senses on 11 words) are fixed. The
   re-review of older words finished on 2026-12-22 (batch 5 of 5): every word
   has now been compared with WordUp's and Dictionary.com's text. Every word has
@@ -2231,9 +2231,9 @@ in wrong answers. Curation will catch it word by word.
   place to start. Pronunciations are outside the rubric; see
   "Pronunciation" in the skill.
 - To add new words, follow "Adding new words" in the skill.
-  The 2026-12-22 entry below lists 26 candidates to start from. The 44 in the
-  2026-12-12 entry were being added by another session on 2026-12-22, so check
-  the record before using them.
+  The entry below for the 50 words added on 2026-12-22 lists 26 candidates to
+  start from. The 44 candidates from 2026-12-12 are used up: 32 went in on
+  2026-12-22, and that entry says why the other 12 did not.
 - For a request like "improve 100 more words", follow "Big runs" in the
   skill: `next --count=100 --split=8`, one writer and one reviewer subagent
   per worksheet, `check` all the worksheets together, then apply them one at
@@ -2884,6 +2884,60 @@ in wrong answers. Curation will catch it word by word.
   - Possible next fixes the reviewers named: fiduciary's noun sense,
     stringent's money sense, derelict's noun (a homeless person) and
     disparage's missing root par, which would link it to parity.
+- 2026-12-22: added 32 words (ids 679 to 710), with their extras. All 32 fixed
+  on both rubrics, 0 flagged. Status now: 672 of 672 taught words reviewed,
+  672 with extras.
+  - The words: categorical, contrarian, curtail, desecrate, despot, edict,
+    emanate, embolden, entrench, envisage, expedite, farcical, fester, gaffe,
+    grievous, heady, hyperbole, indiscriminate, jaded, magnate, oligarchy,
+    opulent, perpetuate, pittance, plebiscite, precarious, quibble, reprieve,
+    sully, unwieldy, vanguard, wistful.
+  - They come from the 44 candidates left on 2026-12-12. The shortlist check
+    left out 12. Eleven define the same thing as a taught word, so the quiz
+    could mark a right answer wrong: disquiet (malaise), feign (dissemble),
+    figurehead (titular), fledgling (nascent), forgo (abstain), impregnable
+    (unassailable), intrepid (audacious), pretext (subterfuge), throes
+    (travail), epitome (paragon) and illusory (spurious, chimera). fruition is
+    met almost only as "come to fruition" and is widely understood. feign was
+    the closest call. pretext could go in if subterfuge's plain definition
+    stopped saying "fake excuse".
+  - First senses changed from WordNet's where a learner needs another one: for
+    example, heady is thrilling (not "judicious"), fester is a grudge or
+    problem getting worse (not pus), contrarian is a person who takes the
+    opposite view (not only an investor), and quibble is taught as a verb.
+  - Main review: 8 of 32 failed the first round (contrarian, desecrate, edict,
+    emanate, farcical, gaffe, reprieve, sully). Five were wording too close to
+    one dictionary (contrarian, desecrate, edict, reprieve, sully), one an
+    other sense that also described evince (emanate), one a near repeat of
+    another word's option (farcical) and one a wrong answer of the wrong kind
+    (gaffe). All passed round 2 but gaffe, which took three.
+  - The reviewers found two problems the checks do not test, now in the skill:
+    three words had no example with the plain form of the word, so the
+    missing-word game could not show them, and two pairs of new words fit each
+    other's blanks (sully and desecrate, perpetuate and entrench).
+  - Extras: 5 of 32 failed their first round. Three were origins: expedite
+    (gave English impede the meaning of the Latin verb), quibble (followed
+    Wiktionary's sentence) and unwieldy (said it began as the opposite of easy
+    to handle, when it first meant weak). Two were unclear plain definitions
+    of a second sense (sully, farcical). All passed round 2. contrarian has no
+    pairings on purpose: the common phrases ("contrarian view") use the
+    adjective, and the app teaches the noun. perpetuate (not perpetrate) and
+    hyperbole (how to say it, and not hyperbola) have a watch-out note.
+  - Audio: 236 new clips (4.87 MB), so all 672 words have every clip. Clip
+    lengths fit their text; nobody has listened to them. Adding the words also
+    moved 8 older words by one difficulty tier, because tiers are ranked
+    across the whole list.
+  - Three word sessions ran at once that day. This one kept the record's own
+    counters (words to 710). The session adding 50 more words starts at word
+    id 740, and the one rewording older entries was asked to start its ids at
+    20001. That one merged first (next entry). This branch then merged main:
+    the record was merged row by row by id, and the clash checks were run
+    again on all 672 words. `check` compares wrong answers only within one
+    branch, so the branch adding 50 words must do the same.
+  - Possible next fixes the reviewers named: emanate's sense of giving off a
+    quality ("she emanates calm"), which needs wording that does not also fit
+    evince; oligarchy's sense of the ruling group itself; and copious's
+    missing root ops, which would link it to opulent.
 - 2026-12-22: re-review of older words, batch 5 of 5: the last 88 words, from
   vicarious to wry in record order, all last reviewed on 2026-10-12. All 88
   were fixed and none is flagged. This ends the re-review started on
@@ -2931,8 +2985,9 @@ in wrong answers. Curation will catch it word by word.
     branch's new sentences, options, senses and reviews start at id 20001, so
     their ids and clip names cannot clash.
 - 2026-12-22: added 50 words for real-world use (ids 740 to 789), with their
-  extras. All 50 fixed on both rubrics, 0 flagged. Status now: 690 of 690
-  taught words reviewed, 690 with extras.
+  extras. All 50 fixed on both rubrics, 0 flagged. Status now, with the 32
+  words from the entry above joined in: 722 of 722 taught words reviewed, 722
+  with extras.
   - The words: accrue, affidavit, allude, amicable, ancillary, arrears, benign,
     caveat, circumvent, coerce, collateral, collusion, complacent, conducive,
     construe, contingent, discern, discretionary, disenfranchise, divest,
@@ -2955,11 +3010,18 @@ in wrong answers. Curation will catch it word by word.
     oblivious, condescending, disgruntled, rebuttal.
   - Ids 679 to 739 are unused here. Two other sessions were changing the
     record on the same day, so the counters were raised first to keep the ids
-    apart. One session reworded the last 88 older words (the entry above) and
-    merged first, so this branch joined the two records by id. No row or field
-    had changed on both sides. The other session was adding the 44 words left
-    over from 2026-12-12. Its branch has to do the same join, which the skill
-    describes under "Adding new words".
+    apart. Both merged first (the two entries above), so this branch joined
+    the records by id twice. Neither time had a row or field changed on both
+    sides, apart from the tiers, which were computed again. The content checks
+    then ran on all 722 words and found nothing. The skill describes the join
+    under "Adding new words".
+  - allude and construe have no example with the plain form of the word, so the
+    missing-word game cannot show them. 33 older words have the same gap
+    (alleviate, amalgamate, belie, condone, deride, inundate, squander,
+    vacillate, vindicate, discomfit, lambaste, plaudit, connive, denizen,
+    lampoon, regale, renege, roil, ruminate, subsume, careen, debase, entreat,
+    eviscerate, foist, glean, impel, proffer, tantalize, expropriate,
+    sequester, galvanize, ostracize). Each needs one new example.
   - The words stage moved 47 existing words one tier. 23 of the 50 new words
     are in tier 1, because they are more common than most of the list.
   - Main review: 21 of 50 failed the first round, 6 the second and none the
@@ -5497,3 +5559,73 @@ Padding would not work, because it does not give the text itself more room.
   the app has it, remove `HINT_SLACK` and the margin from `ListRow`.
 - To test this, the emulator must run Android 15 or later. The SDK on this Mac now
   has `system-images;android-36;google_apis;arm64-v8a`.
+
+## Fewer action words: tap the text to hear it (2026-12-22)
+
+Screens that show a word had too many text buttons. An open row in All words
+had seven ("Word", "Definition", "Sentence", "Hook", "Next example", "Save for
+later", "Report a problem"). Brian picked option B from three mockups: tap the
+text to hear it, and use icons for the rest.
+
+### What changed
+
+- The definition, the example and the memory hook read themselves out when
+  tapped. The line is accent red until the clip ends. A second tap stops it.
+- One speaker icon plays the word, next to a bookmark icon that saves it. The
+  bookmark is an outline, or filled and red once the word is saved.
+- "Report a problem" is in a "⋯" menu. The form opens under the word's
+  heading.
+- "Next example" is a row of dots, one per example. The row is one button.
+- Discover: "I know it" keeps its words. Save is a bookmark button, and Undo is
+  an icon. The first page's hint says that a line can be tapped.
+- Saved list: the filled bookmark replaces "Remove", and the list can now read
+  its words and definitions aloud.
+- The same controls are on the new-word card, the answer screen, the page a
+  reminder opens, the Learning list and the speed round.
+- Every icon has a full spoken label, such as "Save for later: ephemeral".
+
+### Files
+
+- `src/lib/nowReading.ts`: which text is being read. `src/lib/audio.ts` sets it
+  when a clip starts and clears it when the clip ends, fails or is stopped. It
+  is a separate module because Storybook replaces `audio.ts`.
+- `src/components/ReadAloud.tsx`: the tappable lines and the example dots.
+- `src/components/WordHeading.tsx`: the line under a headword with its icons,
+  and the row that opens and closes in a word list.
+- `src/components/MoreMenu.tsx`: the "⋯" button and its menu.
+- `src/features/report/ReportProblem.tsx`: `useWordReport` holds the form's
+  state, because the menu and the form are apart on screen.
+
+### Decisions
+
+- Underlined text inside an entry now only means "go to another word".
+- The icons sit on the line under the headword. A long headword and three
+  icons do not fit on one line on a phone.
+- The menu is a Modal. A view inside a list row would be covered by the next
+  row and cut off at the list's edge.
+- Icon buttons are now 44 points on phones. `h-11` is 44 px on the web but only
+  38.5 points on a phone, because `rem` is 14 there.
+- With sound off in Settings the lines are plain text, so nothing looks
+  tappable that does nothing. The new-word card and the answer screen still
+  read aloud with sound off, as before.
+- The page a reminder opens still has no "Report a problem". `word_reports`
+  accepts only the screens intro, reveal and browse, so adding it needs a
+  migration.
+
+### Verified
+
+- `tsc --noEmit`, lint and all 486 unit tests pass. Seven of the tests are new
+  and cover when the "being read" state is set and cleared.
+- Every story that shows a changed part passes in Chromium, including its
+  accessibility check. That check found that the "⋯" menu had no name for
+  screen readers in a browser. It has one now.
+- In the web demo at 390 and 360 px wide: each changed screen, reading and
+  stopping a line, the red clearing when a clip ends, saving, the menu above
+  and below its button, and the longest headwords.
+
+### Not checked
+
+- iOS and Android. The simulator was not available, and an emulator could not
+  finish installing Expo Go because the Mac was busy. Add the `native-visual`
+  label to the pull request to get screenshots of the stories from both. Those
+  do not cover taps, sound, or where the "⋯" menu opens.

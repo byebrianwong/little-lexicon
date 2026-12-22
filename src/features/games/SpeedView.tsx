@@ -17,6 +17,7 @@ import {
   Row,
   Spinner,
 } from '@/components/ui';
+import { WordMeta } from '@/components/WordHeading';
 import { FAST_THRESHOLD_MS } from '@/srs/srs';
 import { SaveWordButton } from '@/features/feed/SaveWordButton';
 import type { Option } from './optionPool';
@@ -91,12 +92,21 @@ export function SpeedRoundView({
           <Label tone="ink">{`${answeredCount} answered`}</Label>
         </Row>
         <Headword className="mt-2">{headword}</Headword>
-        {tier !== null ? <Label className="mt-1">{`Tier ${tier}`}</Label> : null}
-        {headword ? (
-          <SaveWordButton headword={headword} saved={saved} onPress={onToggleSave} />
-        ) : null}
+        <WordMeta
+          className="mt-1"
+          actions={
+            headword ? (
+              <SaveWordButton headword={headword} saved={saved} onPress={onToggleSave} />
+            ) : null
+          }
+        >
+          {tier !== null ? (
+            // As tall as the row, so it lines up with the bookmark.
+            <Label className="leading-[22px]">{`Tier ${tier}`}</Label>
+          ) : null}
+        </WordMeta>
 
-        <View className="mt-3">
+        <View className="mt-5">
           <OptionList>
             {options.map((opt, i) => {
               const state = !chosen

@@ -1,6 +1,7 @@
 // "Saved": every word the user saved, newest first, to look back at whenever
-// they like. A word stays until the user removes it. Under each one, the
-// tracker says how it is going (features/tracker).
+// they like. A word stays until the user removes it, by tapping its filled
+// bookmark. Under each one, the tracker says how it is going
+// (features/tracker). The definition reads itself out when tapped.
 //
 // Saved words also feed the games: a session introduces the ones it has not
 // shown yet before any other new word, and practice shows them more often.
@@ -9,13 +10,15 @@ import { FlatList, View } from 'react-native';
 import {
   Body,
   Button,
+  IconButton,
   Label,
   Muted,
   Note,
   Row,
   Spinner,
-  TextButton,
 } from '@/components/ui';
+import { DefinitionLine } from '@/components/ReadAloud';
+import { HearWordButton } from '@/components/WordHeading';
 import type { ListedWord } from '@/lib/types';
 import { describeTracker, type WordTracker } from '@/features/tracker/tracker';
 
@@ -24,6 +27,7 @@ export interface WordListViewProps {
   entries: ListedWord[] | undefined;
   isLoading: boolean;
   trackers: ReadonlyMap<number, WordTracker>;
+  soundEnabled: boolean;
   onRemove: (wordId: number) => void;
   onStartSession: () => void;
   onPractice: () => void;
@@ -34,6 +38,7 @@ export function WordListView({
   entries,
   isLoading,
   trackers,
+  soundEnabled,
   onRemove,
   onStartSession,
   onPractice,
@@ -52,7 +57,7 @@ export function WordListView({
       <View className="flex-1 w-full max-w-[640px] self-center px-6 pt-8">
         <Body>No saved words yet.</Body>
         <Muted className="mt-2">
-          Tap Save for later on any word, in Discover, a session, practice or All words.
+          Tap the bookmark on any word, in Discover, a session, practice or All words.
           It stays here until you remove it.
         </Muted>
         <View className="mt-6">
@@ -89,7 +94,6 @@ export function WordListView({
       }
       renderItem={({ item, index }) => {
         const sense = item.content.senses[0];
-        const definition = sense?.plainLanguageDefinition ?? sense?.definition ?? '';
         return (
           <View className={index === 0 ? 'border-t border-ink py-4' : 'border-t border-rule py-4'}>
             <Row className="items-start justify-between gap-3">
@@ -102,13 +106,21 @@ export function WordListView({
                 ) : null}
                 <Label>{`Tier ${item.content.difficultyTier}`}</Label>
               </View>
-              <TextButton
-                label="Remove"
-                accessibilityLabel={`Remove ${item.content.headword} from saved words`}
-                onPress={() => onRemove(item.content.wordId)}
-              />
+              {/* As in WordMeta: the buttons overlap the space around the line
+                  instead of making it taller. */}
+              <Row className="-my-[7px] -mr-[12px]">
+                <HearWordButton word={item.content} soundEnabled={soundEnabled} />
+                <IconButton
+                  icon="bookmark-filled"
+                  tone="accent"
+                  label={`Remove ${item.content.headword} from saved words`}
+                  onPress={() => onRemove(item.content.wordId)}
+                />
+              </Row>
             </Row>
-            <Body className="mt-1">{definition}</Body>
+            {sense ? (
+              <DefinitionLine sense={sense} soundEnabled={soundEnabled} className="mt-1" />
+            ) : null}
             <Note className="mt-2 text-[15px]">
               {describeTracker(trackers.get(item.content.wordId), now)}
             </Note>

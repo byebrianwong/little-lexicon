@@ -32,7 +32,7 @@ type Story = StoryObj<typeof meta>;
 /** The collection, collapsed. Each row shows the word, tier and meaning. */
 export const List: Story = {};
 
-/** An open row adds the example, the memory hook and the audio buttons. */
+/** An open row adds the example, the memory hook and the word's icons. */
 export const RowExpanded: Story = {
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
@@ -86,6 +86,23 @@ export const RowWithNoExtras: Story = {
     await expect(await canvas.findByText('Memory hook')).toBeInTheDocument();
     await expect(canvas.queryByText('Similar')).not.toBeInTheDocument();
     await expect(canvas.queryByText('Origin')).not.toBeInTheDocument();
+  },
+};
+
+/** Reporting starts in the "⋯" menu and opens the form in the row. */
+export const ReportingFromRow: Story = {
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement);
+    await userEvent.click(canvas.getByText('ephemeral'));
+    await userEvent.click(await canvas.findByRole('button', { name: 'More: ephemeral' }));
+    // The menu is a modal, drawn outside the story's own element.
+    const page = within(canvasElement.ownerDocument.body);
+    await userEvent.click(
+      await page.findByRole('menuitem', { name: 'Report a problem with ephemeral' }),
+    );
+    await expect(
+      await canvas.findByText('What looks wrong with ephemeral?'),
+    ).toBeInTheDocument();
   },
 };
 

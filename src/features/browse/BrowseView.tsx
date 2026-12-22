@@ -11,15 +11,17 @@
 //
 // Each row is set like a dictionary entry: the word, its pronunciation, part
 // of speech and tone label, then the definition. Opening a row adds the
-// "Watch out" note, an example (with a control to step through the others),
-// every extra line (components/WordExtras), the memory hook, audio and the
-// Save control. This is the reference view, so it shows all the extras. A
+// "Watch out" note, an example (with dots to step through the others), every
+// extra line (components/WordExtras), the memory hook, and icons to hear the
+// word, save it and report a problem. The definition, example and hook read
+// themselves out when tapped (components/ReadAloud). This is the reference
+// view, so it shows all the extras. A
 // "Same root" word is a link: it searches for that word and opens its row.
 // So is each "Similar" and "Opposite" word: it searches for that word, and
 // opens its row when the word is in the collection.
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { FlatList, Pressable, TextInput, View } from 'react-native';
+import { FlatList, TextInput, View } from 'react-native';
 import {
   Body,
   Choice,
@@ -34,14 +36,16 @@ import {
   TextButton,
   TextField,
 } from '@/components/ui';
-import { Icon } from '@/components/Icon';
-import { colors } from '@/theme/colors';
-import { speakDefinition, speakHook, speakSentence, speakWord } from '@/lib/audio';
-import { pickExample } from '@/lib/examples';
+import { DefinitionLine, ExampleStepper, HookLine } from '@/components/ReadAloud';
+import { HearWordButton, WordMeta, WordRowToggle } from '@/components/WordHeading';
 import type { WordContent } from '@/lib/types';
-import { EXTRA_LINES, wordExtras, type RootWord } from '@/lib/wordExtras';
+import { EXTRA_LINES, wordExtras, type RootWord, type WordExtras } from '@/lib/wordExtras';
 import { ExtraLines, ToneLabel, WatchOut } from '@/components/WordExtras';
-import { ReportProblem } from '@/features/report/ReportProblem';
+import {
+  ReportProblem,
+  useWordReport,
+  WordMoreMenu,
+} from '@/features/report/ReportProblem';
 import { SaveWordButton } from '@/features/feed/SaveWordButton';
 import type { WordTracker } from '@/features/tracker/tracker';
 import {
@@ -316,137 +320,123 @@ function WordRow({
   onToggleSave: () => void;
 }) {
   const sense = word.senses[0];
-  const examples = sense?.examples ?? [];
-  // Which example is shown: the first, until the learner steps to the next.
-  const [exampleStep, setExampleStep] = useState(0);
-  const example = pickExample(examples, exampleStep);
-  const nextStep = examples.length > 0 ? (exampleStep + 1) % examples.length : 0;
   const definition = sense?.plainLanguageDefinition ?? sense?.definition ?? '';
   const extras = useMemo(() => wordExtras(word, collection), [word, collection]);
   const note = matchNote(match);
   const noteText = note ? [note.label, note.word].filter(Boolean).join(' ') : null;
+  const details = (
+    <>
+      {word.ipa ? <Muted className="text-[15px]">{word.ipa}</Muted> : null}
+      {word.partOfSpeech ? <Note className="text-[15px]">{word.partOfSpeech}</Note> : null}
+      <ToneLabel tone={extras.tone} />
+    </>
+  );
+  // Why the search found the word. Set like the extra lines: a small-caps
+  // label, then the word.
+  const foundBy = note ? (
+    <Muted className="mt-1">
+      <Label className="leading-[23px]">{note.label}</Label>
+      {note.word ? `  ${note.word}` : null}
+    </Muted>
+  ) : null;
 
-  // The toggle and the audio controls are siblings, never nested. React Native
-  // Web renders every Pressable as a <button>, and a button inside a button is
-  // invalid HTML that breaks hydration.
   return (
     <View className={first ? 'pt-2' : 'border-t border-rule'}>
-      <Pressable
-        onPress={onToggle}
-        accessibilityRole="button"
-        accessibilityLabel={`${word.headword}${noteText ? `, ${noteText.toLowerCase()}` : ''}. ${expanded ? 'Collapse' : 'Expand'}`}
-        accessibilityState={{ expanded }}
-        className="py-4 active:bg-paper-deep web:hover:bg-paper-deep"
+      <WordRowToggle
+        headword={word.headword}
+        tier={word.difficultyTier}
+        details={details}
+        accessibilityLabel={`${word.headword}${noteText ? `, ${noteText.toLowerCase()}` : ''}`}
+        expanded={expanded}
+        onToggle={onToggle}
       >
-        <Row className="items-start justify-between gap-3">
-          <View className="flex-1 flex-row flex-wrap items-baseline gap-x-2">
-            <Body className="font-serif-medium text-[24px] leading-[30px]">
-              {word.headword}
-            </Body>
-            {word.ipa ? <Muted className="text-[15px]">{word.ipa}</Muted> : null}
-            {word.partOfSpeech ? (
-              <Note className="text-[15px]">{word.partOfSpeech}</Note>
-            ) : null}
-            <ToneLabel tone={extras.tone} />
-          </View>
-          <Row className="gap-2 pt-[6px]">
-            <Label>{`Tier ${word.difficultyTier}`}</Label>
-            <Icon
-              name={expanded ? 'chevron-up' : 'chevron-down'}
-              size={16}
-              color={colors.graphite}
-            />
-          </Row>
-        </Row>
-        {note ? (
-          // Set like the extra lines: a small-caps label, then the word.
-          <Muted className="mt-1">
-            <Label className="leading-[23px]">{note.label}</Label>
-            {note.word ? `  ${note.word}` : null}
-          </Muted>
-        ) : null}
+        {foundBy}
         <Body className="mt-1">{definition}</Body>
-      </Pressable>
+      </WordRowToggle>
 
       {expanded ? (
-        <View className="gap-3 pb-5">
-          <WatchOut note={extras.watchOut} />
-          {example ? (
-            <View>
-              {/* Read out when it changes, so "Next example" is heard to work. */}
-              <Note
-                accessibilityLiveRegion="polite"
-                className="text-[17px] leading-[25px]"
-              >{`“${example.text}”`}</Note>
-              {examples.length > 1 ? (
-                <TextButton
-                  icon="arrow-right"
-                  label="Next example"
-                  accessibilityLabel={`Next example, ${nextStep + 1} of ${examples.length}`}
-                  onPress={() => setExampleStep(nextStep)}
-                />
-              ) : null}
-            </View>
-          ) : null}
+        <OpenEntry
+          word={word}
+          extras={extras}
+          details={details}
+          foundBy={foundBy}
+          onRootWord={onRootWord}
+          onRelatedWord={onRelatedWord}
+          soundEnabled={soundEnabled}
+          saved={saved}
+          onToggleSave={onToggleSave}
+        />
+      ) : null}
+    </View>
+  );
+}
 
-          <ExtraLines
-            extras={extras}
-            lines={EXTRA_LINES}
-            onRootWord={onRootWord}
-            onRelatedWord={onRelatedWord}
+/** Everything under the headword of an open row. */
+function OpenEntry({
+  word,
+  extras,
+  details,
+  foundBy,
+  onRootWord,
+  onRelatedWord,
+  soundEnabled,
+  saved,
+  onToggleSave,
+}: {
+  word: WordContent;
+  extras: WordExtras;
+  details: React.ReactNode;
+  foundBy: React.ReactNode;
+  onRootWord: (word: RootWord) => void;
+  onRelatedWord: (word: string) => void;
+  soundEnabled: boolean;
+  saved: boolean;
+  onToggleSave: () => void;
+}) {
+  const sense = word.senses[0];
+  const report = useWordReport({
+    wordId: word.wordId,
+    headword: word.headword,
+    screen: 'browse',
+  });
+  return (
+    <View className="gap-3 pb-5">
+      <View>
+        <WordMeta
+          actions={
+            <>
+              <HearWordButton word={word} soundEnabled={soundEnabled} />
+              <SaveWordButton headword={word.headword} saved={saved} onPress={onToggleSave} />
+              <WordMoreMenu headword={word.headword} onReport={report.open} />
+            </>
+          }
+        >
+          {details}
+        </WordMeta>
+        {foundBy}
+      </View>
+
+      <ReportProblem {...report.form} />
+
+      {sense ? <DefinitionLine sense={sense} soundEnabled={soundEnabled} /> : null}
+      <WatchOut note={extras.watchOut} />
+      {sense ? <ExampleStepper examples={sense.examples} soundEnabled={soundEnabled} /> : null}
+
+      <ExtraLines
+        extras={extras}
+        lines={EXTRA_LINES}
+        onRootWord={onRootWord}
+        onRelatedWord={onRelatedWord}
+      />
+
+      {word.mnemonics[0] ? (
+        <Section label="Memory hook" rule="hairline" className="mt-1">
+          <HookLine
+            word={word}
+            soundEnabled={soundEnabled}
+            textClassName="text-[17px] leading-[25px]"
           />
-
-          {word.mnemonics[0] ? (
-            <Section label="Memory hook" rule="hairline" className="mt-1">
-              <Body className="text-[17px] leading-[25px]">{word.mnemonics[0]}</Body>
-            </Section>
-          ) : null}
-
-          <Row className="flex-wrap gap-x-6">
-            <TextButton
-              icon="speaker"
-              label="Word"
-              accessibilityLabel={`Hear ${word.headword}`}
-              onPress={() => {
-                if (soundEnabled) void speakWord(word);
-              }}
-            />
-            {sense ? (
-              <TextButton
-                icon="speaker"
-                label="Definition"
-                accessibilityLabel="Definition: hear it read out"
-                onPress={() => {
-                  if (soundEnabled) void speakDefinition(sense);
-                }}
-              />
-            ) : null}
-            {example ? (
-              <TextButton
-                icon="speaker"
-                label="Sentence"
-                accessibilityLabel="Hear the example sentence"
-                onPress={() => {
-                  if (soundEnabled) void speakSentence(example);
-                }}
-              />
-            ) : null}
-            {word.mnemonics[0] ? (
-              <TextButton
-                icon="speaker"
-                label="Hook"
-                accessibilityLabel="Memory hook: hear it read out"
-                onPress={() => {
-                  if (soundEnabled) void speakHook(word);
-                }}
-              />
-            ) : null}
-          </Row>
-
-          <SaveWordButton headword={word.headword} saved={saved} onPress={onToggleSave} />
-
-          <ReportProblem wordId={word.wordId} headword={word.headword} screen="browse" />
-        </View>
+        </Section>
       ) : null}
     </View>
   );

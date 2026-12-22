@@ -16,11 +16,14 @@ export type IconName =
   | 'chevron-up'
   | 'search'
   | 'bookmark'
-  | 'bookmark-filled';
+  | 'bookmark-filled'
+  | 'flag'
+  | 'undo'
+  | 'more';
 
 const BOOKMARK = 'M7 4h10v16l-5-4-5 4z';
 
-const PATHS: Record<Exclude<IconName, 'search' | 'bookmark-filled'>, string[]> = {
+const PATHS: Record<Exclude<IconName, 'search' | 'bookmark-filled' | 'more'>, string[]> = {
   'arrow-right': ['M5 12h14', 'M13 6l6 6-6 6'],
   'arrow-left': ['M19 12H5', 'M11 6l-6 6 6 6'],
   close: ['M6 6l12 12', 'M18 6 6 18'],
@@ -34,6 +37,8 @@ const PATHS: Record<Exclude<IconName, 'search' | 'bookmark-filled'>, string[]> =
   'chevron-down': ['M6 9l6 6 6-6'],
   'chevron-up': ['M6 15l6-6 6 6'],
   bookmark: [BOOKMARK],
+  flag: ['M6 21V4', 'M6 5h12l-3 4.5 3 4.5H6'],
+  undo: ['M9 14 4 9l5-5', 'M4 9h10a5.5 5.5 0 0 1 0 11h-3'],
 };
 
 export function Icon({
@@ -70,6 +75,8 @@ export function Icon({
         </>
       ) : name === 'bookmark-filled' ? (
         <Path d={BOOKMARK} fill={color} />
+      ) : name === 'more' ? (
+        [5.5, 12, 18.5].map((cx) => <Circle key={cx} cx={cx} cy={12} r={1} fill={color} />)
       ) : (
         PATHS[name].map((d) => <Path key={d} d={d} />)
       )}
