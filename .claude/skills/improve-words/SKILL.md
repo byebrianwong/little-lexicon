@@ -197,10 +197,14 @@ failed the first review, 9 the second, and 1 the third.
 6. Apply the worksheets one at a time as each passes (`apply` takes one
    file). Only the main session runs `apply`, so two runs never write the
    record at once.
-   Each `apply` also exports, which takes a minute or more on a busy Mac. To
-   save time, put `KOKORO_PYTHON=/nonexistent` in front to skip the audio
-   step, then run `npx tsx src/run.ts --only=audio` and `--only=export` once
-   at the end.
+   Every `apply`, `ipa` and `extras apply` also exports, and the export reads
+   every audio clip. On a busy Mac that takes one to three minutes. To save
+   time, put `KOKORO_PYTHON=/nonexistent` in front to skip the audio step,
+   then run `npx tsx src/run.ts --only=audio` and `--only=export` once at the
+   end. Do not apply while the audio step runs: it holds the whole record in
+   memory and writes it when it finishes, which would undo the apply. You can
+   also put the `words` lists of several passed worksheets into one worksheet
+   file and apply that. The same checks run on every word.
    88 reworded words needed 387 new clips on 2026-12-22. On a busy Mac, run
    the audio step at normal priority with `OMP_NUM_THREADS=2` in front. The
    first try, at low priority with the default thread count, made one clip in
@@ -280,7 +284,8 @@ to venal, word ids 318 to 417), then again the same day (acolyte to wry,
 ids 418 to 517; 470 to 481 were held back unused), then on 2026-10-17
 (adjudicate to wrest, ids 518 to 617), then on 2026-11-16 (praxis and 20
 more, attrition to verdant, ids 618 to 638), then on 2026-12-12 (40 words,
-accretion to stringent, ids 639 to 678).
+accretion to stringent, ids 639 to 678), then on 2026-12-22 (32 words,
+categorical to wistful, ids 679 to 710).
 
 1. Pick the words and check each one before it goes in, because a word's id
    is permanent once it is in the record. It must not already be in the
@@ -619,6 +624,24 @@ before handing a worksheet over.
   going away in a particular place, as some diseases and problems do" seems
   to say that some diseases do go away. Read a trailing "as ... do" against
   the negative before it.
+- **No example with the plain form of the word.** The "Pick the missing
+  word" game only uses sentences whose blank is the headword itself
+  (`clozeChoiceExamples` in `src/features/games/optionPool.ts`). On
+  2026-12-22 curtail, desecrate and embolden had only inflected examples
+  ("curtailed", "desecrating"), so that game could never show them. Give
+  every word at least one example with the exact headword. `check` does not
+  test this.
+- **Two new words that fit each other's blanks.** That game also takes its
+  wrong options from the other taught words. In one batch, sully fit
+  desecrate's temple example, and perpetuate and entrench fit each other's.
+  The game leaves out a word that shares a synonym or antonym with the
+  answer, so give such a pair one true shared word (sully and desecrate both
+  list defile; perpetuate and entrench both list uproot).
+- **An option that retells a dictionary's example.** gaffe's guffaw option,
+  "A laugh so loud that people three tables away look up", matched no
+  definition but retold a WordUp example sentence. Run
+  `tools/dictionary-defs.py --examples` on the look-alikes too, not only on
+  the headwords.
 - **A reworded other sense loses its extras.** `apply` matches an other sense
   by its exact text. Reword one and it becomes a new sense with no plain
   definition, tone label or "Also means" flag, so it vanishes from the word's
@@ -756,6 +779,8 @@ time.
 - Vary the situations. Avoid five sentences about scientists or politicians.
 - Use the word correctly for its part of speech. `cloze` must be the word
   exactly as written in that sentence ("abated", not "abate").
+- At least one example uses the word in its plain form, exactly as the
+  headword is written. The missing-word game with options needs one.
 - WordNet's examples are often fragments ("Trenchant criticism"). Rewrite them
   as sentences or drop them.
 - Good: "Once the storm abated, the ferries started running again."
@@ -916,6 +941,9 @@ pass each word as its own argument.
   phrases of the same length; a `*` lists the most common words in that slot.
   The numbers matter: "storm abated" is about 17 per billion, while "tensions
   abate", which sounds natural, is 0.14.
+  Google starts refusing requests (error 429) after about 15 to 30 phrases.
+  On 2026-12-22, groups of about 15 with a 45-second pause between them
+  worked.
 
 ### Fixed checks
 
