@@ -63,7 +63,7 @@ def fetch(source, word):
     path = os.path.join(CACHE, f'{source}-{word}.html')
     if not os.path.exists(path):
         subprocess.run(['curl', '-sL', '--max-time', '25', '-A', 'Mozilla/5.0',
-                        SOURCES[source].format(w=word), '-o', path])
+                        SOURCES[source].format(w=word.replace(' ', '-')), '-o', path])
     try:
         with open(path, encoding='utf-8', errors='ignore') as f:
             return f.read()
