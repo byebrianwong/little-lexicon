@@ -198,14 +198,23 @@ failed the first review, 9 the second, and 1 the third.
    file). Only the main session runs `apply`, so two runs never write the
    record at once.
    Every `apply`, `ipa` and `extras apply` also exports, and the export reads
-   every audio clip. On 2026-12-22, with other sessions keeping the computer
-   busy, one apply took 3 minutes. To save runs, put the `words` lists of
-   several passed worksheets into one worksheet file and apply that. The same
-   checks run on every word.
-   `KOKORO_PYTHON=/nonexistent` in front of an apply skips the audio, so all
-   the clips can be made in one `npx tsx src/run.ts --only=audio` at the end.
-   Do not apply while that runs: it holds the whole record in memory and
-   writes it when it finishes, which would undo the apply.
+   every audio clip. On a busy Mac that takes one to three minutes. To save
+   time, put `KOKORO_PYTHON=/nonexistent` in front to skip the audio step,
+   then run `npx tsx src/run.ts --only=audio` and `--only=export` once at the
+   end. Do not apply while the audio step runs: it holds the whole record in
+   memory and writes it when it finishes, which would undo the apply. You can
+   also put the `words` lists of several passed worksheets into one worksheet
+   file and apply that. The same checks run on every word.
+   88 reworded words needed 387 new clips on 2026-12-22. On a busy Mac, run
+   the audio step at normal priority with `OMP_NUM_THREADS=2` in front. The
+   first try, at low priority with the default thread count, made one clip in
+   40 seconds; after both changes it made three. A stopped run keeps the clips
+   it finished, so it can be stopped and started again.
+7. If another session is changing the record on its own branch, raise this
+   branch's counters in `pipeline/data/content-db.json` (every one except
+   `words`) to a range nobody else uses before the first `apply`. New rows and
+   their clips are named by these ids, so two branches that both count up from
+   the same number would clash when they merge.
 
 On 2026-10-17, 100 new words took up to five review rounds; 81 failed the
 first review, mostly because no writer had compared against WordUp's
@@ -226,6 +235,28 @@ definitions for each word, WordUp's script text included. With
 example sentences instead, for checking example scenes. Pass each word as
 its own argument. Tell writers and reviewers about both, and run them
 yourself before writing any main-session fix.
+
+`python3 -I tools/copy-check.py <worksheet>` compares every text on a
+worksheet with those pages and lists the ones that share a lot of wording.
+Run it before and after writing. It compares words, so it misses a copied
+frame written with synonyms: on 2026-12-22 the reviewers found 11 such words
+that it had not flagged. An empty list is not a pass.
+
+For a big run, prepare the reading before you start any writer. On 2026-12-22,
+with this preparation, 18 of 88 words failed round 1. Batches without it
+failed 39 to 72 percent:
+
+- Run `copy-check.py` on all the worksheets. It also downloads every missing
+  page, three at a time per site (about 70 seconds for 360 words).
+- For each worksheet, save the output of `dictionary-defs.py` for its words,
+  for its look-alikes, and with `--examples` for its words. Tell the writer to
+  read those files whole. Make them again for the reviewer, because the
+  look-alikes have changed.
+- WordUp has no page for some words (arbiter, peruse, ruminate and about 45
+  more), so a missing WordUp line is not always a failed download.
+- `https://www.yourdictionary.com/<word>` also downloads with curl and carries
+  Webster's New World, which no tool here reads. A reviewer found chagrin's
+  chicanery option copied from it.
 
 The writer prompt, with the paths filled in:
 
@@ -611,6 +642,27 @@ before handing a worksheet over.
   definition but retold a WordUp example sentence. Run
   `tools/dictionary-defs.py --examples` on the look-alikes too, not only on
   the headwords.
+- **A reworded other sense loses its extras.** `apply` matches an other sense
+  by its exact text. Reword one and it becomes a new sense with no plain
+  definition, tone label or "Also means" flag, so it vanishes from the word's
+  card. `apply` lists what it dropped. Put back each one that still fits the
+  new wording, and leave out any whose meaning changed (attenuate on
+  2026-12-22).
+- **An example that contradicts the definition.** acquiesce means giving in
+  without objecting, but its first example had a landlord give in "after weeks
+  of arguing". Read each example against `definition` and `plain`, which the
+  learner sees on the same card.
+- **A true-sounding detail that is wrong for the look-alike.** consummate's
+  summary option said "with no chance to appeal". Summary means done without
+  the usual steps, and summary judgments can be appealed. trope's example
+  blamed the butler in mystery novels, where the butler was rarely guilty.
+- **A plain definition that describes the word instead of its meaning.**
+  erstwhile's "Naming what a person or thing used to be" says what the word
+  does in a phrase. Test it: put the plain definition in place of the word in
+  an example, and see if the sentence still makes sense.
+  The next try, "From an earlier time, not the present one", failed too. That
+  is bygone: an erstwhile captain is still here, and only the job is over.
+  Ask what exactly has ended, changed or been left out.
 - **Stale `problems` lists.** A worksheet's `problems` is written when the
   worksheet is made and is not updated. Reviewers kept reporting old
   "like ..." problems that a writer had already fixed. `check` is the

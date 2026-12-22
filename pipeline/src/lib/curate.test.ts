@@ -7,6 +7,7 @@ import {
   checkContent,
   checkIpa,
   ipaSyllables,
+  lostExtras,
   checkReview,
   problemKind,
   splitIntoParts,
@@ -340,4 +341,27 @@ test('ipaSyllables counts diphthongs once', () => {
   assert.equal(ipaSyllables('/ˈkoʊpiəs/'), 3);
   assert.equal(ipaSyllables('/fɔrˈstɔl/'), 2);
   assert.equal(ipaSyllables('/ˈmæliəbəl/'), 4);
+});
+
+test('lostExtras lists reworded other senses that had extras, and only those', () => {
+  const sense = (id: number, definition: string, extra: object) => ({
+    id,
+    word_id: 7,
+    definition,
+    plain_language_definition: null,
+    sense_order: id,
+    register: null,
+    ...extra,
+  });
+  const rows = {
+    senses: [
+      sense(1, 'Think deeply.', { plain_language_definition: 'To think.' }),
+      sense(2, 'Chew the cud.', { plain_language_definition: 'To chew again.', register: 'technical', also_means: true }),
+      sense(3, 'A sense without extras.', {}),
+      sense(4, 'A kept sense.', { also_means: true }),
+      { ...sense(5, 'Of another word.', { also_means: true }), word_id: 8 },
+    ],
+  };
+  assert.deepEqual(lostExtras(rows, 7, ['Chew food again.', 'A kept sense. ']).map((s) => s.id), [2]);
+  assert.deepEqual(lostExtras(rows, 7, ['Chew the cud.', 'A kept sense.']), []);
 });

@@ -52,6 +52,7 @@ import {
   WORKSHEET_INSTRUCTIONS,
   wrongAnswerOwners,
   lookalikeOptions,
+  lostExtras,
   nearRepeats,
   textKey,
   type CheckEnv,
@@ -71,7 +72,7 @@ import {
   type SupabaseAdmin,
 } from './lib/reports.ts';
 import type { ContentRows } from './lib/exportContent.ts';
-import type { ReviewRow, WordRow } from './lib/types.ts';
+import type { ReviewRow, SenseRow, WordRow } from './lib/types.ts';
 import {
   applyExtrasEntry,
   buildExtrasEntry,
@@ -369,6 +370,7 @@ async function apply(file: string): Promise<void> {
     return;
   }
 
+  const lost: { headword: string; sense: SenseRow }[] = [];
   for (const { entry, before, changed } of checked) {
     const word = rows.words.find((w) => w.id === entry.wordId)!;
     const primary = primarySense(rows, word.id)!;
@@ -378,6 +380,7 @@ async function apply(file: string): Promise<void> {
       await store.updateWordMeta(word.id, { part_of_speech: entry.partOfSpeech });
     }
     if (has('partOfSpeech') || has('otherSenses')) {
+      lost.push(...lostExtras(rows, word.id, entry.otherSenses).map((sense) => ({ headword: word.headword, sense })));
       await store.setOtherSenses(word.id, primary.id, entry.otherSenses);
     }
     if (has('definition') || has('plain')) {
@@ -455,6 +458,15 @@ async function apply(file: string): Promise<void> {
   }
   await store.flush();
   console.log(`\nApplied ${checked.length} words to ${DB_FILE}.`);
+  if (lost.length > 0) {
+    console.log('\nThese reworded or removed senses had extras, which are now gone. Put back the ones that still fit:');
+    for (const { headword, sense } of lost) {
+      console.log(
+        `  ${headword}: "${sense.definition}"\n    plain: ${sense.plain_language_definition ?? 'none'}` +
+          `\n    register: ${sense.register ?? 'none'}, also means: ${sense.also_means ? 'yes' : 'no'}`,
+      );
+    }
+  }
   await remakeAudioAndExport();
 }
 

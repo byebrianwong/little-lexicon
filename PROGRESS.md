@@ -2219,9 +2219,9 @@ in wrong answers. Curation will catch it word by word.
 - `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-12-22:
   all 672 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
   `extras status`: all 672 have an extras review. The extras reviewers'
-  follow-ups (wrong and missing other senses on 11 words) are fixed. Batch 5
-  of the re-review of older words
-  (the last 89 last reviewed before 2026-10-17) is still to do. Every word has
+  follow-ups (wrong and missing other senses on 11 words) are fixed. The
+  re-review of older words finished on 2026-12-22 (batch 5 of 5): every word
+  has now been compared with WordUp's and Dictionary.com's text. Every word has
   a plain definition, 3 or more examples, 4 or more wrong answers with
   look-alikes, a hook and a pronunciation. anachronism, euphemism,
   idolatry and misanthrope have no synonyms on purpose (none fit without giving the word
@@ -2929,12 +2929,60 @@ in wrong answers. Curation will catch it word by word.
   - Three word sessions ran at once that day. This one kept the record's own
     counters (words to 710). The session adding 50 more words starts at word
     id 740, and the one rewording older entries was asked to start its ids at
-    20001. `check` compares wrong answers only within one branch, so whichever
-    branch merges later must run `status` and `check` again after merging main.
+    20001. That one merged first (next entry). This branch then merged main:
+    the record was merged row by row by id, and the clash checks were run
+    again on all 672 words. `check` compares wrong answers only within one
+    branch, so the branch adding 50 words must do the same.
   - Possible next fixes the reviewers named: emanate's sense of giving off a
     quality ("she emanates calm"), which needs wording that does not also fit
     evince; oligarchy's sense of the ruling group itself; and copious's
     missing root ops, which would link it to opulent.
+- 2026-12-22: re-review of older words, batch 5 of 5: the last 88 words, from
+  vicarious to wry in record order, all last reviewed on 2026-10-12. All 88
+  were fixed and none is flagged. This ends the re-review started on
+  2026-10-23.
+  - The words: vicarious, vitriolic, vociferous, venal, acolyte, acquiesce,
+    adulation, aegis, amenable, apostate, apropos, arbiter, ascendancy,
+    attenuate, bereft, cabal, cavalier, chagrin, circumscribe, concomitant,
+    consummate, contravene, coterie, countenance, craven, deign, demagogue,
+    denizen, disinterested, dour, droll, elucidate, erstwhile, evince, extant,
+    fealty, furtive, gauche, gerrymander, glib, hapless, histrionic, impinge,
+    impugn, incisive, incongruous, inculcate, ingratiate, inscrutable,
+    interlocutor, lampoon, litany, loath, pastiche, pathos, patina, peruse,
+    philistine, pique, plebeian, pontificate, portend, posit, precept,
+    promulgate, putative, qualm, remiss, renege, replete, resplendent, rife,
+    roil, ruminate, salient, subsume, subterfuge, surmise, tantamount, thrall,
+    trope, untenable, untoward, vestige, volition, wanton, welter, wry.
+  - Earlier notes said 89 were left. The 89th, connive, was redone on
+    2026-11-30.
+  - The second reviewer failed 18 of 88 in round 1 (20 percent, against 39 to
+    72 percent in batches 1 to 4) and 2 in round 2 (the plain definitions of
+    pathos and erstwhile). A fresh reviewer scored round 3 and failed 2 of 4
+    words: consummate (one wrong answer) and erstwhile (plain definition and
+    examples). Both passed in round 4. That is one round more than the skill
+    allows for erstwhile, because more than one wrong answer was left.
+  - What probably helped: every dictionary page was downloaded before the
+    writers started, and each writer and reviewer got its definitions and
+    example sentences in files. Nobody spent time on downloads or wrote an
+    extractor.
+  - New tool: `pipeline/tools/copy-check.py` compares every text on a worksheet
+    with the dictionary pages and lists the close ones. It flagged 32 of 935
+    texts before the rewrite. It is only a first filter: the reviewers still
+    found 11 words with copied wording that it did not flag.
+  - `apply` dropped the extras (plain definition, tone label, "Also means"
+    flag) of any other sense whose wording changed, and said nothing. It now
+    lists them. 13 senses were reworded in this batch and 10 had extras; 9 were
+    put back by hand. circumscribe's geometry sense got a new plain
+    definition, because the old one followed WordUp. attenuate's extras were
+    not put back: its new sense (draw out thin) is not the old one (make a gas
+    less dense).
+  - Two reviewers warned that a fix had echoed their own note (countenance's
+    counterfeit option, consummate's summary option). So round 3 went to a
+    fresh reviewer, who found a problem in each of consummate and erstwhile
+    that two earlier rounds had passed.
+  - Two other sessions were adding words to the record at the same time. This
+    branch's new sentences, options, senses and reviews start at id 20001, so
+    their ids and clip names cannot clash.
 
 ## The placement test no longer finishes during render
 
