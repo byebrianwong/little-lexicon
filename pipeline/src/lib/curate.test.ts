@@ -91,6 +91,21 @@ test('examples must be full sentences that use the word, with the cloze as writt
   assert.ok(problems.some((p) => p.includes('cloze must be "abated"')));
 });
 
+test('at least one example must use the plain form of the word', () => {
+  const e = goodEntry();
+  e.examples = [
+    { text: 'The medicine abated the fever by morning.', cloze: 'abated' },
+    { text: 'Once the storm abated, the ferries started running again.', cloze: 'abated' },
+    { text: 'The noise from the street was finally abating.', cloze: 'abating' },
+  ];
+  assert.deepEqual(checkContent(e, env()), [
+    'no example uses the plain form "abate", so the missing-word game cannot show the word',
+  ]);
+  // One is enough, and a capital at the start of the sentence is fine.
+  e.examples[0] = { text: 'Abate the noise first, and then we can talk.', cloze: 'Abate' };
+  assert.deepEqual(checkContent(e, env()), []);
+});
+
 test('wrong answers need real look-alikes with the same part of speech', () => {
   const e = goodEntry();
   e.wrongAnswers[0] = { lookalike: '', meaning: 'Help or encourage someone to do wrong.' };

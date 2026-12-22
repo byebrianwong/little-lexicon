@@ -219,6 +219,11 @@ export function checkContent(entry: WorksheetEntry, env: CheckEnv): string[] {
     if (texts.has(textKey(ex.text))) p.push(`${where} is repeated`);
     texts.add(textKey(ex.text));
   }
+  // The missing-word game with options only uses sentences whose blank is the
+  // headword itself, so a word with only inflected examples never shows there.
+  if (!entry.examples.some((ex) => key(ex.cloze) === key(word))) {
+    p.push(`no example uses the plain form "${word}", so the missing-word game cannot show the word`);
+  }
 
   // Wrong answers: real meanings of real look-alike words, same part of speech.
   if (entry.wrongAnswers.length < 4 || entry.wrongAnswers.length > 6) p.push('need 4 to 6 wrong answers');

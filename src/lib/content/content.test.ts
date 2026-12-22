@@ -108,12 +108,12 @@ describe('the committed words file', () => {
     }
   });
 
-  it('lets nearly every word be asked as a sentence with a choice of words', () => {
-    // A word qualifies when one of its sentences blanks the headword itself.
-    // The rest (only "belied", "gleaned" and the like) get the other modes.
+  it('lets every word be asked as a sentence with a choice of words', () => {
+    // A word qualifies when one of its sentences blanks the headword itself, so
+    // a word whose sentences only say "belied" or "gleaned" would be listed.
     const pool = buildOptionPool([], words);
-    const askable = words.filter((w) => capsForWord(w, pool).hasClozeChoice).length;
-    expect(askable / words.length).toBeGreaterThanOrEqual(0.9);
+    const missing = words.filter((w) => !capsForWord(w, pool).hasClozeChoice).map((w) => w.headword);
+    expect(missing).toEqual([]);
   });
 
   it('only has relation types the games know', () => {

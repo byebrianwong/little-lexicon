@@ -654,15 +654,23 @@ before handing a worksheet over.
   word" game only uses sentences whose blank is the headword itself
   (`clozeChoiceExamples` in `src/features/games/optionPool.ts`). On
   2026-12-22 curtail, desecrate and embolden had only inflected examples
-  ("curtailed", "desecrating"), so that game could never show them. Give
-  every word at least one example with the exact headword. `check` does not
-  test this.
+  ("curtailed", "desecrating"), so that game could never show them. 35 other
+  words had the same gap, and each got one more example the same day. `check`
+  now rejects a word without one, and an app test lists any that ship.
 - **Two new words that fit each other's blanks.** That game also takes its
   wrong options from the other taught words. In one batch, sully fit
   desecrate's temple example, and perpetuate and entrench fit each other's.
   The game leaves out a word that shares a synonym or antonym with the
   answer, so give such a pair one true shared word (sully and desecrate both
   list defile; perpetuate and entrench both list uproot).
+- **A blank that another taught word fits.** The same game can offer any of the
+  taught words of that part of speech. Of 35 examples written for it on
+  2026-12-22, 7 failed because another word fit: quell for alleviate, eviscerate
+  for lambaste and debase, dissemble for connive, beguile for regale, sully for
+  roil, and accrue and wrest for glean. Read each new sentence against the whole
+  list, and count every sense of the other word, including ones the app does
+  not teach (critics eviscerate a film). A detail that only the answer explains
+  fixes most of them.
 - **An option that retells a dictionary's example.** gaffe's guffaw option,
   "A laugh so loud that people three tables away look up", matched no
   definition but retold a WordUp example sentence. Run
@@ -832,7 +840,8 @@ time.
 - Use the word correctly for its part of speech. `cloze` must be the word
   exactly as written in that sentence ("abated", not "abate").
 - At least one example uses the word in its plain form, exactly as the
-  headword is written. The missing-word game with options needs one.
+  headword is written. The missing-word game with options needs one. The
+  checks enforce this.
 - WordNet's examples are often fragments ("Trenchant criticism"). Rewrite them
   as sentences or drop them.
 - Good: "Once the storm abated, the ferries started running again."

@@ -49,3 +49,30 @@ test('setOtherSenses keeps unchanged senses, drops the rest with their rows, and
   assert.deepEqual(rows.example_sentences.map((e) => e.text), ['Kept example.']);
   assert.deepEqual(rows.distractors, []);
 });
+
+test('replaceExamples keeps the ids of unchanged sentences while the order allows', async () => {
+  const file = recordWithSenses();
+  const store = new JsonFileStore(file, tmpdir(), false, new Logger(false));
+  await store.init();
+  const row = (text: string) => ({
+    sense_id: 10, text, audio_url: null, cloze_target: null, source: 'claude' as const, is_generated: true,
+  });
+  const ids = async () =>
+    (await store.listExamplesForSense(10)).sort((a, b) => a.id - b.id).map((e) => [e.id, e.text]);
+
+  await store.replaceExamples(10, [row('One.'), row('Two.'), row('Three.')]);
+  const first = await ids();
+  assert.deepEqual(first.map(([, text]) => text), ['One.', 'Two.', 'Three.']);
+  const [one, two, three] = first.map(([id]) => id as number) as [number, number, number];
+
+  // One sentence out, a new one at the end: the others keep their ids.
+  await store.replaceExamples(10, [row('One.'), row('Three.'), row('Four.')]);
+  assert.deepEqual(await ids(), [[one, 'One.'], [three, 'Three.'], [three + 1, 'Four.']]);
+
+  // A new first sentence: the rest need new ids to stay behind it.
+  await store.replaceExamples(10, [row('Zero.'), row('One.'), row('Three.')]);
+  const last = await ids();
+  assert.deepEqual(last.map(([, text]) => text), ['Zero.', 'One.', 'Three.']);
+  assert.ok(last.every(([id]) => (id as number) > three + 1));
+  assert.equal(new Set([one, two, three, ...last.map(([id]) => id)]).size, 6);
+});

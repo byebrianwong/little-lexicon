@@ -2222,8 +2222,9 @@ in wrong answers. Curation will catch it word by word.
   follow-ups (wrong and missing other senses on 11 words) are fixed. The
   re-review of older words finished on 2026-12-22 (batch 5 of 5): every word
   has now been compared with WordUp's and Dictionary.com's text. Every word has
-  a plain definition, 3 or more examples, 4 or more wrong answers with
-  look-alikes, a hook and a pronunciation. anachronism, euphemism,
+  a plain definition, 3 or more examples (at least one with the plain form of
+  the word), 4 or more wrong answers with look-alikes, a hook and a
+  pronunciation. anachronism, euphemism,
   idolatry and misanthrope have no synonyms on purpose (none fit without giving the word
   away), so they skip the synonym game.
 - Next passes are optional polish. Reviewers' 4s often carry a note on the
@@ -3021,7 +3022,7 @@ in wrong answers. Curation will catch it word by word.
     vacillate, vindicate, discomfit, lambaste, plaudit, connive, denizen,
     lampoon, regale, renege, roil, ruminate, subsume, careen, debase, entreat,
     eviscerate, foist, glean, impel, proffer, tantalize, expropriate,
-    sequester, galvanize, ostracize). Each needs one new example.
+    sequester, galvanize, ostracize). Fixed the same day; see the next entry.
   - The words stage moved 47 existing words one tier. 23 of the 50 new words
     are in tier 1, because they are more common than most of the list.
   - Main review: 21 of 50 failed the first round, 6 the second and none the
@@ -3060,6 +3061,33 @@ in wrong answers. Curation will catch it word by word.
     for someone ("vote by proxy"). Also, fiduciary has the `technical` label on
     its first sense, and the four new legal words (affidavit, lien, indict,
     indemnify) have none.
+- 2026-12-22: gave 35 words an example with the plain form of the word (the
+  list is in the entry above), so the "Pick the missing word" game can now show
+  all 722 words. 34 words got one more example. inundate already had 5, so its
+  new one replaced the sentence about new managers and paperwork. All 35 fixed,
+  0 flagged.
+  - A second reviewer scored every sentence. 12 of 35 failed the first round:
+    alleviate, connive, construe, debase, foist, galvanize, glean, lambaste,
+    plaudit, regale, roil and tantalize. In 7 of them another taught word fit
+    the blank. The rest retold a WordUp example, repeated the scene of an older
+    example or showed the wrong side of the meaning. 7 more had passed but were
+    rewritten to be clearer. debase and deride failed the second round and
+    passed the third.
+  - Only the examples changed. The writer's scores for the other fields are
+    carried over from each word's last review, and the notes say so. The second
+    reviewers scored all 7 criteria again and found no error in the older
+    fields.
+  - `check` now rejects a word with no plain-form example. The app test that
+    asked for 90% of words to work in that game now asks for all of them.
+  - `replaceExamples` in `pipeline/src/lib/store.ts` now keeps the id of a
+    sentence that did not change. Before, any edit to a word's examples gave
+    every sentence a new id, so clips with unchanged text were recorded again.
+  - Audio: 35 new clips, 0.9 MB. Speech recognition (faster-whisper) heard the
+    right sentence in all 35. It misheard three rare headwords (discomfit,
+    plaudit, roil), whose pronunciation is set by the word's IPA like in their
+    older clips. Nobody has listened to the clips.
+  - 71 other words have exactly one plain-form example. On the visit where the
+    app shows that sentence, the game has to use the same one.
 
 ## The placement test no longer finishes during render
 
