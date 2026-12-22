@@ -1090,6 +1090,12 @@
               "text": "New ramps alleviated some of the trouble wheelchair users had getting around the old campus.",
               "audioUrl": "audio/sentences/5409.mp3?v=edfbbcbf766c",
               "clozeTarget": "alleviated"
+            },
+            {
+              "exampleId": 20332,
+              "text": "A food bank can alleviate the strain of a lost job for a few weeks, but it cannot replace a paycheck.",
+              "audioUrl": "audio/sentences/20332.mp3?v=84e9a7677c95",
+              "clozeTarget": "alleviate"
             }
           ],
           "distractors": [
@@ -1214,6 +1220,12 @@
               "text": "Gold miners once amalgamated gold dust with mercury, then heated the mix to drive the mercury off and leave pure metal.",
               "audioUrl": "audio/sentences/5413.mp3?v=7ebf88b17ff9",
               "clozeTarget": "amalgamated"
+            },
+            {
+              "exampleId": 20333,
+              "text": "When the two choirs amalgamate next year, the new group will need a stage big enough for sixty singers.",
+              "audioUrl": "audio/sentences/20333.mp3?v=7d27bceac35b",
+              "clozeTarget": "amalgamate"
             }
           ],
           "distractors": [
@@ -3461,6 +3473,12 @@
               "text": "The calm surface of the river belies the strong currents that run underneath.",
               "audioUrl": "audio/sentences/2874.mp3?v=5ea8886115ae",
               "clozeTarget": "belies"
+            },
+            {
+              "exampleId": 20334,
+              "text": "The sea otter's round face and playful habits belie its skill as a predator; its jaws can crush a crab's shell.",
+              "audioUrl": "audio/sentences/20334.mp3?v=2dba4b4ee357",
+              "clozeTarget": "belie"
             }
           ],
           "distractors": [
@@ -6115,6 +6133,12 @@
               "text": "She condoned her husband's occasional affairs, pretending not to notice them for the children's sake.",
               "audioUrl": "audio/sentences/5196.mp3?v=bdbe49c71965",
               "clozeTarget": "condoned"
+            },
+            {
+              "exampleId": 20335,
+              "text": "I understand why you were angry, but I can't condone throwing a chair at your brother.",
+              "audioUrl": "audio/sentences/20335.mp3?v=e63071667ed8",
+              "clozeTarget": "condone"
             }
           ],
           "distractors": [
@@ -8124,6 +8148,12 @@
               "text": "He derided his sister's poetry at dinner, reading her lines aloud in a silly voice while the others laughed.",
               "audioUrl": "audio/sentences/5208.mp3?v=1cbbc826f3d2",
               "clozeTarget": "derided"
+            },
+            {
+              "exampleId": 20336,
+              "text": "Strangers online deride her slow, careful dancing, leaving laughing faces and cruel jokes under every video.",
+              "audioUrl": "audio/sentences/20336.mp3?v=5cd297e69746",
+              "clozeTarget": "deride"
             }
           ],
           "distractors": [
@@ -18127,12 +18157,6 @@
               "clozeTarget": "inundated"
             },
             {
-              "exampleId": 5533,
-              "text": "New managers are often inundated with paperwork in their first weeks, leaving little time to meet the team.",
-              "audioUrl": "audio/sentences/5533.mp3?v=05f08308fc7f",
-              "clozeTarget": "inundated"
-            },
-            {
               "exampleId": 5534,
               "text": "During tax season, accountants are inundated with so many last-minute clients that they barely sleep.",
               "audioUrl": "audio/sentences/5534.mp3?v=fcdbc9a28532",
@@ -18143,6 +18167,12 @@
               "text": "After the newspaper ran its story, the shelter was inundated with donated coats and had to rent a storage unit.",
               "audioUrl": "audio/sentences/5535.mp3?v=e6fcf4962ba7",
               "clozeTarget": "inundated"
+            },
+            {
+              "exampleId": 20337,
+              "text": "Every December, children inundate the town's tiny post office with so many letters to Santa that the clerk hires two helpers.",
+              "audioUrl": "audio/sentences/20337.mp3?v=5d7f27497475",
+              "clozeTarget": "inundate"
             }
           ],
           "distractors": [
@@ -30429,6 +30459,12 @@
               "text": "Their grandfather squandered his pension on mail-order cures that did nothing for his knees.",
               "audioUrl": "audio/sentences/5998.mp3?v=d2cd7af9f0a1",
               "clozeTarget": "squandered"
+            },
+            {
+              "exampleId": 20338,
+              "text": "Don't squander the phone's last bit of battery on games; we still need it for the map.",
+              "audioUrl": "audio/sentences/20338.mp3?v=c07f9baf954c",
+              "clozeTarget": "squander"
             }
           ],
           "distractors": [
@@ -33536,6 +33572,12 @@
               "text": "The referee vacillated, first signaling a goal, then waving it off, then signaling it again, until both benches were shouting.",
               "audioUrl": "audio/sentences/5834.mp3?v=94ca284ad84a",
               "clozeTarget": "vacillated"
+            },
+            {
+              "exampleId": 20339,
+              "text": "Alone at night, he would vacillate between the two job offers, sure of one at midnight and the other by dawn.",
+              "audioUrl": "audio/sentences/20339.mp3?v=c6c9ac4b478a",
+              "clozeTarget": "vacillate"
             }
           ],
           "distractors": [
@@ -34371,6 +34413,12 @@
               "text": "Mocked for carrying an umbrella on a cloudless morning, Raj felt vindicated when the afternoon storm soaked everyone else.",
               "audioUrl": "audio/sentences/5862.mp3?v=27e7a0b320f1",
               "clozeTarget": "vindicated"
+            },
+            {
+              "exampleId": 20340,
+              "text": "The bridge they called unsafe is still standing after a hundred years of storms, which should vindicate its engineer.",
+              "audioUrl": "audio/sentences/20340.mp3?v=2a5eeccc14a0",
+              "clozeTarget": "vindicate"
             }
           ],
           "distractors": [
@@ -39560,6 +39608,12 @@
               "text": "Nothing discomfits a proud host like a guest who quietly salts every dish before tasting it.",
               "audioUrl": "audio/sentences/6198.mp3?v=0b3724e7e36f",
               "clozeTarget": "discomfits"
+            },
+            {
+              "exampleId": 20341,
+              "text": "The toddler's loud question about his wig was enough to discomfit the judge, who blushed and lost his place.",
+              "audioUrl": "audio/sentences/20341.mp3?v=1ed26a82aaac",
+              "clozeTarget": "discomfit"
             }
           ],
           "distractors": [
@@ -43338,6 +43392,12 @@
               "text": "The editor lambasted my first draft in red ink, crossing out whole pages and writing 'lazy' in the margins.",
               "audioUrl": "audio/sentences/6486.mp3?v=6fe3daa2ac07",
               "clozeTarget": "lambasted"
+            },
+            {
+              "exampleId": 20342,
+              "text": "The whole street heard him lambaste the delivery driver for ten minutes over one dented box.",
+              "audioUrl": "audio/sentences/20342.mp3?v=c17369c64ed9",
+              "clozeTarget": "lambaste"
             }
           ],
           "distractors": [
@@ -45330,6 +45390,12 @@
               "text": "The town's recycling scheme has drawn plaudits from environmental groups as far away as Japan.",
               "audioUrl": "audio/sentences/6430.mp3?v=b77d234a4f1c",
               "clozeTarget": "plaudits"
+            },
+            {
+              "exampleId": 20343,
+              "text": "The loudest plaudit of the night went to the school janitor, who had fixed the stage lights with a minute to spare.",
+              "audioUrl": "audio/sentences/20343.mp3?v=9520588f0fd6",
+              "clozeTarget": "plaudit"
             }
           ],
           "distractors": [
@@ -49146,6 +49212,12 @@
               "text": "Several players connived with gamblers to lose matches on purpose.",
               "audioUrl": "audio/sentences/6651.mp3?v=9a6b6a420abf",
               "clozeTarget": "connived"
+            },
+            {
+              "exampleId": 20344,
+              "text": "In the play's first act, the butler and the cook connive in whispers to steal a necklace and blame the gardener.",
+              "audioUrl": "audio/sentences/20344.mp3?v=6792ca367aa3",
+              "clozeTarget": "connive"
             }
           ],
           "distractors": [
@@ -50043,6 +50115,12 @@
               "text": "Pigeons, rats and raccoons are the hardiest denizens of the city's back alleys.",
               "audioUrl": "audio/sentences/20267.mp3?v=bf04c309fd9d",
               "clozeTarget": "denizens"
+            },
+            {
+              "exampleId": 20345,
+              "text": "One old heron is a year-round denizen of this marsh, even in the weeks when ice creeps in from the edges.",
+              "audioUrl": "audio/sentences/20345.mp3?v=a9b82c02d444",
+              "clozeTarget": "denizen"
             }
           ],
           "distractors": [
@@ -52806,6 +52884,12 @@
               "text": "At his farewell party, coworkers gleefully lampooned the boss's love of meetings by staging a meeting about when to cut the cake.",
               "audioUrl": "audio/sentences/20315.mp3?v=5494cd072a41",
               "clozeTarget": "lampooned"
+            },
+            {
+              "exampleId": 20346,
+              "text": "Sketch shows love to lampoon the company's smart gadgets; one skit had a man beg his toaster for its password.",
+              "audioUrl": "audio/sentences/20346.mp3?v=01809ecb806a",
+              "clozeTarget": "lampoon"
             }
           ],
           "distractors": [
@@ -54686,6 +54770,12 @@
               "text": "She regaled her coworkers with tales of lost luggage and missed trains, and the whole office was laughing.",
               "audioUrl": "audio/sentences/4475.mp3?v=31cd42e31ca5",
               "clozeTarget": "regaled"
+            },
+            {
+              "exampleId": 20347,
+              "text": "Once the match was won, the fans began to regale the whole train with rude songs and worse jokes, and even the conductor joined in.",
+              "audioUrl": "audio/sentences/20347.mp3?v=35e26184c8c3",
+              "clozeTarget": "regale"
             }
           ],
           "distractors": [
@@ -54903,6 +54993,12 @@
               "text": "When the factory reneged on the raise it had promised in writing, the night shift walked out.",
               "audioUrl": "audio/sentences/20133.mp3?v=464b39af0bf2",
               "clozeTarget": "reneged"
+            },
+            {
+              "exampleId": 20348,
+              "text": "You can't renege on a bet just because your horse came in last.",
+              "audioUrl": "audio/sentences/20348.mp3?v=938eac3cac37",
+              "clozeTarget": "renege"
             }
           ],
           "distractors": [
@@ -55320,6 +55416,12 @@
               "text": "Below the dam, brown water roiled and foamed after three days of rain.",
               "audioUrl": "audio/sentences/20146.mp3?v=fa0f5f17aff8",
               "clozeTarget": "roiled"
+            },
+            {
+              "exampleId": 20349,
+              "text": "A feud over one parking space can roil an apartment building for months, with doors slamming, lawyers calling and tenants moving out.",
+              "audioUrl": "audio/sentences/20349.mp3?v=b92a1cd1227d",
+              "clozeTarget": "roil"
             }
           ],
           "distractors": [
@@ -55434,6 +55536,12 @@
               "text": "Philosophers have ruminated for centuries on what makes a life well lived.",
               "audioUrl": "audio/sentences/20149.mp3?v=60b9fe009e6a",
               "clozeTarget": "ruminated"
+            },
+            {
+              "exampleId": 20350,
+              "text": "If you ruminate on one bad grade all weekend, replaying every wrong answer in your head, you won't enjoy a minute of it.",
+              "audioUrl": "audio/sentences/20350.mp3?v=07a36dae578d",
+              "clozeTarget": "ruminate"
             }
           ],
           "distractors": [
@@ -55662,6 +55770,12 @@
               "text": "Critics worry that local dialects will be subsumed under one national standard.",
               "audioUrl": "audio/sentences/20155.mp3?v=cb96b9266bbc",
               "clozeTarget": "subsumed"
+            },
+            {
+              "exampleId": 20351,
+              "text": "The heading \"Household costs\" is broad enough to subsume rent, repairs and even the cat's food.",
+              "audioUrl": "audio/sentences/20351.mp3?v=0e2ff8af6bf5",
+              "clozeTarget": "subsume"
             }
           ],
           "distractors": [
@@ -58196,6 +58310,12 @@
               "text": "Kids on sleds careened past us, shrieking, as they bounced over the bumps.",
               "audioUrl": "audio/sentences/5128.mp3?v=368aec7bb4f0",
               "clozeTarget": "careened"
+            },
+            {
+              "exampleId": 20352,
+              "text": "On race day, homemade soapbox cars careen down Mill Street, losing wheels and scattering hay bales as they go.",
+              "audioUrl": "audio/sentences/20352.mp3?v=1148ee12149f",
+              "clozeTarget": "careen"
             }
           ],
           "distractors": [
@@ -58900,6 +59020,12 @@
               "text": "The once-proud brand was debased by a flood of flimsy products stamped with its logo.",
               "audioUrl": "audio/sentences/5081.mp3?v=2a0ff0470d37",
               "clozeTarget": "debased"
+            },
+            {
+              "exampleId": 20353,
+              "text": "Rushing out a chair an hour would debase the quality of the work, so the carpenter turned down the big order.",
+              "audioUrl": "audio/sentences/20353.mp3?v=690358f124b3",
+              "clozeTarget": "debase"
             }
           ],
           "distractors": [
@@ -59661,6 +59787,12 @@
               "text": "He wrote to his estranged brother, entreating him to come home before their father died.",
               "audioUrl": "audio/sentences/4969.mp3?v=823fc0f25c63",
               "clozeTarget": "entreating"
+            },
+            {
+              "exampleId": 20354,
+              "text": "In tears at the dock, mothers entreat each returning sailor for news of the missing boat.",
+              "audioUrl": "audio/sentences/20354.mp3?v=c3fe0d241235",
+              "clozeTarget": "entreat"
             }
           ],
           "distractors": [
@@ -59911,6 +60043,12 @@
               "text": "The ruling eviscerated the old treaty, keeping its name but removing every clause that mattered.",
               "audioUrl": "audio/sentences/4977.mp3?v=580e1c83b21d",
               "clozeTarget": "eviscerated"
+            },
+            {
+              "exampleId": 20355,
+              "text": "Selling the five best players would eviscerate the team, leaving a roster of rookies and substitutes.",
+              "audioUrl": "audio/sentences/20355.mp3?v=bd44c21fa6db",
+              "clozeTarget": "eviscerate"
             }
           ],
           "distractors": [
@@ -60566,6 +60704,12 @@
               "text": "The studio foisted a happy ending on the director, who had shot a much darker one.",
               "audioUrl": "audio/sentences/5001.mp3?v=9e92be149162",
               "clozeTarget": "foisted"
+            },
+            {
+              "exampleId": 20356,
+              "text": "Lock your car in August, the old joke goes, or a gardener with too much zucchini will foist a bagful on you.",
+              "audioUrl": "audio/sentences/20356.mp3?v=c333dda40500",
+              "clozeTarget": "foist"
             }
           ],
           "distractors": [
@@ -61163,6 +61307,12 @@
               "text": "Reading the fine print, I gleaned that the free trial would renew at full price after a week.",
               "audioUrl": "audio/sentences/5021.mp3?v=f14afa5b9d44",
               "clozeTarget": "gleaned"
+            },
+            {
+              "exampleId": 20357,
+              "text": "From a stack of old magazines, he was able to glean a dozen camping tips, one here and two there.",
+              "audioUrl": "audio/sentences/20357.mp3?v=dbbcf9e143eb",
+              "clozeTarget": "glean"
             }
           ],
           "distractors": [
@@ -61398,6 +61548,12 @@
               "text": "A stubborn streak impelled her to finish the marathon on a sprained ankle.",
               "audioUrl": "audio/sentences/5025.mp3?v=2f693dfbcfd0",
               "clozeTarget": "impelled"
+            },
+            {
+              "exampleId": 20358,
+              "text": "Guilt may impel the thief to return the money, even though nobody suspects him.",
+              "audioUrl": "audio/sentences/20358.mp3?v=fdb81a17fd39",
+              "clozeTarget": "impel"
             }
           ],
           "distractors": [
@@ -64920,6 +65076,12 @@
               "text": "When her rival finally proffered an apology, she accepted it with a stiff nod.",
               "audioUrl": "audio/sentences/4745.mp3?v=1b2543e0b844",
               "clozeTarget": "proffered"
+            },
+            {
+              "exampleId": 20359,
+              "text": "At a first meeting in Tokyo, people proffer their business cards with both hands and a slight bow.",
+              "audioUrl": "audio/sentences/20359.mp3?v=ee0a58a3eb8b",
+              "clozeTarget": "proffer"
             }
           ],
           "distractors": [
@@ -67006,6 +67168,12 @@
               "text": "The one surviving page of the lost manuscript has tantalized scholars for a century, since the rest has never been found.",
               "audioUrl": "audio/sentences/5069.mp3?v=9d0660c528b6",
               "clozeTarget": "tantalized"
+            },
+            {
+              "exampleId": 20360,
+              "text": "Weeks before Christmas, the wrapped boxes in the closet tantalize my brother, who may look but not touch.",
+              "audioUrl": "audio/sentences/20360.mp3?v=82d66618d2a3",
+              "clozeTarget": "tantalize"
             }
           ],
           "distractors": [
@@ -69229,6 +69397,12 @@
               "text": "During the French Revolution, the state expropriated the Church's vast lands and sold them off to pay down the national debt.",
               "audioUrl": "audio/sentences/6587.mp3?v=7650bdc1ca6f",
               "clozeTarget": "expropriated"
+            },
+            {
+              "exampleId": 20361,
+              "text": "Under the country's constitution, the government may not expropriate a farm without paying its owner a fair price.",
+              "audioUrl": "audio/sentences/20361.mp3?v=496d5d3834eb",
+              "clozeTarget": "expropriate"
             }
           ],
           "distractors": [
@@ -70588,6 +70762,12 @@
               "text": "Because the trial led the evening news, the judge sequestered the jurors and had their phones collected each night.",
               "audioUrl": "audio/sentences/6547.mp3?v=3a0b26c1d83b",
               "clozeTarget": "sequestered"
+            },
+            {
+              "exampleId": 20362,
+              "text": "To choose a new pope, the cardinals sequester themselves inside the Vatican, with no phones or news, until two-thirds of them agree.",
+              "audioUrl": "audio/sentences/20362.mp3?v=6c773bf202fe",
+              "clozeTarget": "sequester"
             }
           ],
           "distractors": [
@@ -73953,6 +74133,12 @@
               "text": "Sputnik's launch in 1957 galvanized the United States, which soon poured money into science education and space research.",
               "audioUrl": "audio/sentences/6749.mp3?v=5d13dc3b1a62",
               "clozeTarget": "galvanized"
+            },
+            {
+              "exampleId": 20363,
+              "text": "The first warm Saturday of spring seems to galvanize the whole street, and everyone is suddenly washing windows, digging gardens and fixing bikes.",
+              "audioUrl": "audio/sentences/20363.mp3?v=907d10533b05",
+              "clozeTarget": "galvanize"
             }
           ],
           "distractors": [
@@ -75259,6 +75445,12 @@
               "text": "The sect ostracizes members who marry outsiders, and even their parents stop writing to them.",
               "audioUrl": "audio/sentences/6793.mp3?v=d80032868cc5",
               "clozeTarget": "ostracizes"
+            },
+            {
+              "exampleId": 20364,
+              "text": "In that tiny fishing village, people would ostracize a thief for years, refusing to greet him or sail with him.",
+              "audioUrl": "audio/sentences/20364.mp3?v=c559e50868d5",
+              "clozeTarget": "ostracize"
             }
           ],
           "distractors": [
@@ -80156,6 +80348,12 @@
               "text": "She kept alluding to a big announcement, but nobody could get her to say what it was.",
               "audioUrl": "audio/sentences/10106.mp3?v=7c679bfbb80c",
               "clozeTarget": "alluding"
+            },
+            {
+              "exampleId": 20365,
+              "text": "Please don't allude to the surprise party, even as a joke; she'll guess at once.",
+              "audioUrl": "audio/sentences/20365.mp3?v=8907d302e530",
+              "clozeTarget": "allude"
             }
           ],
           "distractors": [
@@ -81524,6 +81722,12 @@
               "text": "He left the party early because of a headache, but his hosts construed it as boredom.",
               "audioUrl": "audio/sentences/10154.mp3?v=2ca9467ee93c",
               "clozeTarget": "construed"
+            },
+            {
+              "exampleId": 20366,
+              "text": "Visitors naturally construe a nod as \"yes,\" but in Bulgaria it has long meant \"no.\"",
+              "audioUrl": "audio/sentences/20366.mp3?v=510669033d62",
+              "clozeTarget": "construe"
             }
           ],
           "distractors": [

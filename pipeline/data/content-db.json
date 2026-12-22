@@ -2,16 +2,16 @@
   "meta": {
     "note": "Pipeline record for Little Lexicon content. Word ids are permanent: saved progress refers to them. Edit content here, then run `npx tsx src/run.ts --only=export`.",
     "createdAt": "2026-09-27T21:49:57.900Z",
-    "updatedAt": "2026-12-22T16:15:20.079Z"
+    "updatedAt": "2026-12-22T21:30:23.973Z"
   },
   "counters": {
     "words": 789,
     "senses": 20013,
-    "example_sentences": 20331,
+    "example_sentences": 20366,
     "word_relations": 20022,
     "distractors": 20336,
     "mnemonics": 20011,
-    "reviews": 20088
+    "reviews": 20123
   },
   "words": [
     {
@@ -24654,40 +24654,49 @@
       "is_generated": true
     },
     {
-      "id": 2871,
       "sense_id": 60,
       "text": "Her cheerful smile belied the deep anxiety she felt about the exam results.",
       "cloze_target": "belied",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 2871
     },
     {
-      "id": 2872,
       "sense_id": 60,
       "text": "The shabby exterior of the restaurant belies the elegant dining room inside.",
       "cloze_target": "belies",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 2872
     },
     {
-      "id": 2873,
       "sense_id": 60,
       "text": "His soft, gentle voice belied a fierce determination at the negotiating table.",
       "cloze_target": "belied",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 2873
     },
     {
-      "id": 2874,
       "sense_id": 60,
       "text": "The calm surface of the river belies the strong currents that run underneath.",
       "cloze_target": "belies",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 2874
+    },
+    {
+      "sense_id": 60,
+      "text": "The sea otter's round face and playful habits belie its skill as a predator; its jaws can crush a crab's shell.",
+      "cloze_target": "belie",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20334
     },
     {
       "id": 2887,
@@ -26535,31 +26544,40 @@
       "is_generated": true
     },
     {
-      "id": 4473,
       "sense_id": 953,
       "text": "Over dessert, Uncle Ray regaled the table with fishing stories until everyone was wiping away tears of laughter.",
       "cloze_target": "regaled",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4473
     },
     {
-      "id": 4474,
       "sense_id": 953,
       "text": "The tour guide regaled us with juicy gossip about the palace's former owners, and the group begged for more.",
       "cloze_target": "regaled",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4474
     },
     {
-      "id": 4475,
       "sense_id": 953,
       "text": "She regaled her coworkers with tales of lost luggage and missed trains, and the whole office was laughing.",
       "cloze_target": "regaled",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4475
+    },
+    {
+      "sense_id": 953,
+      "text": "Once the match was won, the fans began to regale the whole train with rude songs and worse jokes, and even the conductor joined in.",
+      "cloze_target": "regale",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20347
     },
     {
       "id": 4516,
@@ -26706,40 +26724,49 @@
       "is_generated": true
     },
     {
-      "id": 4742,
       "sense_id": 1137,
       "text": "He stood and proffered his hand, but she walked past without shaking it.",
       "cloze_target": "proffered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4742
     },
     {
-      "id": 4743,
       "sense_id": 1137,
       "text": "The waiter proffered a tray of champagne glasses to each guest who came through the door.",
       "cloze_target": "proffered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4743
     },
     {
-      "id": 4744,
       "sense_id": 1137,
       "text": "Several experts proffered explanations for the crash, though none could be proven.",
       "cloze_target": "proffered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4744
     },
     {
-      "id": 4745,
       "sense_id": 1137,
       "text": "When her rival finally proffered an apology, she accepted it with a stiff nod.",
       "cloze_target": "proffered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4745
+    },
+    {
+      "sense_id": 1137,
+      "text": "At a first meeting in Tokyo, people proffer their business cards with both hands and a slight bow.",
+      "cloze_target": "proffer",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20359
     },
     {
       "id": 4746,
@@ -28686,40 +28713,49 @@
       "is_generated": true
     },
     {
-      "id": 4966,
       "sense_id": 1067,
       "text": "The prisoner's mother entreated the governor to spare her son's life.",
       "cloze_target": "entreated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4966
     },
     {
-      "id": 4967,
       "sense_id": 1067,
       "text": "\"Please stay a little longer,\" she entreated, standing in front of the door.",
       "cloze_target": "entreated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4967
     },
     {
-      "id": 4968,
       "sense_id": 1067,
       "text": "Villagers entreated the soldiers to leave them their last sacks of grain for the winter.",
       "cloze_target": "entreated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4968
     },
     {
-      "id": 4969,
       "sense_id": 1067,
       "text": "He wrote to his estranged brother, entreating him to come home before their father died.",
       "cloze_target": "entreating",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4969
+    },
+    {
+      "sense_id": 1067,
+      "text": "In tears at the dock, mothers entreat each returning sailor for news of the missing boat.",
+      "cloze_target": "entreat",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20354
     },
     {
       "id": 4970,
@@ -28758,40 +28794,49 @@
       "is_generated": true
     },
     {
-      "id": 4974,
       "sense_id": 1071,
       "text": "Last-minute amendments eviscerated the privacy bill, leaving a law that protected almost nothing.",
       "cloze_target": "eviscerated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4974
     },
     {
-      "id": 4975,
       "sense_id": 1071,
       "text": "Years of budget cuts have eviscerated the city's library system, which now opens only two days a week.",
       "cloze_target": "eviscerated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4975
     },
     {
-      "id": 4976,
       "sense_id": 1071,
       "text": "Critics said the editors had eviscerated the novel by cutting the very chapters that gave it meaning.",
       "cloze_target": "eviscerated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4976
     },
     {
-      "id": 4977,
       "sense_id": 1071,
       "text": "The ruling eviscerated the old treaty, keeping its name but removing every clause that mattered.",
       "cloze_target": "eviscerated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4977
+    },
+    {
+      "sense_id": 1071,
+      "text": "Selling the five best players would eviscerate the team, leaving a roster of rookies and substitutes.",
+      "cloze_target": "eviscerate",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20355
     },
     {
       "id": 4978,
@@ -28974,40 +29019,49 @@
       "is_generated": true
     },
     {
-      "id": 4998,
       "sense_id": 1080,
       "text": "Every year the club foisted the job of scrubbing the team bus on whoever had skipped the vote.",
       "cloze_target": "foisted",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4998
     },
     {
-      "id": 4999,
       "sense_id": 1080,
       "text": "The software update foisted a new layout on millions of users who had liked the old one just fine.",
       "cloze_target": "foisted",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 4999
     },
     {
-      "id": 5000,
       "sense_id": 1080,
       "text": "Voters resented having a candidate foisted on them by party leaders in a back room.",
       "cloze_target": "foisted",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5000
     },
     {
-      "id": 5001,
       "sense_id": 1080,
       "text": "The studio foisted a happy ending on the director, who had shot a much darker one.",
       "cloze_target": "foisted",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5001
+    },
+    {
+      "sense_id": 1080,
+      "text": "Lock your car in August, the old joke goes, or a gardener with too much zucchini will foist a bagful on you.",
+      "cloze_target": "foist",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20356
     },
     {
       "id": 5002,
@@ -29154,76 +29208,94 @@
       "is_generated": true
     },
     {
-      "id": 5018,
       "sense_id": 1088,
       "text": "From a few stray remarks at lunch, she gleaned that the company was about to be sold.",
       "cloze_target": "gleaned",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5018
     },
     {
-      "id": 5019,
       "sense_id": 1088,
       "text": "Historians have gleaned much of what we know about the village from old tax records and letters.",
       "cloze_target": "gleaned",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5019
     },
     {
-      "id": 5020,
       "sense_id": 1088,
       "text": "The detective gleaned a name from the torn receipt in the victim's coat pocket.",
       "cloze_target": "gleaned",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5020
     },
     {
-      "id": 5021,
       "sense_id": 1088,
       "text": "Reading the fine print, I gleaned that the free trial would renew at full price after a week.",
       "cloze_target": "gleaned",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5021
     },
     {
-      "id": 5022,
+      "sense_id": 1088,
+      "text": "From a stack of old magazines, he was able to glean a dozen camping tips, one here and two there.",
+      "cloze_target": "glean",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20357
+    },
+    {
       "sense_id": 1092,
       "text": "Grief impelled the widow to plant a garden in every empty lot on her street.",
       "cloze_target": "impelled",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5022
     },
     {
-      "id": 5023,
       "sense_id": 1092,
       "text": "The fear of being left behind impels many investors to buy at exactly the wrong moment.",
       "cloze_target": "impels",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5023
     },
     {
-      "id": 5024,
       "sense_id": 1092,
       "text": "Something about the stranger's frightened face impelled the bus driver to stop and open the doors again.",
       "cloze_target": "impelled",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5024
     },
     {
-      "id": 5025,
       "sense_id": 1092,
       "text": "A stubborn streak impelled her to finish the marathon on a sprained ankle.",
       "cloze_target": "impelled",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5025
+    },
+    {
+      "sense_id": 1092,
+      "text": "Guilt may impel the thief to return the money, even though nobody suspects him.",
+      "cloze_target": "impel",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20358
     },
     {
       "id": 5026,
@@ -29586,40 +29658,49 @@
       "is_generated": true
     },
     {
-      "id": 5066,
       "sense_id": 1165,
       "text": "The hungry dog sat beside the table, tantalized by a steak it was not allowed to touch.",
       "cloze_target": "tantalized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5066
     },
     {
-      "id": 5067,
       "sense_id": 1165,
       "text": "For years the old treasure map tantalized explorers, who could never find the island it showed.",
       "cloze_target": "tantalized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5067
     },
     {
-      "id": 5068,
       "sense_id": 1165,
       "text": "Glimpses of the sea between the buildings tantalized us all afternoon, but we never found a path down to the beach.",
       "cloze_target": "tantalized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5068
     },
     {
-      "id": 5069,
       "sense_id": 1165,
       "text": "The one surviving page of the lost manuscript has tantalized scholars for a century, since the rest has never been found.",
       "cloze_target": "tantalized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5069
+    },
+    {
+      "sense_id": 1165,
+      "text": "Weeks before Christmas, the wrapped boxes in the closet tantalize my brother, who may look but not touch.",
+      "cloze_target": "tantalize",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20360
     },
     {
       "id": 5070,
@@ -29694,40 +29775,49 @@
       "is_generated": true
     },
     {
-      "id": 5078,
       "sense_id": 1055,
       "text": "Critics say the cooking show debases the family recipes it claims to honor, turning them into cheap stunts for the camera.",
       "cloze_target": "debases",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5078
     },
     {
-      "id": 5079,
       "sense_id": 1055,
       "text": "Many fans felt the legendary singer debased her talent by lending her voice to a string of cheap ads.",
       "cloze_target": "debased",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5079
     },
     {
-      "id": 5080,
       "sense_id": 1055,
       "text": "Some teachers worry that years of grade inflation have debased the value of an A, since nearly every student now gets one.",
       "cloze_target": "debased",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5080
     },
     {
-      "id": 5081,
       "sense_id": 1055,
       "text": "The once-proud brand was debased by a flood of flimsy products stamped with its logo.",
       "cloze_target": "debased",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5081
+    },
+    {
+      "sense_id": 1055,
+      "text": "Rushing out a chair an hour would debase the quality of the work, so the carpenter turned down the big order.",
+      "cloze_target": "debase",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20353
     },
     {
       "id": 5082,
@@ -30126,31 +30216,40 @@
       "is_generated": true
     },
     {
-      "id": 5126,
       "sense_id": 1045,
       "text": "Caught by a gust, the empty canoe careened down the rapids and smashed against a boulder.",
       "cloze_target": "careened",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5126
     },
     {
-      "id": 5127,
       "sense_id": 1045,
       "text": "The skier caught an edge and careened off the trail into a stand of pines.",
       "cloze_target": "careened",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5127
     },
     {
-      "id": 5128,
       "sense_id": 1045,
       "text": "Kids on sleds careened past us, shrieking, as they bounced over the bumps.",
       "cloze_target": "careened",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5128
+    },
+    {
+      "sense_id": 1045,
+      "text": "On race day, homemade soapbox cars careen down Mill Street, losing wheels and scattering hay bales as they go.",
+      "cloze_target": "careen",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20352
     },
     {
       "id": 5129,
@@ -30729,40 +30828,49 @@
       "is_generated": true
     },
     {
-      "id": 5193,
       "sense_id": 96,
       "text": "Teachers who pretend not to see the shoving in the hallway end up condoning it.",
       "cloze_target": "condoning",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5193
     },
     {
-      "id": 5194,
       "sense_id": 96,
       "text": "A city that never tows cars from the bike lane is, in practice, condoning drivers who block it.",
       "cloze_target": "condoning",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5194
     },
     {
-      "id": 5195,
       "sense_id": 96,
       "text": "Critics argued that the league's tiny fines effectively condoned violence on the field.",
       "cloze_target": "condoned",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5195
     },
     {
-      "id": 5196,
       "sense_id": 96,
       "text": "She condoned her husband's occasional affairs, pretending not to notice them for the children's sake.",
       "cloze_target": "condoned",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5196
+    },
+    {
+      "sense_id": 96,
+      "text": "I understand why you were angry, but I can't condone throwing a chair at your brother.",
+      "cloze_target": "condone",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20335
     },
     {
       "id": 5197,
@@ -30837,40 +30945,49 @@
       "is_generated": true
     },
     {
-      "id": 5205,
       "sense_id": 122,
       "text": "Classmates derided his homemade costume, pointing and laughing until he left the party.",
       "cloze_target": "derided",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5205
     },
     {
-      "id": 5206,
       "sense_id": 122,
       "text": "Older engineers derided the first electric cars as noisy toys that no serious driver would ever buy.",
       "cloze_target": "derided",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5206
     },
     {
-      "id": 5207,
       "sense_id": 122,
       "text": "Rather than offering advice, the coach derided the swimmer's form in front of the whole team, imitating her flailing arms.",
       "cloze_target": "derided",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5207
     },
     {
-      "id": 5208,
       "sense_id": 122,
       "text": "He derided his sister's poetry at dinner, reading her lines aloud in a silly voice while the others laughed.",
       "cloze_target": "derided",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5208
+    },
+    {
+      "sense_id": 122,
+      "text": "Strangers online deride her slow, careful dancing, leaving laughing faces and cruel jokes under every video.",
+      "cloze_target": "deride",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20336
     },
     {
       "id": 5209,
@@ -32610,76 +32727,94 @@
       "is_generated": true
     },
     {
-      "id": 5406,
       "sense_id": 16,
       "text": "Shade sails over the playground alleviated the worst of the afternoon heat, though the slide still got warm.",
       "cloze_target": "alleviated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5406
     },
     {
-      "id": 5407,
       "sense_id": 16,
       "text": "A grant for textbooks alleviated the cost of college for her family, but tuition still meant years of loans.",
       "cloze_target": "alleviated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5407
     },
     {
-      "id": 5408,
       "sense_id": 16,
       "text": "Emergency wells alleviated the drought's toll on the villages until the rains returned.",
       "cloze_target": "alleviated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5408
     },
     {
-      "id": 5409,
       "sense_id": 16,
       "text": "New ramps alleviated some of the trouble wheelchair users had getting around the old campus.",
       "cloze_target": "alleviated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5409
     },
     {
-      "id": 5410,
+      "sense_id": 16,
+      "text": "A food bank can alleviate the strain of a lost job for a few weeks, but it cannot replace a paycheck.",
+      "cloze_target": "alleviate",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20332
+    },
+    {
       "sense_id": 18,
       "text": "After years of rivalry, the two hiking clubs amalgamated, pooling their dues and printing a single trail map.",
       "cloze_target": "amalgamated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5410
     },
     {
-      "id": 5411,
       "sense_id": 18,
       "text": "Over the centuries, the dialects of the valley amalgamated into one language that kept words from all of them.",
       "cloze_target": "amalgamated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5411
     },
     {
-      "id": 5412,
       "sense_id": 18,
       "text": "The bakers' and brewers' guilds, long at odds, finally amalgamated and elected a single master.",
       "cloze_target": "amalgamated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5412
     },
     {
-      "id": 5413,
       "sense_id": 18,
       "text": "Gold miners once amalgamated gold dust with mercury, then heated the mix to drive the mercury off and leave pure metal.",
       "cloze_target": "amalgamated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5413
+    },
+    {
+      "sense_id": 18,
+      "text": "When the two choirs amalgamate next year, the new group will need a stage big enough for sixty singers.",
+      "cloze_target": "amalgamate",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20333
     },
     {
       "id": 5414,
@@ -33699,49 +33834,49 @@
       "is_generated": true
     },
     {
-      "id": 5531,
       "sense_id": 277,
       "text": "After the ad aired, viewers inundated the station with complaints, and the phone lines jammed for hours.",
       "cloze_target": "inundated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5531
     },
     {
-      "id": 5532,
       "sense_id": 277,
       "text": "When the bakery offered free cake online, orders inundated its tiny kitchen within the hour.",
       "cloze_target": "inundated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5532
     },
     {
-      "id": 5533,
-      "sense_id": 277,
-      "text": "New managers are often inundated with paperwork in their first weeks, leaving little time to meet the team.",
-      "cloze_target": "inundated",
-      "audio_url": null,
-      "source": "claude",
-      "is_generated": true
-    },
-    {
-      "id": 5534,
       "sense_id": 277,
       "text": "During tax season, accountants are inundated with so many last-minute clients that they barely sleep.",
       "cloze_target": "inundated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5534
     },
     {
-      "id": 5535,
       "sense_id": 277,
       "text": "After the newspaper ran its story, the shelter was inundated with donated coats and had to rent a storage unit.",
       "cloze_target": "inundated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5535
+    },
+    {
+      "sense_id": 277,
+      "text": "Every December, children inundate the town's tiny post office with so many letters to Santa that the clerk hires two helpers.",
+      "cloze_target": "inundate",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20337
     },
     {
       "id": 5536,
@@ -36363,40 +36498,49 @@
       "is_generated": true
     },
     {
-      "id": 5831,
       "sense_id": 524,
       "text": "My sister vacillated over the paint color for a month, so the living room wall still has six test patches on it.",
       "cloze_target": "vacillated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5831
     },
     {
-      "id": 5832,
       "sense_id": 524,
       "text": "The senator vacillated on the bill, praising it on Monday and attacking it by Friday.",
       "cloze_target": "vacillated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5832
     },
     {
-      "id": 5833,
       "sense_id": 524,
       "text": "Offered the red bike or the blue one, my niece vacillated for twenty minutes, pointing first at one and then at the other.",
       "cloze_target": "vacillated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5833
     },
     {
-      "id": 5834,
       "sense_id": 524,
       "text": "The referee vacillated, first signaling a goal, then waving it off, then signaling it again, until both benches were shouting.",
       "cloze_target": "vacillated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5834
+    },
+    {
+      "sense_id": 524,
+      "text": "Alone at night, he would vacillate between the two job offers, sure of one at midnight and the other by dawn.",
+      "cloze_target": "vacillate",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20339
     },
     {
       "id": 5835,
@@ -36615,40 +36759,49 @@
       "is_generated": true
     },
     {
-      "id": 5859,
       "sense_id": 535,
       "text": "The chef insisted the old recipe needed no sugar, and the judges' first prize vindicated her stubbornness.",
       "cloze_target": "vindicated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5859
     },
     {
-      "id": 5860,
       "sense_id": 535,
       "text": "When the market crashed in October, the investors who had sold everything in the spring felt vindicated.",
       "cloze_target": "vindicated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5860
     },
     {
-      "id": 5861,
       "sense_id": 535,
       "text": "Historians had dismissed the old map as a fake, but tests on its ink vindicated the collector who had defended it.",
       "cloze_target": "vindicated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5861
     },
     {
-      "id": 5862,
       "sense_id": 535,
       "text": "Mocked for carrying an umbrella on a cloudless morning, Raj felt vindicated when the afternoon storm soaked everyone else.",
       "cloze_target": "vindicated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5862
+    },
+    {
+      "sense_id": 535,
+      "text": "The bridge they called unsafe is still standing after a hundred years of storms, which should vindicate its engineer.",
+      "cloze_target": "vindicate",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20340
     },
     {
       "id": 5863,
@@ -37839,40 +37992,49 @@
       "is_generated": true
     },
     {
-      "id": 5995,
       "sense_id": 472,
       "text": "The campers squandered their water on splash fights the first week and spent the rest of the trip hauling jugs from town.",
       "cloze_target": "squandered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5995
     },
     {
-      "id": 5996,
       "sense_id": 472,
       "text": "She squandered her one question to the famous author by asking where he bought his jacket.",
       "cloze_target": "squandered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5996
     },
     {
-      "id": 5997,
       "sense_id": 472,
       "text": "Granted a rare free week in Paris, he squandered it asleep in his hotel room with the curtains shut.",
       "cloze_target": "squandered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5997
     },
     {
-      "id": 5998,
       "sense_id": 472,
       "text": "Their grandfather squandered his pension on mail-order cures that did nothing for his knees.",
       "cloze_target": "squandered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 5998
+    },
+    {
+      "sense_id": 472,
+      "text": "Don't squander the phone's last bit of battery on games; we still need it for the map.",
+      "cloze_target": "squander",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20338
     },
     {
       "id": 5999,
@@ -39603,40 +39765,49 @@
       "is_generated": true
     },
     {
-      "id": 6195,
       "sense_id": 708,
       "text": "The senator was visibly discomfited, shifting in his seat and stammering, when the reporter read his old statements back to him.",
       "cloze_target": "discomfited",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6195
     },
     {
-      "id": 6196,
       "sense_id": 708,
       "text": "The chess champion was discomfited when his young opponent ignored the usual openings, and he began making careless moves.",
       "cloze_target": "discomfited",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6196
     },
     {
-      "id": 6197,
       "sense_id": 708,
       "text": "Good comedians are not discomfited by hecklers; they simply turn the interruption into a joke.",
       "cloze_target": "discomfited",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6197
     },
     {
-      "id": 6198,
       "sense_id": 708,
       "text": "Nothing discomfits a proud host like a guest who quietly salts every dish before tasting it.",
       "cloze_target": "discomfits",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6198
+    },
+    {
+      "sense_id": 708,
+      "text": "The toddler's loud question about his wig was enough to discomfit the judge, who blushed and lost his place.",
+      "cloze_target": "discomfit",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20341
     },
     {
       "id": 6199,
@@ -41691,40 +41862,49 @@
       "is_generated": true
     },
     {
-      "id": 6427,
       "sense_id": 779,
       "text": "The young surgeon won plaudits from senior staff for staying calm through a twelve-hour operation.",
       "cloze_target": "plaudits",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6427
     },
     {
-      "id": 6428,
       "sense_id": 779,
       "text": "The mayor took the plaudits for the new park, though volunteers had done most of the work.",
       "cloze_target": "plaudits",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6428
     },
     {
-      "id": 6429,
       "sense_id": 779,
       "text": "The rookie firefighter shrugged off the plaudits, saying anyone would have carried the child out of the smoke.",
       "cloze_target": "plaudits",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6429
     },
     {
-      "id": 6430,
       "sense_id": 779,
       "text": "The town's recycling scheme has drawn plaudits from environmental groups as far away as Japan.",
       "cloze_target": "plaudits",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6430
+    },
+    {
+      "sense_id": 779,
+      "text": "The loudest plaudit of the night went to the school janitor, who had fixed the stage lights with a minute to spare.",
+      "cloze_target": "plaudit",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20343
     },
     {
       "id": 6431,
@@ -42195,40 +42375,49 @@
       "is_generated": true
     },
     {
-      "id": 6483,
       "sense_id": 754,
       "text": "In her memoir the former actress lambastes the studio bosses who, she says, cut her pay and buried her best films.",
       "cloze_target": "lambastes",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6483
     },
     {
-      "id": 6484,
       "sense_id": 754,
       "text": "The surgeon lambasted the junior doctor in front of the whole ward for skipping the patient's allergy check.",
       "cloze_target": "lambasted",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6484
     },
     {
-      "id": 6485,
       "sense_id": 754,
       "text": "A group of retired generals lambasted the minister's war plan as reckless, vague and doomed to fail.",
       "cloze_target": "lambasted",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6485
     },
     {
-      "id": 6486,
       "sense_id": 754,
       "text": "The editor lambasted my first draft in red ink, crossing out whole pages and writing 'lazy' in the margins.",
       "cloze_target": "lambasted",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6486
+    },
+    {
+      "sense_id": 754,
+      "text": "The whole street heard him lambaste the delivery driver for ten minutes over one dented box.",
+      "cloze_target": "lambaste",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20342
     },
     {
       "id": 6487,
@@ -42519,40 +42708,49 @@
       "is_generated": true
     },
     {
-      "id": 6544,
       "sense_id": 1373,
       "text": "The novelist sequestered herself in a borrowed cabin with no internet until the final chapter was done.",
       "cloze_target": "sequestered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6544
     },
     {
-      "id": 6545,
       "sense_id": 1373,
       "text": "Exam papers are sequestered in a locked vault until the morning of the test, so no teacher can peek.",
       "cloze_target": "sequestered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6545
     },
     {
-      "id": 6546,
       "sense_id": 1373,
       "text": "Health officials sequestered the cruise passengers in their cabins for two weeks after the outbreak.",
       "cloze_target": "sequestered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6546
     },
     {
-      "id": 6547,
       "sense_id": 1373,
       "text": "Because the trial led the evening news, the judge sequestered the jurors and had their phones collected each night.",
       "cloze_target": "sequestered",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6547
+    },
+    {
+      "sense_id": 1373,
+      "text": "To choose a new pope, the cardinals sequester themselves inside the Vatican, with no phones or news, until two-thirds of them agree.",
+      "cloze_target": "sequester",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20362
     },
     {
       "id": 6548,
@@ -42879,40 +43077,49 @@
       "is_generated": true
     },
     {
-      "id": 6584,
       "sense_id": 1351,
       "text": "In 1938 Mexico expropriated the oil fields run by American and British companies and placed them under a state firm.",
       "cloze_target": "expropriated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6584
     },
     {
-      "id": 6585,
       "sense_id": 1351,
       "text": "The heirs' lawyers argued that the painting had been expropriated from their Jewish grandparents in 1939, so the museum must give it back.",
       "cloze_target": "expropriated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6585
     },
     {
-      "id": 6586,
       "sense_id": 1351,
       "text": "Under the new land reform law, estates larger than five hundred hectares were expropriated and divided among the farmworkers who tilled them.",
       "cloze_target": "expropriated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6586
     },
     {
-      "id": 6587,
       "sense_id": 1351,
       "text": "During the French Revolution, the state expropriated the Church's vast lands and sold them off to pay down the national debt.",
       "cloze_target": "expropriated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6587
+    },
+    {
+      "sense_id": 1351,
+      "text": "Under the country's constitution, the government may not expropriate a farm without paying its owner a fair price.",
+      "cloze_target": "expropriate",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20361
     },
     {
       "id": 6588,
@@ -43455,40 +43662,49 @@
       "is_generated": true
     },
     {
-      "id": 6648,
       "sense_id": 856,
       "text": "The two bidders connived to keep their offers low, splitting the contracts between them in secret.",
       "cloze_target": "connived",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6648
     },
     {
-      "id": 6649,
       "sense_id": 856,
       "text": "Historians believe the king's brother connived with foreign envoys to seize the throne.",
       "cloze_target": "connived",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6649
     },
     {
-      "id": 6650,
       "sense_id": 856,
       "text": "She suspected her siblings had connived to cut her out of their father's will.",
       "cloze_target": "connived",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6650
     },
     {
-      "id": 6651,
       "sense_id": 856,
       "text": "Several players connived with gamblers to lose matches on purpose.",
       "cloze_target": "connived",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6651
+    },
+    {
+      "sense_id": 856,
+      "text": "In the play's first act, the butler and the cook connive in whispers to steal a necklace and blame the gardener.",
+      "cloze_target": "connive",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20344
     },
     {
       "id": 6694,
@@ -43959,40 +44175,49 @@
       "is_generated": true
     },
     {
-      "id": 6746,
       "sense_id": 1452,
       "text": "The near miss at the crosswalk galvanized residents, and by nightfall hundreds had signed a petition for a traffic light.",
       "cloze_target": "galvanized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6746
     },
     {
-      "id": 6747,
       "sense_id": 1452,
       "text": "News that the old theater would be torn down galvanized its fans into raising the money to buy it.",
       "cloze_target": "galvanized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6747
     },
     {
-      "id": 6748,
       "sense_id": 1452,
       "text": "For years the committee did nothing; then a leaked memo galvanized its members into drafting new safety rules.",
       "cloze_target": "galvanized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6748
     },
     {
-      "id": 6749,
       "sense_id": 1452,
       "text": "Sputnik's launch in 1957 galvanized the United States, which soon poured money into science education and space research.",
       "cloze_target": "galvanized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6749
+    },
+    {
+      "sense_id": 1452,
+      "text": "The first warm Saturday of spring seems to galvanize the whole street, and everyone is suddenly washing windows, digging gardens and fixing bikes.",
+      "cloze_target": "galvanize",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20363
     },
     {
       "id": 6750,
@@ -44355,40 +44580,49 @@
       "is_generated": true
     },
     {
-      "id": 6790,
       "sense_id": 1473,
       "text": "After he testified against his own family, his cousins ostracized him and left him off every invitation.",
       "cloze_target": "ostracized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6790
     },
     {
-      "id": 6791,
       "sense_id": 1473,
       "text": "Neighbors ostracized the widow, crossing the street whenever she came near.",
       "cloze_target": "ostracized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6791
     },
     {
-      "id": 6792,
       "sense_id": 1473,
       "text": "Cyclists who report doping are often ostracized, with nobody willing to sit beside them on the team bus.",
       "cloze_target": "ostracized",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6792
     },
     {
-      "id": 6793,
       "sense_id": 1473,
       "text": "The sect ostracizes members who marry outsiders, and even their parents stop writing to them.",
       "cloze_target": "ostracizes",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 6793
+    },
+    {
+      "sense_id": 1473,
+      "text": "In that tiny fishing village, people would ostracize a thief for years, refusing to greet him or sail with him.",
+      "cloze_target": "ostracize",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20364
     },
     {
       "id": 6794,
@@ -46110,31 +46344,40 @@
       "is_generated": true
     },
     {
-      "id": 20131,
       "sense_id": 955,
       "text": "After winning the election, the mayor reneged on her pledge to cut bus fares.",
       "cloze_target": "reneged",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20131
     },
     {
-      "id": 20132,
       "sense_id": 955,
       "text": "Her brother traded a month of dishwashing for the front seat, then reneged on the bargain after two days.",
       "cloze_target": "reneged",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20132
     },
     {
-      "id": 20133,
       "sense_id": 955,
       "text": "When the factory reneged on the raise it had promised in writing, the night shift walked out.",
       "cloze_target": "reneged",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20133
+    },
+    {
+      "sense_id": 955,
+      "text": "You can't renege on a bet just because your horse came in last.",
+      "cloze_target": "renege",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20348
     },
     {
       "id": 20134,
@@ -46218,67 +46461,85 @@
       "is_generated": true
     },
     {
-      "id": 20143,
       "sense_id": 961,
       "text": "Leaked emails roiled the royal household, and three senior aides quit within a day.",
       "cloze_target": "roiled",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20143
     },
     {
-      "id": 20144,
       "sense_id": 961,
       "text": "The plan to close the village school roiled a town that rarely argued about anything.",
       "cloze_target": "roiled",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20144
     },
     {
-      "id": 20145,
       "sense_id": 961,
       "text": "Months of layoffs roiled the newsroom, and every meeting turned into a shouting match.",
       "cloze_target": "roiled",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20145
     },
     {
-      "id": 20146,
       "sense_id": 961,
       "text": "Below the dam, brown water roiled and foamed after three days of rain.",
       "cloze_target": "roiled",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20146
     },
     {
-      "id": 20147,
+      "sense_id": 961,
+      "text": "A feud over one parking space can roil an apartment building for months, with doors slamming, lawyers calling and tenants moving out.",
+      "cloze_target": "roil",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20349
+    },
+    {
       "sense_id": 963,
       "text": "On her daily walks the novelist ruminates about her next plot, testing one ending after another.",
       "cloze_target": "ruminates",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20147
     },
     {
-      "id": 20148,
       "sense_id": 963,
       "text": "Lying awake, he ruminated over every word he had said at the meeting.",
       "cloze_target": "ruminated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20148
     },
     {
-      "id": 20149,
       "sense_id": 963,
       "text": "Philosophers have ruminated for centuries on what makes a life well lived.",
       "cloze_target": "ruminated",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20149
+    },
+    {
+      "sense_id": 963,
+      "text": "If you ruminate on one bad grade all weekend, replaying every wrong answer in your head, you won't enjoy a minute of it.",
+      "cloze_target": "ruminate",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20350
     },
     {
       "id": 20150,
@@ -46308,31 +46569,40 @@
       "is_generated": true
     },
     {
-      "id": 20153,
       "sense_id": 968,
       "text": "The fishing village was gradually subsumed into the growing city, and now only its name survives, on a subway stop.",
       "cloze_target": "subsumed",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20153
     },
     {
-      "id": 20154,
       "sense_id": 968,
       "text": "Geography is no longer its own class at the school; it has been subsumed into social studies.",
       "cloze_target": "subsumed",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20154
     },
     {
-      "id": 20155,
       "sense_id": 968,
       "text": "Critics worry that local dialects will be subsumed under one national standard.",
       "cloze_target": "subsumed",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20155
+    },
+    {
+      "sense_id": 968,
+      "text": "The heading \"Household costs\" is broad enough to subsume rent, repairs and even the cat's food.",
+      "cloze_target": "subsume",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20351
     },
     {
       "id": 20156,
@@ -47307,40 +47577,49 @@
       "is_generated": true
     },
     {
-      "id": 20264,
       "sense_id": 870,
       "text": "The attic's only denizens were a family of bats and a great many spiders.",
       "cloze_target": "denizens",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20264
     },
     {
-      "id": 20265,
       "sense_id": 870,
       "text": "The denizens of the dog park know every pet's name but seldom ask the owners for theirs.",
       "cloze_target": "denizens",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20265
     },
     {
-      "id": 20266,
       "sense_id": 870,
       "text": "The denizens of the library's reading room each had a favorite chair, and no visitor dared to take one.",
       "cloze_target": "denizens",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20266
     },
     {
-      "id": 20267,
       "sense_id": 870,
       "text": "Pigeons, rats and raccoons are the hardiest denizens of the city's back alleys.",
       "cloze_target": "denizens",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20267
+    },
+    {
+      "sense_id": 870,
+      "text": "One old heron is a year-round denizen of this marsh, even in the weeks when ice creeps in from the edges.",
+      "cloze_target": "denizen",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20345
     },
     {
       "id": 20268,
@@ -47739,40 +48018,49 @@
       "is_generated": true
     },
     {
-      "id": 20312,
       "sense_id": 906,
       "text": "The April Fools' issue of the school paper lampooned the principal as a king who issues royal decrees about hallway noise.",
       "cloze_target": "lampooned",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20312
     },
     {
-      "id": 20313,
       "sense_id": 906,
       "text": "Swift lampooned British policy toward Ireland by proposing, with a straight face, that the poor sell their babies as food.",
       "cloze_target": "lampooned",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20313
     },
     {
-      "id": 20314,
       "sense_id": 906,
       "text": "After the council voted itself a raise while closing libraries, local comedians lampooned its members as pirates in neckties.",
       "cloze_target": "lampooned",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20314
     },
     {
-      "id": 20315,
       "sense_id": 906,
       "text": "At his farewell party, coworkers gleefully lampooned the boss's love of meetings by staging a meeting about when to cut the cake.",
       "cloze_target": "lampooned",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 20315
+    },
+    {
+      "sense_id": 906,
+      "text": "Sketch shows love to lampoon the company's smart gadgets; one skit had a man beg his toaster for its password.",
+      "cloze_target": "lampoon",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20346
     },
     {
       "id": 20316,
@@ -49503,40 +49791,49 @@
       "is_generated": true
     },
     {
-      "id": 10103,
       "sense_id": 2504,
       "text": "At the reunion Grandpa alluded to a wild summer in Lisbon, then smiled and refused to explain.",
       "cloze_target": "alluded",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 10103
     },
     {
-      "id": 10104,
       "sense_id": 2504,
       "text": "The title of the novel alludes to a line in Hamlet, though the play is never named in the book.",
       "cloze_target": "alludes",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 10104
     },
     {
-      "id": 10105,
       "sense_id": 2504,
       "text": "The chef never said why she left her old restaurant, but a joke about flying pans alluded to her former boss's temper.",
       "cloze_target": "alluded",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 10105
     },
     {
-      "id": 10106,
       "sense_id": 2504,
       "text": "She kept alluding to a big announcement, but nobody could get her to say what it was.",
       "cloze_target": "alluding",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 10106
+    },
+    {
+      "sense_id": 2504,
+      "text": "Please don't allude to the surprise party, even as a joke; she'll guess at once.",
+      "cloze_target": "allude",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20365
     },
     {
       "id": 10107,
@@ -49935,40 +50232,49 @@
       "is_generated": true
     },
     {
-      "id": 10151,
       "sense_id": 2525,
       "text": "The landlord construed \"no animals\" to include goldfish, though the tenant said the rule meant cats and dogs.",
       "cloze_target": "construed",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 10151
     },
     {
-      "id": 10152,
       "sense_id": 2525,
       "text": "In many courts, an unclear contract is construed against the side that wrote it.",
       "cloze_target": "construed",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 10152
     },
     {
-      "id": 10153,
       "sense_id": 2525,
       "text": "A line at the bottom of her nutrition blog says that nothing there should be construed as medical advice.",
       "cloze_target": "construed",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 10153
     },
     {
-      "id": 10154,
       "sense_id": 2525,
       "text": "He left the party early because of a headache, but his hosts construed it as boredom.",
       "cloze_target": "construed",
       "audio_url": null,
       "source": "claude",
-      "is_generated": true
+      "is_generated": true,
+      "id": 10154
+    },
+    {
+      "sense_id": 2525,
+      "text": "Visitors naturally construe a nod as \"yes,\" but in Bulgaria it has long meant \"no.\"",
+      "cloze_target": "construe",
+      "audio_url": null,
+      "source": "claude",
+      "is_generated": true,
+      "id": 20366
     },
     {
       "id": 10155,
@@ -137287,13 +137593,6 @@
       "voice": "kokoro-82m/af_heart/32k"
     },
     {
-      "path": "sentences/5533.mp3",
-      "bytes": 26958,
-      "key": "5fa982ceb9b0f2cf",
-      "source": "tts",
-      "voice": "kokoro-82m/af_heart/32k"
-    },
-    {
       "path": "sentences/5534.mp3",
       "bytes": 26436,
       "key": "229276a9c082ad7f",
@@ -163253,6 +163552,251 @@
       "path": "hooks/789.mp3",
       "bytes": 28944,
       "key": "9b6e64b3795a0af0",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20332.mp3",
+      "bytes": 25913,
+      "key": "59f034eded6d79a4",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20333.mp3",
+      "bytes": 24764,
+      "key": "5a75000072412e59",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20334.mp3",
+      "bytes": 28630,
+      "key": "b847d1ac1d9325f7",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20335.mp3",
+      "bytes": 20793,
+      "key": "66400e543fc90aa8",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20336.mp3",
+      "bytes": 30407,
+      "key": "7b70e482ffcd2a15",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20337.mp3",
+      "bytes": 33646,
+      "key": "19d77d880f1f7a7d",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20338.mp3",
+      "bytes": 21316,
+      "key": "8257c5d635341ae5",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20339.mp3",
+      "bytes": 27481,
+      "key": "4a92a6e4e10816af",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20340.mp3",
+      "bytes": 27899,
+      "key": "bf9f9f8efb296d7d",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20341.mp3",
+      "bytes": 27899,
+      "key": "eccfb72ad4e5c0f9",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20342.mp3",
+      "bytes": 23928,
+      "key": "ab7f2a645b1f23db",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20343.mp3",
+      "bytes": 25809,
+      "key": "dd5ad02f4acfc774",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20344.mp3",
+      "bytes": 27376,
+      "key": "50384d0e6a42381b",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20345.mp3",
+      "bytes": 26958,
+      "key": "a31ba86d0f731c45",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20346.mp3",
+      "bytes": 28839,
+      "key": "ee459966011dcb00",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20347.mp3",
+      "bytes": 33646,
+      "key": "376ecb2049f5b49f",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20348.mp3",
+      "bytes": 15673,
+      "key": "14619d0f60e015eb",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20349.mp3",
+      "bytes": 34691,
+      "key": "a4e1b5f60b978b53",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20350.mp3",
+      "bytes": 30407,
+      "key": "0bbdb955fb43ac3c",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20351.mp3",
+      "bytes": 24764,
+      "key": "3cf3cd33453ea750",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20352.mp3",
+      "bytes": 30511,
+      "key": "8e09e28df6d09db1",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20353.mp3",
+      "bytes": 26749,
+      "key": "ca754df2678a9edf",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20354.mp3",
+      "bytes": 22988,
+      "key": "7040726fc20c351a",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20355.mp3",
+      "bytes": 25496,
+      "key": "3a72203839e4a772",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20356.mp3",
+      "bytes": 28108,
+      "key": "726506fc4d94efcc",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20357.mp3",
+      "bytes": 25809,
+      "key": "29c5322a973cefab",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20358.mp3",
+      "bytes": 20480,
+      "key": "804cf29329ec49a8",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20359.mp3",
+      "bytes": 24869,
+      "key": "5e717115d2fcf755",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20360.mp3",
+      "bytes": 26122,
+      "key": "ffe12ef955c4ebb4",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20361.mp3",
+      "bytes": 28212,
+      "key": "e43245fd02aa7dc3",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20362.mp3",
+      "bytes": 34168,
+      "key": "bd5d4946aab31b3f",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20363.mp3",
+      "bytes": 37512,
+      "key": "205bbdde8a9e697b",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20364.mp3",
+      "bytes": 29362,
+      "key": "659ff5fc1e81d5ee",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20365.mp3",
+      "bytes": 19853,
+      "key": "7bd99ca377bf73b4",
+      "source": "tts",
+      "voice": "kokoro-82m/af_heart/32k"
+    },
+    {
+      "path": "sentences/20366.mp3",
+      "bytes": 23510,
+      "key": "0ba1ebf4639ebc29",
       "source": "tts",
       "voice": "kokoro-82m/af_heart/32k"
     }
@@ -229569,6 +230113,1056 @@
         "alsoMeans": 5
       },
       "checker_notes": "Origin, round 2: 'a forecast of how an illness would go' is accurate for the Greek word (course and outcome of a disease) and is not Wiktionary's wording. Weakest point: the hook and the watch-out note make the same diagnosis contrast."
+    },
+    {
+      "id": 20089,
+      "word_id": 10,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-23. Round 1 failed: quell fit the blank in a sentence about an itch cream. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "Alleviate is the best fit, and 'cannot replace a paycheck' shows that the help is partial. Weakest point: forestall is a near rival, because 'for a few weeks' suits its less common sense of delay. It is less apt, since forestall means acting before the trouble comes and the job is already lost. The frame is also close to the older textbook grant example, where aid helps with a money problem but a bigger one remains."
+    },
+    {
+      "id": 20090,
+      "word_id": 11,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-23. Passed round 1; rewritten so it no longer ends with two groups sharing one thing, like two older examples.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No rival fits the new blank. 'The new group' gives the clue, and the ending no longer repeats the older 'one shared thing' pattern. Weakest point: it is still the third example in which two groups of people join up."
+    },
+    {
+      "id": 20091,
+      "word_id": 29,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-19. Passed round 1; rewritten to say outright that the predator is the otter.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "checker_notes": "The contrast is now clear and the fact is true. Weakest point: obfuscate (hide what is really going on) and gainsay (contradict) come near. Both are less apt, since obfuscate means muddling a message on purpose and gainsay is something a speaker does."
+    },
+    {
+      "id": 20092,
+      "word_id": 51,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-23.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "Good sentence with a clear clue. Weakest point: vindicate (show to be right) may tempt a learner who reads it as justify, but it does not take an act like throwing a chair, so condone is clearly better."
+    },
+    {
+      "id": 20093,
+      "word_id": 67,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-23. Round 2 failed: eschew fit the blank in a sentence about food snobs and a diner. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "checker_notes": "The laughing faces and cruel jokes show mocking, so the clue is strong and matches the first sense. Weakest point: eviscerate is the nearest rival, because Oxford gives it the sense 'severely criticize' and uses it for attacks on social media. It is less apt, since the clue is laughter and not harsh criticism. 'Laughing faces' means emojis, which the sentence leaves the reader to work out. Scoff and jeer in the synonyms normally need 'at'."
+    },
+    {
+      "id": 20094,
+      "word_id": 159,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Replaced the paperwork example with one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-23.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "Inundate is the best fit because of 'so many'. Weakest point: importune (press with request after request) can be read into the new blank, since letters to Santa are requests and it also takes 'with'. It is less apt, because the requests are not made to the post office. The definition says 'deliver something', but the object of inundate is the one who receives it."
+    },
+    {
+      "id": 20095,
+      "word_id": 271,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-23.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No rival fits the new blank, and the second half gives a clear clue. Weakest point: squint and squat share only the opening sound with the headword."
+    },
+    {
+      "id": 20096,
+      "word_id": 300,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-23.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "'Alone at night' rules out equivocate, and the last clause shows the switching. Weakest point: adjudicate goes with 'between', but it means giving a ruling, so the clue rules it out."
+    },
+    {
+      "id": 20097,
+      "word_id": 307,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-23. Passed round 1; rewritten to say that the bridge still stands.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "checker_notes": "The new sentence now says plainly that the bridge stood, so the clue is strong. Weakest point: 'they' has nobody to refer to. Placate and mollify are possible for an engineer who was insulted, but nothing says the engineer was upset, so vindicate is clearly better."
+    },
+    {
+      "id": 20098,
+      "word_id": 352,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-26.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "Weakest point: vex fits the first half of the new sentence well ('enough to vex the judge'). Only 'blushed', a sign of embarrassment and not of annoyance, makes discomfit better. WordUp also has a question that discomfits someone, though without any of these details."
+    },
+    {
+      "id": 20099,
+      "word_id": 385,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-26. Round 1 failed: eviscerate, in its sense of criticize harshly, fit the blank. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "checker_notes": "Lambaste is the best fit. Weakest point: goad (taunt over and over) and eviscerate (severely criticize) can both be read into the blank, but a complaint about a box is not a taunt, and eviscerating a driver 'for ten minutes' reads badly. The scene is a little like the older surgeon example, where a worker is also scolded for a slip within earshot of others."
+    },
+    {
+      "id": 20100,
+      "word_id": 403,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-26. Round 1 failed: the praise was private and grudging, but the definition says public. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "The new sentence shows loud public praise for something done well, which matches the definition, and no rival fits. Weakest point: the singular 'plaudit' is uncommon, so 'the loudest plaudit' sounds slightly formal."
+    },
+    {
+      "id": 20101,
+      "word_id": 435,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-11-30. Round 1 failed: dissemble fit the blank, and nothing showed secret planning. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No rival fits the new blank. 'In whispers', the theft and the blame on the gardener show secret planning by two people. Weakest point: convulse is an easy wrong answer to rule out."
+    },
+    {
+      "id": 20102,
+      "word_id": 443,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-12-22.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No rival fits the new blank, and 'year-round' gives a clear clue. Weakest point: dean is an easy wrong answer to rule out, since the definition is about where someone lives and not a job."
+    },
+    {
+      "id": 20103,
+      "word_id": 467,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-12-22. Passed round 1; rewritten because three of the examples would have mocked politicians.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "The toaster skit gives a strong clue, and the scene is new. Weakest point: the target is a product, while the definition and plain text speak of a person, group or institution. 'The company' is also not identified. Emulate and eviscerate are possible but clearly less apt."
+    },
+    {
+      "id": 20104,
+      "word_id": 496,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-19. Round 1 failed: beguile fit the blank, and the scene repeated the Uncle Ray example. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "checker_notes": "Regale is the best fit because it goes with songs and jokes, and 'even the conductor joined in' shows enjoyment. Weakest point: 'rude songs and worse jokes' also points toward annoyance, so vex and, less strongly, inundate can be read into the blank until the last clause. Songs are also a little outside the definition, which speaks of stories or talk. Borderline."
+    },
+    {
+      "id": 20105,
+      "word_id": 498,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-12-22.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "checker_notes": "Clear clue and natural wording. Weakest point: recant (take back something you said) is the nearest rival, but it is used for beliefs and statements, not bets."
+    },
+    {
+      "id": 20106,
+      "word_id": 502,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-12-22. Round 1 failed: crocodiles in a brown river showed the other sense, and sully fit the blank. Rewritten.",
+      "checker_scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "checker_notes": "The new sentence clearly shows the first sense, a place thrown into turmoil. Weakest point: vex is a possible rival, but slamming doors and tenants moving out show more than annoyance. Four of the five examples now show a dispute or shock upsetting a group."
+    },
+    {
+      "id": 20107,
+      "word_id": 503,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-12-22.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. No rival fits the blank, since \"replaying every wrong answer in your head\" settles it. Weakest point: the new sentence is close in idea to the older one about lying awake over every word said at a meeting, and \"it\" at the end could be read for a moment as the grade and not the weekend."
+    },
+    {
+      "id": 20108,
+      "word_id": 505,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-12-22.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. Borderline on examples: a heading named in quotation marks that takes in a list of items is close to Cambridge's \"subsumed under the general heading 'Facts and Figures'\". Several dictionaries use the heading or category setup, and the household items are new, so it passes. Rivals: conflate, amalgamate and countenance are grammatical but clearly weaker, because a heading does not confuse, fuse or approve things."
+    },
+    {
+      "id": 20109,
+      "word_id": 527,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-17. Passed round 1; rewritten because it was close to a WordUp example about a runaway cart.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "checker_notes": "No score under 4. No rival fits the blank, and no dictionary scene matches. Weakest point: a fun downhill ride is a little like the older example of kids on sleds, but the cars, the street and the crashes are new."
+    },
+    {
+      "id": 20110,
+      "word_id": 533,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-17. Round 1 failed: eviscerate fit the blank, and the idea repeated the grade inflation example. Round 2 failed: sully fit a sentence about pure wool. Rewritten twice.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. No rival fits the blank about as well. attenuate is the nearest, because it can mean lessen, but it is used of strength, force or effect and not of quality. sully, denigrate, curtail and forfeit are looser still, and abate and eviscerate do not suit \"the quality of the work\". No dictionary scene and no older example is repeated. Weakest point: \"debase the quality\" is slightly redundant, since the definition already says poorer in quality, and \"the big order\" is mentioned as if the reader knew about it."
+    },
+    {
+      "id": 20111,
+      "word_id": 539,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-17.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. No rival fits \"entreat ... for news\" with the tears. Weakest point: the bare present tense with no time frame reads a little like a photo caption, and a pleading mother is already in the governor example."
+    },
+    {
+      "id": 20112,
+      "word_id": 541,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-17.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. Borderline on examples: debase fits loosely by its definition in the app (\"poorer in quality\"), and roil fits the first half of the sentence. \"Leaving a roster of rookies and substitutes\" points to eviscerate, so both are clearly less apt."
+    },
+    {
+      "id": 20113,
+      "word_id": 547,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-17. Round 1 failed: it retold a WordUp example about a salesperson. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "checker_notes": "No score under 4. The zucchini joke is real and widely told. The nearest rival is jettison (throw out something that is more trouble than it is worth), but \"jettison a bagful on you\" is not natural English. Weakest point: a reader who does not know the joke may not see at once that the bag gets left inside the unlocked car."
+    },
+    {
+      "id": 20114,
+      "word_id": 552,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-17. Round 1 failed: accrue and wrest fit the blank. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. Borderline on examples: discern (\"able to discern\", finding something hidden) and accrue (building up bit by bit) both fit loosely. discern is for things that are hard to make out, and accrue is for things that mount up by themselves, so glean is clearly better with \"one here and two there\"."
+    },
+    {
+      "id": 20115,
+      "word_id": 554,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 4,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-17.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. No rival fits about as well. embolden and importune are grammatical, but guilt does not give nerve or make requests. Weakest point: a feeling as the subject (\"Guilt may impel\") is the same frame as the grief and fear examples."
+    },
+    {
+      "id": 20116,
+      "word_id": 584,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-17.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. No rival fits the blank and the custom is described correctly. Weakest point: the plain definition lists a hand, a gift or an idea, which is a little loose next to the definition."
+    },
+    {
+      "id": 20117,
+      "word_id": 602,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-10-17. Round 1 failed: it repeated the scene of the dog and the steak. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. Borderline on examples: the definition says the person can \"never have it\", but wrapped Christmas boxes will be opened in a few weeks. It does fit the plain definition. \"May look but not touch\" also echoes the steak the dog \"was not allowed to touch\". vex and beguile fit loosely but are clearly weaker."
+    },
+    {
+      "id": 20118,
+      "word_id": 620,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-11-17.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. sequester is the nearest rival because it has a legal property sense, but that is a temporary hold, so \"a fair price\" rules it out. Weakest point: the sentence sounds a little like a legal text, and its opening is close to the older \"Under the new land reform law\" example, which is also about farmland."
+    },
+    {
+      "id": 20119,
+      "word_id": 632,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-11-17. Passed round 1; rewritten because it was the word's second quarantine scene.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "checker_notes": "No score under 4. The facts are right: the conclave rules bar phone calls, newspapers, radio and television, and require two-thirds of the votes. No rival fits about as well; entrench is the nearest. Borderline on examples: the sentence has the same frame as the novelist example (sequester oneself in a place, with no internet or phones, until the work is done), and the jurors example also has people deciding without phones."
+    },
+    {
+      "id": 20120,
+      "word_id": 660,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 4,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-12-12. Round 1 failed: it retold two WordUp examples. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 5,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. No rival fits about as well; roil is the nearest, but washing windows and fixing bikes is not turmoil. Weakest point: \"the whole street\" has to be read as the people who live on it, which the second half makes clear."
+    },
+    {
+      "id": 20121,
+      "word_id": 671,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-12-12.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. Borderline on examples: repudiate fits loosely by its definition in the app (\"reject ... a person and disown any link\"), but \"for years\" and the refusal to greet him point to ostracize. WordUp also has a village that ostracizes a man, though for speaking against the chief."
+    },
+    {
+      "id": 20122,
+      "word_id": 742,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-12-22.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 5,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 4
+      },
+      "checker_notes": "No score under 4. No rival fits the blank, because almost none of them can be followed by \"to\" here. Weakest point: \"she\" has nobody to refer to, which is normal in speech."
+    },
+    {
+      "id": 20123,
+      "word_id": 754,
+      "rubric_version": 1,
+      "reviewed_at": "2026-12-22",
+      "scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 4,
+        "related": 4
+      },
+      "verdict": "fixed",
+      "changed": [
+        "examples"
+      ],
+      "notes": "Only the examples changed. Added one that uses the plain form, because the missing-word game with options needs one. The other scores are from the review of 2026-12-22. Round 1 failed: it retold a WordUp example about a short email. Rewritten.",
+      "checker_scores": {
+        "sense": 5,
+        "definition": 4,
+        "plain": 5,
+        "examples": 4,
+        "wrongAnswers": 4,
+        "hook": 5,
+        "related": 5
+      },
+      "checker_notes": "No score under 4. The Bulgarian nod is described correctly. The nearest rival is proffer (\"proffer a nod\"), but \"proffer a nod as yes\" is awkward, so construe is clearly better. Weakest point: American Heritage has \"The waiter construed my smile as assent\", also a gesture read as a yes, though the Bulgarian twist makes this a different scene."
     }
   ]
 }

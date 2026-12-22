@@ -91,6 +91,11 @@ export interface Store {
   // Curation (lib/curate.ts) edits a word's first sense in place, and extras
   // worksheets (lib/extras.ts) edit the tone and plain text of any sense.
   updateSense(senseId: number, patch: SensePatch): Promise<void>;
+  /**
+   * Make a sense's examples these, in this order. A sentence whose text is
+   * unchanged keeps its id where the order allows, because its clip is filed
+   * under that id and would otherwise be recorded again.
+   */
   replaceExamples(senseId: number, rows: NewExample[]): Promise<void>;
   replaceRelations(wordId: number, rows: NewRelation[]): Promise<void>;
   /**
@@ -319,10 +324,21 @@ export class JsonFileStore implements Store {
   }
 
   async replaceExamples(senseId: number, rows: NewExample[]): Promise<void> {
-    this.db.example_sentences = this.db.example_sentences.filter((e) => e.sense_id !== senseId);
-    for (const row of rows) {
-      this.db.example_sentences.push({ id: this.nextId('example_sentences'), ...row, sense_id: senseId });
-    }
+    const old = this.db.example_sentences.filter((e) => e.sense_id === senseId);
+    const at = this.db.example_sentences.findIndex((e) => e.sense_id === senseId);
+    const others = this.db.example_sentences.filter((e) => e.sense_id !== senseId);
+    let last = 0;
+    const next = rows.map((row) => {
+      // Ids set the order the app shows sentences in, so an old id is kept only
+      // while the ids still go up. After a new sentence, every row gets a new id.
+      const kept = old.find((e) => e.text === row.text && e.id > last);
+      const id = kept?.id ?? this.nextId('example_sentences');
+      last = id;
+      return { ...row, id, sense_id: senseId };
+    });
+    // Put them where the old rows were, so the record's diff shows only what changed.
+    others.splice(at < 0 ? others.length : at, 0, ...next);
+    this.db.example_sentences = others;
   }
 
   async replaceRelations(wordId: number, rows: NewRelation[]): Promise<void> {
