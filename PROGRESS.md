@@ -2217,8 +2217,8 @@ in wrong answers. Curation will catch it word by word.
 
 - Follow `.claude/skills/improve-words/SKILL.md`, starting at "Start here".
 - `cd pipeline && npx tsx src/curate.ts status` shows progress. On 2026-12-22:
-  all 722 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
-  `extras status`: all 722 have an extras review. The extras reviewers'
+  all 772 taught words reviewed (26 more are retired), 0 flagged, 0 to go.
+  `extras status`: all 772 have an extras review. The extras reviewers'
   follow-ups (wrong and missing other senses on 11 words) are fixed. The
   re-review of older words finished on 2026-12-22 (batch 5 of 5): every word
   has now been compared with WordUp's and Dictionary.com's text. Every word has
@@ -2232,9 +2232,8 @@ in wrong answers. Curation will catch it word by word.
   place to start. Pronunciations are outside the rubric; see
   "Pronunciation" in the skill.
 - To add new words, follow "Adding new words" in the skill.
-  The entry below for the 50 words added on 2026-12-22 lists 26 candidates to
-  start from. The 44 candidates from 2026-12-12 are used up: 32 went in on
-  2026-12-22, and that entry says why the other 12 did not.
+  The last entry below (ids 790 to 839) lists the 9 candidates that are left
+  and the words that were turned down, with the reasons.
 - For a request like "improve 100 more words", follow "Big runs" in the
   skill: `next --count=100 --split=8`, one writer and one reviewer subagent
   per worksheet, `check` all the worksheets together, then apply them one at
@@ -3088,6 +3087,74 @@ in wrong answers. Curation will catch it word by word.
     older clips. Nobody has listened to the clips.
   - 71 other words have exactly one plain-form example. On the visit where the
     app shows that sentence, the game has to use the same one.
+
+- 2026-12-22: added 50 more words for real-world use (ids 790 to 839), with
+  their extras. All 50 fixed on both rubrics, 0 flagged. Status now: 772 of 772
+  taught words reviewed, 772 with extras.
+  - The words: altercation, amortize, anecdotal, appraise, apprise, ascertain,
+    cohort, congenital, debilitating, defamation, delinquent, depreciate,
+    disproportionate, dissuade, easement, equitable, escrow, executor,
+    exorbitant, extradite, frivolous, furlough, gentrification, hearsay,
+    hiatus, incriminate, intangible, lax, leeway, liaison, liquidate, litigate,
+    lucrative, negligible, nuance, paramount, perjury, plausible, presumptuous,
+    rationalize, rebuttal, regimen, remission, severance, subpoena, tentative,
+    triage, ulterior, verbatim, vouch.
+  - How they were picked: about 1,800 candidates from money, law, medicine,
+    work and news were filtered by the record, WordNet and frequency. 97 went
+    to a checker subagent, which chose 50. The main session swapped three of
+    them (adjourn, piecemeal, bequeath) for liaison, rebuttal and tentative.
+    Four are above the usual band on purpose: paramount 5.4, nuance 4.5,
+    plausible 4.4, liaison 4.3.
+  - Left for a next run: connotation, malignant, pretext, concur,
+    conscientious, adjourn, piecemeal, bequeath, supersede (close to supplant).
+  - Turned down as near-copies of a taught word: austerity, palliative,
+    pertinent, disparity, arbitration, discreet, infringe, relinquish, annul,
+    retract, repercussion, stalemate, outlier, gullible, cumbersome, succinct,
+    averse, reprimand, astute, adamant, oblivious, condescending, disgruntled,
+    brazen, scrutinize, tenacious. Turned down because most adults know them:
+    reimburse, retaliate, jeopardize, scapegoat, dwindle, prerequisite,
+    apprehensive. Also incur (too common, 7.1), deposition (two unrelated
+    meanings), incapacitate and haphazard.
+  - furlough went in as a verb and verbatim as an adjective. WordNet led with
+    the noun and the adverb.
+  - Main review: 18 of 50 failed the first round, 5 the second (exorbitant,
+    frivolous, nuance, presumptuous, tentative) and none the third. In 9 of
+    the 18 another taught word fit a blank, which gets more likely as the list
+    grows. In 7 the wording was too close to one dictionary (frivolous had
+    both). The new kinds are in "Traps found so far".
+  - Extras: the main session wrote all 50 itself from facts collected first
+    (origins, dictionary labels, common pairings), and five new reviewers
+    scored them. 13 failed the first round: amortize, ascertain, debilitating,
+    easement, extradite, hiatus, liaison, liquidate, plausible, rationalize,
+    rebuttal, triage and ulterior. One
+    failed the second (ulterior) and none the third. Typical reasons: an origin that never
+    says how the old meaning became today's (plausible, ulterior), a pairing
+    that belongs to the word's other sense (amortize, easement, liaison) and
+    an "it" that could mean the wrong word (ascertain, triage).
+  - The five extras reviewers were not fully blind. Each was given the path of
+    the real worksheet next to the path of the brief, and opened it first, so
+    they saw the writer's scores. They failed 13 words all the same. The skill
+    now says how to avoid this.
+  - The extras reviewers found common senses missing from the record. One was
+    added the same day, with its own review: frivolous said of a person. Four
+    were left out on purpose, because another taught word already has that
+    meaning: an intangible feeling (ineffable), "a congenital liar"
+    (inveterate), plausible for a smooth talker (glib, specious) and liquidate
+    for paying off a debt (amortize).
+  - The words stage moved 27 existing words one tier. The new words are spread
+    over the tiers as 16, 13, 9, 6 and 6.
+  - Audio: 370 new clips, 8.2 MB, 125.6 MB in all. The first run made 369 clips
+    in 12 minutes, with three Kokoro processes sharing the job list. A run of
+    381 clips on a busy Mac took 45 minutes earlier the same day, so part of
+    the difference may be how busy the Mac was. Speech recognition
+    (faster-whisper) heard the right sentence in all 50 clips it checked, one
+    per new word. Nobody has listened to the clips.
+  - Verified: 486 app tests, 105 pipeline tests, both type checks and lint
+    pass. A comparison with the last commit shows no existing row changed,
+    apart from the 27 tiers. Five of the new words were opened in the web demo.
+    Not checked on iOS or Android, because no app code changed.
+  - Possible next work: debilitating said of a country or an economy, and
+    depreciate in its accounting sense and its formal "belittle" sense.
 
 ## The placement test no longer finishes during render
 

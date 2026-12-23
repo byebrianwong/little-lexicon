@@ -290,7 +290,8 @@ ids 418 to 517; 470 to 481 were held back unused), then on 2026-10-17
 more, attrition to verdant, ids 618 to 638), then on 2026-12-12 (40 words,
 accretion to stringent, ids 639 to 678), then twice on 2026-12-22 (32 words,
 categorical to wistful, ids 679 to 710, and 50 words for real-world use,
-accrue to windfall, ids 740 to 789).
+accrue to windfall, ids 740 to 789), then a third time that day (50 more for
+real-world use, altercation to vouch, ids 790 to 839).
 
 1. Pick the words and check each one before it goes in, because a word's id
    is permanent once it is in the record. It must not already be in the
@@ -376,7 +377,16 @@ accrue to windfall, ids 740 to 789).
    makes some of them stale again. For new words, put
    `KOKORO_PYTHON=/nonexistent` in front of those commands to skip the audio
    step, then run `npx tsx src/run.ts --only=audio` and `--only=export` once
-   at the end.
+   at the end. Or run the audio once in the background as soon as the main
+   worksheets are applied, while the extras are written and reviewed, and
+   again after the extras for the few clips that changed (15 on 2026-12-22,
+   against 369 in the first run). Do not run any `apply` while audio runs:
+   both write the record.
+   The audio stage starts one Kokoro process. To use more of the Mac, set
+   `KOKORO_PYTHON` to a small shell script that splits the job file (its last
+   argument, a JSON list) into three, runs the real Python on each part at
+   the same time, and fails if any part fails. That made 369 clips in 12
+   minutes on 2026-12-22.
 
 A new word that still fails after the last review round cannot be left out
 of `apply` the way an existing word can: it would ship with only WordNet's
@@ -723,6 +733,32 @@ before handing a worksheet over.
 - **An example where a set phrase wants another word.** "the hikers' last
   recourse" stands where people say "last resort", and resort was in the
   word's own synonyms. Say the sentence with each synonym in the blank.
+- **A blank that a near-synonym always fits.** superfluous and gratuitous fit
+  every scene written for frivolous, and cavalier fit presumptuous. When a
+  second rewrite fails for this reason, add one related word that both truly
+  share: the game then never offers the other word. frivolous now lists
+  "necessary" as an antonym, and presumptuous lists "high-handed".
+- **Using the article before the blank.** The missing-word game only offers
+  words that take the same article. "charged an exorbitant $40" rules out
+  lucrative and farcical, and "a presumptuous move" rules out audacious.
+  Choose the article on purpose when a rival word starts with the other kind
+  of sound.
+- **A fix that keeps the old scene.** exorbitant's second example moved a
+  dictionary's overpriced water from one place to another, and it still
+  matched. A new place or price is not a new example. Start from a different
+  situation.
+- **An example that fits the opposite cause.** lax's example had staff sharing
+  one login. Rules that are too strict lead to that as well. Ask whether the
+  opposite of the word would explain the scene too.
+- **A result that does not show the state of mind.** "wrote down a tentative
+  diagnosis and changed it after the X-ray" shows only that the diagnosis was
+  wrong, so dubious and cursory fit. Show that the person knew it was not
+  final at the time.
+- **A pronoun that points to the wrong person.** In regimen's example "her"
+  could only be the doctor, not the patient. Name the person instead.
+- **A detail that goes out of date.** cohort's example named the class that
+  started in the fall of 2022 as if it were new. Use a date only when the
+  sentence stays true later.
 - **Stale `problems` lists.** A worksheet's `problems` is written when the
   worksheet is made and is not updated. Reviewers kept reporting old
   "like ..." problems that a writer had already fixed. `check` is the
@@ -1074,6 +1110,9 @@ not obvious. `roots` is scored here too.
   facts and write the sentence yourself. Short shared facts ("from Latin
   insula, island") are not copying; a source's whole sentence or its order of
   clauses is.
+- Say how the old meaning became today's when that is not obvious.
+  "Deserving applause" does not explain "believable" (plausible), and
+  "farther" does not explain "hidden" (ulterior). Both failed on 2026-12-22.
 - Name the word again where "it" could mean the root. "Latin latus is at the
   heart of it ... It was an adjective first" failed on 2026-12-22
   (collateral), because the second "it" read as latus.
@@ -1182,6 +1221,11 @@ the like. Most words get null.
 - Prefer partners that show the meaning (a noun, a verb) over ones that fit
   any word ("abated somewhat").
 - Empty is fine when nothing is common.
+- Check a common phrase against the first sense. "conservation easement"
+  mostly limits the owner and gives nobody the use of the land, "amortize the
+  cost" is the accounting sense, and "close liaison" is contact, not a person.
+- Datamuse splits hyphenated phrases, so "year hiatus" is a piece of "six-year
+  hiatus". Do not use a fragment.
 - Do not repeat one phrase with different pronouns. recuse's "recuse
   himself", "recuse themselves" and "recused herself" failed twice on
   2026-12-12. A reflexive verb with no other common partner gets none.
@@ -1222,6 +1266,15 @@ and one reviewer subagent per worksheet, only the main session runs `apply`.
 
 3. Start one writer per worksheet with the writer prompt below. As each
    finishes, start a new reviewer on that worksheet with the reviewer prompt.
+   Reviewers open whatever path the prompt gives them, before they read the
+   rules. On 2026-12-22 all five got the real worksheet's path at the start
+   and so saw the writer's scores. Give them a copy without the `review`
+   blocks, and name the real worksheet only in the last step, where they write
+   their scores.
+   For about 50 words the main session can write the extras itself. Collect
+   the facts for all the words first (`etymology.py`, `collocations.py` and
+   the tone labels in `.cache/dict/`) and write them in one script. It
+   was done this way on 2026-12-22, and 13 of 50 failed the first review.
 4. Fix what the reviewers find, clear the `checker` block of each changed
    word, and send those words back to the same reviewer.
 5. Check all the worksheets together (`extras check a.json b.json ...`), so
